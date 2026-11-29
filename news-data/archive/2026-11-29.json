@@ -1,0 +1,107 @@
+{
+  "generated": "2026-11-29T11:26:42.183603+08:00",
+  "date": "2026-11-29",
+  "count": 4,
+  "articles": [
+    {
+      "id": "2026-11-29-en-1",
+      "lang": "en",
+      "source": "The Straits Times",
+      "sourceUrl": "https://www.straitstimes.com/singapore/nus-researchers-develop-clothing-that-can-monitor-health-round-the-clock",
+      "flag": "🇸🇬",
+      "date": "2026-11-29",
+      "adaptedFrom": "The Straits Times (reported via Bernama, 29 November 2026)",
+      "title": "Scientists Weave Health Sensors into Everyday Clothes to Monitor Your Heart and Lungs",
+      "summary": "Researchers at the National University of Singapore have created a clever new way to keep track of your health — by weaving ultra-thin sensor fibres directly into everyday clothing. The special threads can monitor a person's heartbeat and breathing wirelessly, all day long, without needing any bulky equipment. The technology works like a wearable stethoscope built right into your shirt or jacket. Scientists hope this breakthrough could help doctors spot health problems early, especially for patients who need regular monitoring but cannot always visit a hospital. The smart garments send health data wirelessly, making check-ups easier and more comfortable for everyone.",
+      "questions": {
+        "lv1": [
+          "What can the special sensor fibres woven into the clothing measure? (這種特別的感應纖維可以測量甚麼？)",
+          "Where did the scientists who created this smart clothing work? (製作這種智能衣服的科學家在哪裏工作？)"
+        ],
+        "lv2": [
+          "Why might wearing health-monitoring clothing be more helpful than visiting a hospital regularly? (為甚麼穿著健康監測衣服可能比定期到醫院更有幫助？)",
+          "How do you think the sensor fibres manage to send health information without any wires? (你認為感應纖維如何在沒有電線的情況下傳送健康資料？)"
+        ],
+        "lv3": [
+          "If smart clothing can monitor our health all the time, should this data be shared with doctors, insurance companies, or the government without the wearer's permission? Who should control it? (如果智能衣服能持續監測我們的健康狀況，這些資料是否應該在未經穿戴者同意下與醫生、保險公司或政府共享？誰應該控制這些資料？)",
+          "Could health-monitoring clothing one day replace regular doctor visits? What might be the benefits and risks of relying on technology instead of human doctors? (健康監測衣服有朝一日能否取代定期看醫生？依賴科技而非人類醫生有甚麼好處和風險？)"
+        ]
+      }
+    },
+    {
+      "id": "2026-11-29-en-2",
+      "lang": "en",
+      "source": "Asia Daily",
+      "sourceUrl": "https://asiadaily.org/topic/climate-change/",
+      "flag": "🌏",
+      "date": "2026-11-27",
+      "adaptedFrom": "Asia Daily (27 November 2026)",
+      "title": "Nepal Spends $50 Million to Stop Dangerous Glacial Lakes from Flooding Villages",
+      "summary": "Nepal has launched a major project costing nearly fifty million US dollars to drain four glacial lakes that scientists consider highly dangerous. These lakes form when glaciers melt and water collects behind natural ice or rock dams. If a dam suddenly bursts, the rushing water can destroy villages, roads, and farmland far below in a matter of minutes — a disaster known as a glacial lake outburst flood. As the climate warms, glaciers in the Himalayas are melting faster than ever, creating more of these risky lakes. Nepal's government hopes this large investment will protect thousands of people living downstream from deadly floods in the future.",
+      "questions": {
+        "lv1": [
+          "How much money is Nepal spending to make its glacial lakes safer? (尼泊爾花了多少錢讓冰川湖變得更安全？)",
+          "What happens when a glacial lake dam suddenly breaks? (當冰川湖的天然堤壩突然決堤時會發生甚麼事？)"
+        ],
+        "lv2": [
+          "Why are glacial lakes in Nepal becoming more dangerous as the world gets warmer? (為甚麼隨著全球暖化，尼泊爾的冰川湖變得越來越危險？)",
+          "Why is it important for governments to spend money preventing disasters before they happen, rather than only helping people after a flood? (為甚麼政府在災難發生前投入資金預防，比只在洪水後幫助受災者更重要？)"
+        ],
+        "lv3": [
+          "Rich countries have produced most of the greenhouse gases causing glaciers to melt, yet poorer countries like Nepal face the worst consequences. Is it fair that Nepal must pay for its own protection? Who should bear the cost? (富裕國家排放了大部分導致冰川融化的溫室氣體，但較貧窮的國家如尼泊爾卻承受最嚴重的後果。由尼泊爾自行承擔保護費用是否公平？誰應該負責？)",
+          "Should countries prioritise draining glacial lakes to protect existing communities, or should they focus on relocating those communities to safer areas? What are the arguments for each approach? (國家應該優先排乾冰川湖以保護現有社區，還是應著重把社區遷移至更安全的地方？兩種做法各有甚麼理據？)"
+        ]
+      }
+    },
+    {
+      "id": "2026-11-29-zh-1",
+      "lang": "zh",
+      "source": "明報",
+      "sourceUrl": "https://news.mingpao.com/pns/%E6%B8%AF%E8%81%9E/section/20261128/s00002",
+      "flag": "🇭🇰",
+      "date": "2026-11-29",
+      "adaptedFrom": "明報（2026年11月29日）",
+      "title": "電動車廢舊電池激增 香港回收廠引入德國技術循環再用",
+      "summary": "香港政府預計，退役電動車電池的數量將在未來數年大幅上升，由今年約1,300公噸增至2030年約6,700公噸。廢舊電池拆解後可提取鋰、鈷等有價值金屬，再循環用於製造新電池。為應對這個挑戰，本港環保園引進了德國專利技術，吸引投資者斥資億元建立電池回收廠。業界人士同時呼籲政府加強監管及配合徵費政策，確保廢電池得到妥善處理，避免對環境造成污染。",
+      "questions": {
+        "lv1": [
+          "香港政府預計2030年退役電動車電池的數量是多少公噸？",
+          "廢舊電池拆解後可以提取甚麼有用的物料？"
+        ],
+        "lv2": [
+          "為甚麼妥善回收電動車電池對環境保護十分重要？",
+          "政府加強監管電池回收行業，對香港市民和環境有甚麼好處？"
+        ],
+        "lv3": [
+          "有人認為應由市場主導電池回收，毋須政府介入；亦有人認為必須立法強制執行。你認為哪種做法更有效？為甚麼？",
+          "電動車被視為環保交通工具，但廢舊電池的處理卻帶來新的環境問題。你認為推廣電動車是否真的對環境有利？請從不同角度分析。"
+        ]
+      }
+    },
+    {
+      "id": "2026-11-29-zh-2",
+      "lang": "zh",
+      "source": "香港電台新聞",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/latest-news.htm",
+      "flag": "🇭🇰",
+      "date": "2026-11-29",
+      "adaptedFrom": "香港電台新聞（2026年11月29日）",
+      "title": "巴基斯坦太空人在中國太空站與科學家進行藍藻實驗",
+      "summary": "巴基斯坦太空人阿里身處中國太空站，透過「天地通話」方式與地面上的中國科學家即時交流，共同進行藍藻相關的太空科學實驗。藍藻是一種微小的水生生物，科學家研究它在太空環境下的生長情況，有助了解未來太空旅行中如何利用生物技術生產食物和氧氣。巴基斯坦總理夏巴茲早前亦感謝中方讓巴基斯坦成為中國太空探索計劃的外國合作夥伴，標誌著兩國在航天科技領域的緊密合作。",
+      "questions": {
+        "lv1": [
+          "巴基斯坦太空人阿里在哪裏進行科學實驗？",
+          "科學家在太空研究藍藻，是希望解決未來太空旅行中的甚麼問題？"
+        ],
+        "lv2": [
+          "為甚麼中國願意邀請其他國家的太空人參與自己的太空站實驗？這對雙方有甚麼好處？",
+          "在太空進行科學實驗與在地球上進行有甚麼不同之處？為甚麼太空環境對某些研究特別有價值？"
+        ],
+        "lv3": [
+          "太空探索需要耗費龐大資源，有人認為這些資金應用於解決地球上的貧困和氣候問題。你認為太空研究的價值是否值得如此龐大的投資？請說明理由。",
+          "中巴兩國在太空科技上的合作，對亞洲區域的地緣政治格局有甚麼潛在影響？這種科技外交是否有助促進國際和平？"
+        ]
+      }
+    }
+  ]
+}

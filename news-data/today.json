@@ -1,105 +1,105 @@
 {
-  "generated": "2026-11-28T12:27:43.171496+08:00",
-  "date": "2026-11-28",
+  "generated": "2026-11-29T11:26:42.183603+08:00",
+  "date": "2026-11-29",
   "count": 4,
   "articles": [
     {
-      "id": "2026-11-28-en-1",
+      "id": "2026-11-29-en-1",
       "lang": "en",
-      "source": "South China Morning Post",
-      "sourceUrl": "https://www.scmp.com/news/asia/southeast-asia/article/3376073/cash-strapped-airasia-pushes-back-malaysian-paydays-axes-90-philippine-pilots",
-      "flag": "🇬🇧",
+      "source": "The Straits Times",
+      "sourceUrl": "https://www.straitstimes.com/singapore/nus-researchers-develop-clothing-that-can-monitor-health-round-the-clock",
+      "flag": "🇸🇬",
+      "date": "2026-11-29",
+      "adaptedFrom": "The Straits Times (reported via Bernama, 29 November 2026)",
+      "title": "Scientists Weave Health Sensors into Everyday Clothes to Monitor Your Heart and Lungs",
+      "summary": "Researchers at the National University of Singapore have created a clever new way to keep track of your health — by weaving ultra-thin sensor fibres directly into everyday clothing. The special threads can monitor a person's heartbeat and breathing wirelessly, all day long, without needing any bulky equipment. The technology works like a wearable stethoscope built right into your shirt or jacket. Scientists hope this breakthrough could help doctors spot health problems early, especially for patients who need regular monitoring but cannot always visit a hospital. The smart garments send health data wirelessly, making check-ups easier and more comfortable for everyone.",
+      "questions": {
+        "lv1": [
+          "What can the special sensor fibres woven into the clothing measure? (這種特別的感應纖維可以測量甚麼？)",
+          "Where did the scientists who created this smart clothing work? (製作這種智能衣服的科學家在哪裏工作？)"
+        ],
+        "lv2": [
+          "Why might wearing health-monitoring clothing be more helpful than visiting a hospital regularly? (為甚麼穿著健康監測衣服可能比定期到醫院更有幫助？)",
+          "How do you think the sensor fibres manage to send health information without any wires? (你認為感應纖維如何在沒有電線的情況下傳送健康資料？)"
+        ],
+        "lv3": [
+          "If smart clothing can monitor our health all the time, should this data be shared with doctors, insurance companies, or the government without the wearer's permission? Who should control it? (如果智能衣服能持續監測我們的健康狀況，這些資料是否應該在未經穿戴者同意下與醫生、保險公司或政府共享？誰應該控制這些資料？)",
+          "Could health-monitoring clothing one day replace regular doctor visits? What might be the benefits and risks of relying on technology instead of human doctors? (健康監測衣服有朝一日能否取代定期看醫生？依賴科技而非人類醫生有甚麼好處和風險？)"
+        ]
+      }
+    },
+    {
+      "id": "2026-11-29-en-2",
+      "lang": "en",
+      "source": "Asia Daily",
+      "sourceUrl": "https://asiadaily.org/topic/climate-change/",
+      "flag": "🌏",
       "date": "2026-11-27",
-      "adaptedFrom": "South China Morning Post",
-      "title": "Budget Airline AirAsia Delays Worker Pay and Cuts Pilot Jobs to Save Money",
-      "summary": "Southeast Asia's biggest low-cost airline, AirAsia, is going through financial difficulties. To save money, the company announced it will pay Malaysian staff salaries at the end of each month instead of earlier, as it used to do. The airline described this as an internal adjustment, not a cut to workers' pay. All wages will still be paid in full. At the same time, AirAsia's Philippine branch is removing around 90 pilot positions. The airline has been losing money and is working hard to manage its cash. These changes affect thousands of workers across the region.",
+      "adaptedFrom": "Asia Daily (27 November 2026)",
+      "title": "Nepal Spends $50 Million to Stop Dangerous Glacial Lakes from Flooding Villages",
+      "summary": "Nepal has launched a major project costing nearly fifty million US dollars to drain four glacial lakes that scientists consider highly dangerous. These lakes form when glaciers melt and water collects behind natural ice or rock dams. If a dam suddenly bursts, the rushing water can destroy villages, roads, and farmland far below in a matter of minutes — a disaster known as a glacial lake outburst flood. As the climate warms, glaciers in the Himalayas are melting faster than ever, creating more of these risky lakes. Nepal's government hopes this large investment will protect thousands of people living downstream from deadly floods in the future.",
       "questions": {
         "lv1": [
-          "What did AirAsia change about how it pays its Malaysian workers? (亞洲航空對馬來西亞員工的薪酬安排作出了什麼改變？)",
-          "In which country did AirAsia cut around 90 pilot jobs? (亞洲航空在哪個國家裁減了約90名機師職位？)"
+          "How much money is Nepal spending to make its glacial lakes safer? (尼泊爾花了多少錢讓冰川湖變得更安全？)",
+          "What happens when a glacial lake dam suddenly breaks? (當冰川湖的天然堤壩突然決堤時會發生甚麼事？)"
         ],
         "lv2": [
-          "Why might a company delay paying workers even if the total pay stays the same? Can you think of any reason a business would do this? (為什麼一間公司即使薪酬總額不變，也可能推遲向員工出糧？你能想到商業上這樣做的原因嗎？)",
-          "How do you think pilots who lost their jobs might feel, and what challenges could they face? (你認為失去工作的機師會有什麼感受，他們可能面對哪些挑戰？)"
+          "Why are glacial lakes in Nepal becoming more dangerous as the world gets warmer? (為甚麼隨著全球暖化，尼泊爾的冰川湖變得越來越危險？)",
+          "Why is it important for governments to spend money preventing disasters before they happen, rather than only helping people after a flood? (為甚麼政府在災難發生前投入資金預防，比只在洪水後幫助受災者更重要？)"
         ],
         "lv3": [
-          "When a company is losing money, is it fair to cut jobs or delay workers' pay to stay in business? Who should be protected first — the company or the employees? Explain your view. (當一間公司虧損時，為了維持營運而裁員或推遲出糧，這樣做是否公平？公司還是員工應該優先受到保障？請說明你的立場。)",
-          "Budget airlines offer cheap travel but sometimes struggle to stay profitable. Do you think governments should help struggling airlines, or should airlines be allowed to fail? What are the consequences of each choice? (廉價航空提供平價旅遊，但有時難以維持盈利。你認為政府應該協助陷入困境的航空公司，還是讓它們倒閉？兩種選擇各有什麼後果？)"
+          "Rich countries have produced most of the greenhouse gases causing glaciers to melt, yet poorer countries like Nepal face the worst consequences. Is it fair that Nepal must pay for its own protection? Who should bear the cost? (富裕國家排放了大部分導致冰川融化的溫室氣體，但較貧窮的國家如尼泊爾卻承受最嚴重的後果。由尼泊爾自行承擔保護費用是否公平？誰應該負責？)",
+          "Should countries prioritise draining glacial lakes to protect existing communities, or should they focus on relocating those communities to safer areas? What are the arguments for each approach? (國家應該優先排乾冰川湖以保護現有社區，還是應著重把社區遷移至更安全的地方？兩種做法各有甚麼理據？)"
         ]
       }
     },
     {
-      "id": "2026-11-28-en-2",
-      "lang": "en",
-      "source": "Reuters",
-      "sourceUrl": "https://tradingview.com/news/reuters.com,2026:newsml_FWN47716L:0-hong-kong-seeks-to-lure-sovereign-wealth-funds-with-tax-breaks-ft-reports",
-      "flag": "🇬🇧",
-      "date": "2026-11-28",
-      "adaptedFrom": "Reuters",
-      "title": "Hong Kong Plans Special Tax Cuts to Attract Big Global Investors",
-      "summary": "Hong Kong is working on a plan to offer lower taxes to huge investment funds run by governments and pension organisations from around the world. These are called sovereign wealth funds and pension funds — they manage enormous amounts of money on behalf of countries and retired workers. By giving them tax benefits, Hong Kong hopes more of these powerful investors will choose the city as their base in Asia. This move is part of Hong Kong's wider effort to strengthen its position as a leading global financial centre and bring in more international business after a challenging few years.",
-      "questions": {
-        "lv1": [
-          "What is Hong Kong offering to attract big investment funds from other countries? (香港正提供什麼優惠，以吸引來自其他國家的大型投資基金？)",
-          "What are sovereign wealth funds? (什麼是主權財富基金？)"
-        ],
-        "lv2": [
-          "Why would lower taxes make Hong Kong more attractive to foreign investors compared to other cities in Asia? (為什麼較低的稅率能令香港比亞洲其他城市對外國投資者更具吸引力？)",
-          "How might bringing more large investment funds to Hong Kong benefit ordinary people living in the city? (吸引更多大型投資基金來港，可能如何令香港普通市民受益？)"
-        ],
-        "lv3": [
-          "Some people think tax breaks for large funds are unfair because ordinary citizens and small businesses pay full taxes. Do you agree or disagree? Who should benefit most from tax policies? (有人認為向大型基金提供稅務優惠並不公平，因為普通市民和小企業須繳納全額稅款。你同意還是不同意？稅務政策應該最有利於誰？)",
-          "Hong Kong competes with cities like Singapore and Dubai to attract global finance. Is competition between cities for investment good or bad for the world economy? Who wins and who might lose? (香港與新加坡、杜拜等城市競爭吸引全球金融業。城市之間為吸引投資而競爭，對全球經濟是好事還是壞事？誰會得益，誰可能受損？)"
-        ]
-      }
-    },
-    {
-      "id": "2026-11-28-zh-1",
+      "id": "2026-11-29-zh-1",
       "lang": "zh",
-      "source": "星島日報",
-      "sourceUrl": "https://www.singtaousa.com/news/china-news/",
+      "source": "明報",
+      "sourceUrl": "https://news.mingpao.com/pns/%E6%B8%AF%E8%81%9E/section/20261128/s00002",
       "flag": "🇭🇰",
-      "date": "2026-11-28",
-      "adaptedFrom": "星島日報",
-      "title": "兩電宣布明年電費加價　港燈加幅逾七成　居民憂成本上升",
-      "summary": "中電及港燈宣布，由明年元旦起調整電費，中電加幅約1.8%，港燈加幅則高達7.9%。由於國際燃料價格持續波動上升，兩家電力公司的燃料調整費均較年初大幅增加。港島居民和商戶擔心電費大幅上漲會令生活及營運成本增加。有學者指出，隨著能源成本長期偏高，兩電電費未來繼續上調將是大趨勢，市民應做好心理準備並考慮節約用電。",
+      "date": "2026-11-29",
+      "adaptedFrom": "明報（2026年11月29日）",
+      "title": "電動車廢舊電池激增 香港回收廠引入德國技術循環再用",
+      "summary": "香港政府預計，退役電動車電池的數量將在未來數年大幅上升，由今年約1,300公噸增至2030年約6,700公噸。廢舊電池拆解後可提取鋰、鈷等有價值金屬，再循環用於製造新電池。為應對這個挑戰，本港環保園引進了德國專利技術，吸引投資者斥資億元建立電池回收廠。業界人士同時呼籲政府加強監管及配合徵費政策，確保廢電池得到妥善處理，避免對環境造成污染。",
       "questions": {
         "lv1": [
-          "中電和港燈的電費分別加幅多少？",
-          "電費加價將於哪一天起生效？"
+          "香港政府預計2030年退役電動車電池的數量是多少公噸？",
+          "廢舊電池拆解後可以提取甚麼有用的物料？"
         ],
         "lv2": [
-          "為什麼國際燃料價格上升會導致香港電費增加？兩者有什麼關係？",
-          "電費上漲對普通家庭和小型商戶各有什麼影響？"
+          "為甚麼妥善回收電動車電池對環境保護十分重要？",
+          "政府加強監管電池回收行業，對香港市民和環境有甚麼好處？"
         ],
         "lv3": [
-          "香港電力市場由中電和港燈兩間公司分區壟斷供應。你認為這種壟斷模式對消費者公平嗎？引入競爭是否能幫助控制電費？",
-          "面對電費持續上漲，社會上有人建議政府加大推廣可再生能源，減少依賴化石燃料。你認為這個方向是否可行？香港發展可再生能源有哪些優勢和挑戰？"
+          "有人認為應由市場主導電池回收，毋須政府介入；亦有人認為必須立法強制執行。你認為哪種做法更有效？為甚麼？",
+          "電動車被視為環保交通工具，但廢舊電池的處理卻帶來新的環境問題。你認為推廣電動車是否真的對環境有利？請從不同角度分析。"
         ]
       }
     },
     {
-      "id": "2026-11-28-zh-2",
+      "id": "2026-11-29-zh-2",
       "lang": "zh",
-      "source": "東方日報",
-      "sourceUrl": "https://hk.on.cc/hk/bkn/cnt/news/20261128/bkn-20261128033054505-1128_00822_001.html",
+      "source": "香港電台新聞",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/latest-news.htm",
       "flag": "🇭🇰",
-      "date": "2026-11-28",
-      "adaptedFrom": "東方日報",
-      "title": "AI助黑客入侵更猖獗　港多間機構資料外洩　私隱署促加強防護",
-      "summary": "近期香港接連發生資料外洩事故，多間大型公私營機構的電腦系統遭黑客入侵，大量客戶個人資料被盜取。私隱專員公署指出，人工智能（AI）技術的普及令黑客能夠更快、更有效地發動網絡攻擊，情況令人憂慮。有立法會議員提醒，即使機構將電腦系統外判予第三方公司管理，一旦發生資料外洩，原機構仍須承擔法律責任，不得將責任推卸給外判商，呼籲各界加強網絡保安意識及防護措施。",
+      "date": "2026-11-29",
+      "adaptedFrom": "香港電台新聞（2026年11月29日）",
+      "title": "巴基斯坦太空人在中國太空站與科學家進行藍藻實驗",
+      "summary": "巴基斯坦太空人阿里身處中國太空站，透過「天地通話」方式與地面上的中國科學家即時交流，共同進行藍藻相關的太空科學實驗。藍藻是一種微小的水生生物，科學家研究它在太空環境下的生長情況，有助了解未來太空旅行中如何利用生物技術生產食物和氧氣。巴基斯坦總理夏巴茲早前亦感謝中方讓巴基斯坦成為中國太空探索計劃的外國合作夥伴，標誌著兩國在航天科技領域的緊密合作。",
       "questions": {
         "lv1": [
-          "人工智能技術對黑客攻擊有什麼影響？",
-          "機構將資訊系統外判後，若發生資料外洩，法律責任由誰承擔？"
+          "巴基斯坦太空人阿里在哪裏進行科學實驗？",
+          "科學家在太空研究藍藻，是希望解決未來太空旅行中的甚麼問題？"
         ],
         "lv2": [
-          "為什麼黑客會想要盜取普通市民的個人資料？他們可能用這些資料做什麼？",
-          "機構應該採取哪些措施來保護客戶的個人資料，防止被黑客入侵？"
+          "為甚麼中國願意邀請其他國家的太空人參與自己的太空站實驗？這對雙方有甚麼好處？",
+          "在太空進行科學實驗與在地球上進行有甚麼不同之處？為甚麼太空環境對某些研究特別有價值？"
         ],
         "lv3": [
-          "人工智能是一把「雙刃劍」——它既可以幫助保護網絡安全，也可以被黑客利用來發動攻擊。你認為社會應該如何在推動AI發展與防範AI被濫用之間取得平衡？",
-          "有意見認為，香港應該立法要求所有機構必須在規定時間內向公眾披露資料外洩事故。你支持這項建議嗎？強制披露對機構和市民各有什麼利與弊？"
+          "太空探索需要耗費龐大資源，有人認為這些資金應用於解決地球上的貧困和氣候問題。你認為太空研究的價值是否值得如此龐大的投資？請說明理由。",
+          "中巴兩國在太空科技上的合作，對亞洲區域的地緣政治格局有甚麼潛在影響？這種科技外交是否有助促進國際和平？"
         ]
       }
     }
