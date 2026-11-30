@@ -1,105 +1,105 @@
 {
-  "generated": "2026-11-29T11:26:42.183603+08:00",
-  "date": "2026-11-29",
+  "generated": "2026-11-30T11:53:57.149203+08:00",
+  "date": "2026-11-30",
   "count": 4,
   "articles": [
     {
-      "id": "2026-11-29-en-1",
+      "id": "2026-11-30-en-1",
       "lang": "en",
-      "source": "The Straits Times",
-      "sourceUrl": "https://www.straitstimes.com/singapore/nus-researchers-develop-clothing-that-can-monitor-health-round-the-clock",
-      "flag": "🇸🇬",
-      "date": "2026-11-29",
-      "adaptedFrom": "The Straits Times (reported via Bernama, 29 November 2026)",
-      "title": "Scientists Weave Health Sensors into Everyday Clothes to Monitor Your Heart and Lungs",
-      "summary": "Researchers at the National University of Singapore have created a clever new way to keep track of your health — by weaving ultra-thin sensor fibres directly into everyday clothing. The special threads can monitor a person's heartbeat and breathing wirelessly, all day long, without needing any bulky equipment. The technology works like a wearable stethoscope built right into your shirt or jacket. Scientists hope this breakthrough could help doctors spot health problems early, especially for patients who need regular monitoring but cannot always visit a hospital. The smart garments send health data wirelessly, making check-ups easier and more comfortable for everyone.",
-      "questions": {
-        "lv1": [
-          "What can the special sensor fibres woven into the clothing measure? (這種特別的感應纖維可以測量甚麼？)",
-          "Where did the scientists who created this smart clothing work? (製作這種智能衣服的科學家在哪裏工作？)"
-        ],
-        "lv2": [
-          "Why might wearing health-monitoring clothing be more helpful than visiting a hospital regularly? (為甚麼穿著健康監測衣服可能比定期到醫院更有幫助？)",
-          "How do you think the sensor fibres manage to send health information without any wires? (你認為感應纖維如何在沒有電線的情況下傳送健康資料？)"
-        ],
-        "lv3": [
-          "If smart clothing can monitor our health all the time, should this data be shared with doctors, insurance companies, or the government without the wearer's permission? Who should control it? (如果智能衣服能持續監測我們的健康狀況，這些資料是否應該在未經穿戴者同意下與醫生、保險公司或政府共享？誰應該控制這些資料？)",
-          "Could health-monitoring clothing one day replace regular doctor visits? What might be the benefits and risks of relying on technology instead of human doctors? (健康監測衣服有朝一日能否取代定期看醫生？依賴科技而非人類醫生有甚麼好處和風險？)"
-        ]
-      }
-    },
-    {
-      "id": "2026-11-29-en-2",
-      "lang": "en",
-      "source": "Asia Daily",
-      "sourceUrl": "https://asiadaily.org/topic/climate-change/",
+      "source": "France24 (AFP)",
+      "sourceUrl": "https://www.france24.com/en/live-news/20261130-asian-markets-extend-gains-as-tech-firms-build-on-recovery",
       "flag": "🌏",
-      "date": "2026-11-27",
-      "adaptedFrom": "Asia Daily (27 November 2026)",
-      "title": "Nepal Spends $50 Million to Stop Dangerous Glacial Lakes from Flooding Villages",
-      "summary": "Nepal has launched a major project costing nearly fifty million US dollars to drain four glacial lakes that scientists consider highly dangerous. These lakes form when glaciers melt and water collects behind natural ice or rock dams. If a dam suddenly bursts, the rushing water can destroy villages, roads, and farmland far below in a matter of minutes — a disaster known as a glacial lake outburst flood. As the climate warms, glaciers in the Himalayas are melting faster than ever, creating more of these risky lakes. Nepal's government hopes this large investment will protect thousands of people living downstream from deadly floods in the future.",
+      "date": "2026-11-30",
+      "adaptedFrom": "France24 (AFP)",
+      "title": "Asian Tech Stocks Rise as Investors Return to AI Companies",
+      "summary": "Stock markets across Asia climbed on Monday, led by companies working in technology and artificial intelligence. Cities including Tokyo, Hong Kong, Shanghai, and Singapore all saw share prices go up. Investors had stayed away from AI stocks the week before, but came back with confidence after a period of uncertainty. Companies such as South Korea's SK Hynix, Japan's Kioxia, and Taiwan's MediaTek were among the top performers. All eyes are now on Nvidia chief Jensen Huang, who is due to speak to US lawmakers in the coming days. November ended on a hopeful note for Asian markets after a turbulent month.",
       "questions": {
         "lv1": [
-          "How much money is Nepal spending to make its glacial lakes safer? (尼泊爾花了多少錢讓冰川湖變得更安全？)",
-          "What happens when a glacial lake dam suddenly breaks? (當冰川湖的天然堤壩突然決堤時會發生甚麼事？)"
+          "Which cities in Asia saw their stock markets go up on Monday? (亞洲哪些城市的股市在星期一上升了？)",
+          "What type of companies led the market gains on this day? (哪類公司帶領股市在這一天上升？)"
         ],
         "lv2": [
-          "Why are glacial lakes in Nepal becoming more dangerous as the world gets warmer? (為甚麼隨著全球暖化，尼泊爾的冰川湖變得越來越危險？)",
-          "Why is it important for governments to spend money preventing disasters before they happen, rather than only helping people after a flood? (為甚麼政府在災難發生前投入資金預防，比只在洪水後幫助受災者更重要？)"
+          "Why do you think investors came back to buying AI company shares after staying away the week before? (你認為為什麼投資者在前一周迴避後，又重新購買人工智能公司的股票？)",
+          "How might a rise in tech stock prices affect everyday people and businesses in Asia? (科技股價格上升可能如何影響亞洲的普通人和企業？)"
         ],
         "lv3": [
-          "Rich countries have produced most of the greenhouse gases causing glaciers to melt, yet poorer countries like Nepal face the worst consequences. Is it fair that Nepal must pay for its own protection? Who should bear the cost? (富裕國家排放了大部分導致冰川融化的溫室氣體，但較貧窮的國家如尼泊爾卻承受最嚴重的後果。由尼泊爾自行承擔保護費用是否公平？誰應該負責？)",
-          "Should countries prioritise draining glacial lakes to protect existing communities, or should they focus on relocating those communities to safer areas? What are the arguments for each approach? (國家應該優先排乾冰川湖以保護現有社區，還是應著重把社區遷移至更安全的地方？兩種做法各有甚麼理據？)"
+          "Some people believe that the global economy relies too heavily on a small number of AI companies. Do you agree? What could happen if these companies suddenly did poorly? (有人認為全球經濟過於依賴少數人工智能公司。你同意嗎？如果這些公司突然表現不佳，可能會發生什麼？)",
+          "Should governments have more control over how AI companies are run and how much power they hold? Give reasons for your view. (政府是否應該對人工智能公司的運營方式及其影響力擁有更多控制權？請說明你的理由。)"
         ]
       }
     },
     {
-      "id": "2026-11-29-zh-1",
+      "id": "2026-11-30-en-2",
+      "lang": "en",
+      "source": "NASA / NOAA via Current Affairs Daily",
+      "sourceUrl": "https://cracktarget.com/current-affairs-30-november-2026/",
+      "flag": "🌍",
+      "date": "2026-11-30",
+      "adaptedFrom": "NASA / NOAA science report, summarised by Current Affairs Daily",
+      "title": "Antarctic Ozone Hole Is One of the Biggest in Ten Years — But Scientists Say Recovery Is Still on Track",
+      "summary": "Scientists from NASA and NOAA have reported that the hole in the ozone layer above Antarctica was the seventh largest on record this year, measuring an average of 25 million square kilometres during September and October. The ozone layer protects Earth from harmful rays sent by the Sun. Researchers explained that the size of the hole changes naturally each year, so this does not mean the situation is getting worse overall. The hole has been slowly healing because countries around the world agreed to stop using harmful chemicals called chlorofluorocarbons under a global agreement known as the Montreal Protocol. Scientists say the planet is still on course for full ozone recovery.",
+      "questions": {
+        "lv1": [
+          "Where is the ozone hole that scientists are talking about in this article? (科學家在這篇文章中所討論的臭氧層破洞在哪裡？)",
+          "What does the ozone layer do to help protect us? (臭氧層如何幫助保護我們？)"
+        ],
+        "lv2": [
+          "Why is the ozone hole getting smaller over time, even though it was very large this year? (為什麼臭氧層破洞隨著時間推移在縮小，即使它今年非常大？)",
+          "How did countries working together through the Montreal Protocol help solve this environmental problem? (各國通過《蒙特利爾議定書》合作，如何幫助解決這個環境問題？)"
+        ],
+        "lv3": [
+          "The ozone layer recovery is often called one of humanity's greatest environmental successes. What lessons can we learn from this achievement and apply to other problems like climate change? (臭氧層的恢復常被稱為人類最偉大的環境成就之一。我們能從中學到什麼，並應用於氣候變化等其他問題上？)",
+          "Some scientists warn that new industrial chemicals could create future threats to the ozone layer. Who should be responsible for monitoring and controlling these chemicals — governments, companies, or international organisations? Explain your view. (部分科學家警告，新工業化學品可能對臭氧層構成新威脅。誰應該負責監控和管制這些化學品——政府、企業還是國際組織？請說明你的看法。)"
+        ]
+      }
+    },
+    {
+      "id": "2026-11-30-zh-1",
       "lang": "zh",
       "source": "明報",
-      "sourceUrl": "https://news.mingpao.com/pns/%E6%B8%AF%E8%81%9E/section/20261128/s00002",
+      "sourceUrl": "https://news.mingpao.com/ins/%E6%B8%AF%E8%81%9E/article/20261130/s00001/1795997123346/%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E4%B8%89%E8%99%9F%E6%88%90%E5%8A%9F%E7%9D%80%E9%99%B8-%E9%BB%8E%E5%AE%B6%E7%9B%88%E7%AD%89%E5%A4%AA%E7%A9%BA%E4%BA%BA%E8%BA%AB%E9%AB%94%E7%8B%80%E6%85%8B%E8%89%AF%E5%A5%BD",
       "flag": "🇭🇰",
-      "date": "2026-11-29",
-      "adaptedFrom": "明報（2026年11月29日）",
-      "title": "電動車廢舊電池激增 香港回收廠引入德國技術循環再用",
-      "summary": "香港政府預計，退役電動車電池的數量將在未來數年大幅上升，由今年約1,300公噸增至2030年約6,700公噸。廢舊電池拆解後可提取鋰、鈷等有價值金屬，再循環用於製造新電池。為應對這個挑戰，本港環保園引進了德國專利技術，吸引投資者斥資億元建立電池回收廠。業界人士同時呼籲政府加強監管及配合徵費政策，確保廢電池得到妥善處理，避免對環境造成污染。",
+      "date": "2026-11-30",
+      "adaptedFrom": "明報",
+      "title": "神舟二十三號今晨順利降落　香港太空人黎家盈平安回家",
+      "summary": "今日（11月30日）清晨5時21分，神舟二十三號載人飛船返回艙在內蒙古東風着陸場成功着陸。三名太空人——指令長張志遠、來自香港的載荷專家黎家盈，以及巴基斯坦太空人穆罕默德·齊尚·阿里——身體狀況良好，順利出艙。黎家盈在太空站完成近190天的科學研究任務，創下中國女太空人單次在軌最長時間紀錄。這次任務亦是首次中外太空人聯合飛行，意義重大。行政長官李家超對任務圓滿成功表示祝賀。",
       "questions": {
         "lv1": [
-          "香港政府預計2030年退役電動車電池的數量是多少公噸？",
-          "廢舊電池拆解後可以提取甚麼有用的物料？"
+          "神舟二十三號飛船今日降落在哪裡？",
+          "這次太空任務一共有幾位太空人參與？"
         ],
         "lv2": [
-          "為甚麼妥善回收電動車電池對環境保護十分重要？",
-          "政府加強監管電池回收行業，對香港市民和環境有甚麼好處？"
+          "為什麼黎家盈這次的太空任務對香港和中國來說具有特別的意義？",
+          "太空人在太空站需要進行什麼類型的科學研究工作？這些研究對地球上的人有什麼幫助？"
         ],
         "lv3": [
-          "有人認為應由市場主導電池回收，毋須政府介入；亦有人認為必須立法強制執行。你認為哪種做法更有效？為甚麼？",
-          "電動車被視為環保交通工具，但廢舊電池的處理卻帶來新的環境問題。你認為推廣電動車是否真的對環境有利？請從不同角度分析。"
+          "有人認為太空探索耗費大量資源，這些資源應該用於解決地球上的貧窮或環境問題。你是否同意？請從不同角度分析。",
+          "香港首位女太空人完成任務，對香港年輕人追求科學事業有什麼啟示？社會應如何鼓勵更多青少年投身航天科技領域？"
         ]
       }
     },
     {
-      "id": "2026-11-29-zh-2",
+      "id": "2026-11-30-zh-2",
       "lang": "zh",
-      "source": "香港電台新聞",
-      "sourceUrl": "https://news.rthk.hk/rthk/ch/latest-news.htm",
+      "source": "星島日報",
+      "sourceUrl": "https://www.singtaousa.com/news/china-news/",
       "flag": "🇭🇰",
-      "date": "2026-11-29",
-      "adaptedFrom": "香港電台新聞（2026年11月29日）",
-      "title": "巴基斯坦太空人在中國太空站與科學家進行藍藻實驗",
-      "summary": "巴基斯坦太空人阿里身處中國太空站，透過「天地通話」方式與地面上的中國科學家即時交流，共同進行藍藻相關的太空科學實驗。藍藻是一種微小的水生生物，科學家研究它在太空環境下的生長情況，有助了解未來太空旅行中如何利用生物技術生產食物和氧氣。巴基斯坦總理夏巴茲早前亦感謝中方讓巴基斯坦成為中國太空探索計劃的外國合作夥伴，標誌著兩國在航天科技領域的緊密合作。",
+      "date": "2026-11-30",
+      "adaptedFrom": "星島日報",
+      "title": "港府公布年度電費檢討　兩間電力公司燃料費大幅上漲",
+      "summary": "中電及港燈今日向立法會環境事務委員會提交年度電費檢討報告。受國際燃料價格波動影響，兩間電力公司的燃料調整費均較年初大幅上升，其中中電升幅逾兩成，港燈升幅更超過五成。燃料調整費是電費帳單的一部分，反映發電所需燃料的成本變化。電費上漲對家庭和商業用戶的日常開支均有影響。有關檢討結果將供立法會議員討論，並決定未來電費走向。",
       "questions": {
         "lv1": [
-          "巴基斯坦太空人阿里在哪裏進行科學實驗？",
-          "科學家在太空研究藍藻，是希望解決未來太空旅行中的甚麼問題？"
+          "今日香港哪兩間電力公司公布了電費檢討結果？",
+          "電費的上升主要是受到什麼因素影響？"
         ],
         "lv2": [
-          "為甚麼中國願意邀請其他國家的太空人參與自己的太空站實驗？這對雙方有甚麼好處？",
-          "在太空進行科學實驗與在地球上進行有甚麼不同之處？為甚麼太空環境對某些研究特別有價值？"
+          "國際燃料價格上升為何會直接影響香港市民的電費帳單？",
+          "電費大幅上漲對不同家庭（例如低收入家庭與富裕家庭）的影響有何分別？"
         ],
         "lv3": [
-          "太空探索需要耗費龐大資源，有人認為這些資金應用於解決地球上的貧困和氣候問題。你認為太空研究的價值是否值得如此龐大的投資？請說明理由。",
-          "中巴兩國在太空科技上的合作，對亞洲區域的地緣政治格局有甚麼潛在影響？這種科技外交是否有助促進國際和平？"
+          "香港長期依賴化石燃料發電，導致電費容易受國際市場波動影響。你認為香港應如何推動可再生能源發展，以減少這種依賴？過程中會面對哪些挑戰？",
+          "有意見認為政府應該補貼低收入家庭的電費，但另一方面也有人認為補貼會令市民減少節約用電的動機。你認為政府應如何在這兩種考量之間取得平衡？"
         ]
       }
     }
