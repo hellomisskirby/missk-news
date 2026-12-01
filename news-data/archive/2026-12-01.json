@@ -1,0 +1,107 @@
+{
+  "generated": "2026-12-01T19:25:58.765179+08:00",
+  "date": "2026-12-01",
+  "count": 4,
+  "articles": [
+    {
+      "id": "2026-12-01-en-1",
+      "lang": "en",
+      "source": "The Japan Times",
+      "sourceUrl": "https://www.japantimes.co.jp/news/2026/12/01/world/politics/spain-vox-deportations-coalition-election/",
+      "flag": "🇯🇵",
+      "date": "2026-12-01",
+      "adaptedFrom": "The Japan Times / Reuters",
+      "title": "Japan's Forests in Trouble as Hunter Numbers Keep Falling",
+      "summary": "Japan is facing a growing problem in its forests and farmlands: there are fewer and fewer hunters to keep wildlife under control. As the country's population gets older and younger people move to cities, the number of trained hunters has been shrinking for decades. Without enough people to manage animal populations, wild deer and boar are damaging crops and even entering towns. Scientists and local governments are now looking at new tools, including drones and AI cameras, to help track and manage animals. Experts warn that if the problem is not solved soon, more farmland could be lost and native plants could disappear.",
+      "questions": {
+        "lv1": [
+          "Why are there fewer hunters in Japan today? （為什麼日本現在的獵人愈來愈少？）",
+          "What kinds of animals are causing problems in Japan's countryside? （在日本農村造成問題的是什麼動物？）"
+        ],
+        "lv2": [
+          "How might fewer hunters affect the food that Japanese people eat every day? （獵人減少會怎樣影響日本人每天吃的食物？）",
+          "Why do you think younger people in Japan are less interested in becoming hunters? （你認為為什麼日本年輕人對成為獵人的興趣愈來愈低？）"
+        ],
+        "lv3": [
+          "Should governments use technology like drones and AI to replace human hunters, or is it better to find ways to attract more people into hunting? What are the advantages and disadvantages of each approach? （政府應該使用無人機和人工智能等科技取代人類獵人，還是應該吸引更多人從事狩獵？兩種方法各有什麼優缺點？）",
+          "In many countries, urban development is pushing wildlife into areas where humans live. Who should be responsible for solving human-wildlife conflict — local communities, national governments, or wildlife organisations? （在許多國家，城市發展迫使野生動物進入人類居住的地區。誰應該負責解決人與野生動物的衝突——地區社群、國家政府，還是野生動物保護組織？）"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-01-en-2",
+      "lang": "en",
+      "source": "Japan News Briefs",
+      "sourceUrl": "https://japan.co.jp/e/reports/briefs-2026-12-01.html",
+      "flag": "🇯🇵",
+      "date": "2026-12-01",
+      "adaptedFrom": "Japan News Briefs (japan.co.jp)",
+      "title": "Scientists in Tokyo Make a Big Discovery About Gene-Editing 'Scissors'",
+      "summary": "Researchers at the University of Tokyo have made an exciting new discovery about a tiny biological tool called Cas12m, which belongs to the family of gene-editing tools known as CRISPR. Scientists used to think that Cas12m could not cut DNA, but new experiments have shown that it actually can. The team studied the shape of the molecule carefully and found that DNA bending plays a key role in how the cutting happens. This discovery could help scientists understand gene editing better and may one day lead to new ways of treating diseases. The findings were announced on 26 November 2026.",
+      "questions": {
+        "lv1": [
+          "What is the name of the tiny biological tool that scientists studied at the University of Tokyo? （東京大學的科學家研究的微小生物工具叫什麼名字？）",
+          "What did scientists discover that Cas12m can do, which they did not know before? （科學家發現Cas12m能做到什麼以前不知道的事情？）"
+        ],
+        "lv2": [
+          "Why is it important for scientists to understand how gene-editing tools work? （為什麼科學家了解基因編輯工具的運作方式很重要？）",
+          "How might the discovery that DNA bending is involved in cutting help scientists design better gene-editing treatments in the future? （DNA彎曲與切割有關的發現，如何能幫助科學家在未來設計出更好的基因編輯療法？）"
+        ],
+        "lv3": [
+          "Gene editing has the potential to cure diseases, but some people worry it could also be misused to change things like intelligence or appearance in unborn babies. How should society decide where to draw the line on gene editing? （基因編輯有潛力治癒疾病，但有些人擔心它也可能被濫用，例如改變未出生嬰兒的智力或外貌。社會應如何決定基因編輯的界限？）",
+          "Scientific research is often expensive and takes many years before it benefits ordinary people. Do you think governments should invest more public money in basic science research, even when the benefits are uncertain? （科學研究往往費用高昂，且需要多年才能惠及普通人。你認為政府應否投入更多公共資金於基礎科學研究，即使回報不確定？）"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-01-zh-1",
+      "lang": "zh",
+      "source": "明報",
+      "sourceUrl": "https://news.mingpao.com/pns/%E6%B8%AF%E8%81%9E/section/20261201/s00002",
+      "flag": "🇭🇰",
+      "date": "2026-12-01",
+      "adaptedFrom": "明報",
+      "title": "港首位女載荷專家黎家盈完成189天太空任務 隨神舟二十三號安全返回地球",
+      "summary": "香港首位女載荷專家黎家盈於太空在軌停留189天後，昨日隨神舟二十三號返回艙順利著陸，創下個人新紀錄。她返港後表示，今次任務是「畢生光榮」，並鼓勵香港年輕人努力追夢。特首李家超發表聲明表示祝賀，並指政府會繼續推動香港學校參與國家航天科研項目。黎的母校香港大學及中學亦特別舉辦活動慶賀，學生們在早會觀看了著陸直播片段，期待黎家盈日後親身回校分享太空經歷。",
+      "questions": {
+        "lv1": [
+          "黎家盈在太空停留了多少天？",
+          "黎家盈乘坐哪艘飛船返回地球？"
+        ],
+        "lv2": [
+          "為什麼黎家盈的太空任務對香港學生來說是一個重要的榜樣？",
+          "特首李家超表示政府會如何跟進黎家盈的成功任務？"
+        ],
+        "lv3": [
+          "有人認為香港應該投放更多資源讓學生參與太空科學研究，但也有人認為本地有更迫切的社會問題需要優先處理。你認為哪個方向更重要？為什麼？",
+          "太空探索需要耗費大量資源，你認為小城市如香港應積極參與航天任務嗎？這對香港的未來發展有何意義？"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-01-zh-2",
+      "lang": "zh",
+      "source": "星島頭條",
+      "sourceUrl": "https://www.stheadline.com/news/%E6%B8%AF%E8%81%9E",
+      "flag": "🇭🇰",
+      "date": "2026-12-01",
+      "adaptedFrom": "星島頭條 / 香港電台",
+      "title": "粵港簽訂東江水新協議 未來三年基本水價每年減1.27%",
+      "summary": "香港特區政府與廣東省政府將於今年底前正式簽訂新一份東江水供水協議，涵蓋2027至2029年的供水安排。根據新協議，基本水價在三年期間每年下調1.27%，有助減輕本港用水開支。協議沿用「統包扣減」方式，即若本港收集到足夠雨水而無需全數使用東江水，可按實際用量扣減費用。東江水是香港主要食水來源之一，新協議的簽訂有助保障本港穩定供水，費用亦改以人民幣支付。",
+      "questions": {
+        "lv1": [
+          "新協議涵蓋哪幾年的東江水供水安排？",
+          "根據新協議，東江水基本水價每年會有什麼變化？"
+        ],
+        "lv2": [
+          "什麼是「統包扣減」方式？這對香港用水費用有什麼好處？",
+          "為什麼東江水對香港如此重要？香港自己能否完全依靠本地收集的雨水？"
+        ],
+        "lv3": [
+          "香港高度依賴廣東省提供食水，你認為這種依賴關係對香港有什麼潛在風險？香港應如何提升自身的水資源自給能力？",
+          "節約用水是否只是個人責任，還是政府和企業也應該承擔更大角色？請從不同角度分析。"
+        ]
+      }
+    }
+  ]
+}
