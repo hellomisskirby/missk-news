@@ -1,105 +1,105 @@
 {
-  "generated": "2026-12-03T02:00:23.634488+08:00",
-  "date": "2026-12-03",
+  "generated": "2026-12-04T05:57:40.554701+08:00",
+  "date": "2026-12-04",
   "count": 4,
   "articles": [
     {
-      "id": "2026-12-03-en-1",
+      "id": "2026-12-04-en-1",
       "lang": "en",
       "source": "Reuters",
-      "sourceUrl": "https://borneobulletin.com.bn/asias-factory-activity-expands-outlook-clouded-by-ai-uncertainty/",
+      "sourceUrl": "https://sg.news.yahoo.com/latest-news-bulletin-december-3rd-170026139.html",
       "flag": "🌐",
-      "date": "2026-12-02",
-      "adaptedFrom": "Reuters (via Borneo Bulletin, 2 December 2026)",
-      "title": "Asian Factories Are Busy, But AI Worries Could Cloud the Future",
-      "summary": "Factories across Asia made more goods in November, with new surveys showing that demand for technology products remains healthy. However, experts say there are growing reasons to be cautious. China's manufacturing growth has been weak, and the United States is planning tighter rules on AI data centres. These regulations could reduce orders for the computer chips and equipment that many Asian factories produce. One economist cautioned that uncertainty over AI demand — which has already rattled share prices — could affect Asia's economy more seriously in 2027. For now, businesses are performing well, but the outlook for the coming year is becoming cloudier.",
+      "date": "2026-12-04",
+      "adaptedFrom": "Reuters",
+      "title": "Chinese AI Finds Dozens of Weak Spots in Digital Security Systems",
+      "summary": "Scientists using Chinese artificial intelligence tools have discovered many hidden weaknesses in encryption technology — the digital locks that keep our private information safe online. Researchers say the AI was able to scan and test security systems far faster than humans can, spotting flaws that could allow bad actors to break into protected data. Governments and technology companies around the world are worried that if these weaknesses are not fixed quickly, sensitive information — including banking details, personal records, and government secrets — could be put at serious risk. Experts are now calling for urgent updates to global cybersecurity systems.",
       "questions": {
         "lv1": [
-          "What did factories across Asia produce more of in November 2026? (亞洲各地工廠在2026年11月生產了更多什麼？)",
-          "Which country's weak factory growth is worrying economists? (哪個國家工廠增長疲弱令經濟學家感到擔憂？)"
+          "What did Chinese AI tools discover about digital security systems? （中國人工智能工具發現了數碼保安系統的什麼問題？）",
+          "Why are governments and technology companies worried about this discovery? （為什麼各國政府和科技公司對這項發現感到憂慮？）"
         ],
         "lv2": [
-          "Why could stricter US rules on AI data centres hurt workers and companies in Asian countries? (為什麼美國收緊AI數據中心的規定，可能對亞洲各國的工人和企業造成傷害？)",
-          "How does strong demand for AI technology help Asian factories, and what risks come with depending on that demand? (AI科技的強勁需求如何幫助亞洲工廠？依賴這種需求又有什麼風險？)"
+          "How could weaknesses in encryption technology affect ordinary people's daily lives? （加密技術的漏洞會如何影響普通人的日常生活？）",
+          "Why might AI be better than humans at finding security flaws in computer systems? （為什麼人工智能在發現電腦系統保安漏洞方面可能比人類更有效？）"
         ],
         "lv3": [
-          "Should Asian countries try to reduce their reliance on selling technology goods to other nations? What are the advantages and disadvantages of doing so? (亞洲國家是否應嘗試減少依賴向其他國家出口科技產品？這樣做有什麼利弊？)",
-          "Is it fair that rules made by one powerful country, like US AI regulations, can directly impact the livelihoods of workers in many other countries? Explain your view. (一個強大國家制定的規則（如美國的AI法規）可以直接影響其他許多國家工人的生計，這樣公平嗎？請說明你的看法。)"
+          "Should countries be allowed to use AI to search for security weaknesses in other nations' systems? Is this a form of research or a form of attack? （各國是否應該被允許使用人工智能搜尋其他國家系統的保安漏洞？這是研究還是攻擊行為？）",
+          "If AI can break today's encryption, what responsibilities do technology companies and governments have to protect citizens' data? （如果人工智能能夠破解現有的加密技術，科技公司和政府有什麼責任保護市民的數據？）"
         ]
       }
     },
     {
-      "id": "2026-12-03-en-2",
+      "id": "2026-12-04-en-2",
       "lang": "en",
-      "source": "Hong Kong Free Press",
-      "sourceUrl": "https://hongkongfp.com/2026/12/02/hong-kong-plans-mandatory-data-breach-reporting-law-after-wave-of-cyberattacks/",
-      "flag": "🇭🇰",
-      "date": "2026-12-02",
-      "adaptedFrom": "Hong Kong Free Press, 2 December 2026",
-      "title": "Hong Kong Plans New Law to Force Companies to Report Data Leaks",
-      "summary": "Following a wave of cyberattacks on organisations in Hong Kong, the government is considering a new law that would require companies to report data breaches promptly. The Office of the Privacy Commissioner for Personal Data and government officials are reviewing the existing Personal Data Ordinance, and plan to present proposed changes to lawmakers on 21 December. Recent incidents exposed private information belonging to hundreds of thousands of people, including data linked to an Octopus card system and a hospital. The proposed rules aim to ensure that residents are notified quickly after a breach so they can protect themselves against fraud and identity theft.",
+      "source": "Antara News",
+      "sourceUrl": "https://en.antaranews.com/news/446563/indonesia-honors-2018-schools-for-sustainable-eco-friendly-practices",
+      "flag": "🌏",
+      "date": "2026-12-04",
+      "adaptedFrom": "Antara News",
+      "title": "Indonesia Gives Green Awards to Over 2,000 Schools for Protecting the Environment",
+      "summary": "Indonesia's Ministry of Environment has presented special green awards to more than 2,000 schools and Islamic schools across the country, recognising them for teaching students to care for nature and adopt eco-friendly habits. Called the Adiwiyata Awards, the prizes were given to 1,724 schools across 32 provinces, with East Java receiving the most. An additional 3,054 schools were also given early recognition for joining the country's nature conservation movement — beating the original target by about 15 percent. Officials hope these schools will inspire more young Indonesians to protect the environment for future generations.",
       "questions": {
         "lv1": [
-          "What type of new law is the Hong Kong government considering to protect people's personal information? (香港政府正考慮制定哪類新法律來保護市民的個人資料？)",
-          "What is one example of an organisation in Hong Kong whose data was recently breached? (請舉出一個最近在香港發生資料外洩的機構例子。)"
+          "What is the name of the green award given to eco-friendly schools in Indonesia? （印度尼西亞頒發給環保學校的獎項叫什麼名稱？）",
+          "How many schools received the main Adiwiyata Award this year? （今年有多少所學校獲得了主要的阿迪維亞塔獎？）"
         ],
         "lv2": [
-          "Why is it important for people to be informed quickly when their personal data has been leaked? (為什麼在個人資料外洩後，市民需要盡快獲得通知？)",
-          "How might a law requiring companies to report data breaches change the way organisations handle and store personal information? (要求公司申報資料外洩的法律，可能如何改變機構處理和儲存個人資料的方式？)"
+          "Why do you think the Indonesian government chose to give these awards to schools specifically, rather than to companies or adults? （你認為印度尼西亞政府為什麼選擇特別向學校頒發這些獎項，而不是向企業或成年人頒發？）",
+          "How can schools help students develop eco-friendly habits that they carry into adult life? （學校如何幫助學生養成環保習慣，讓他們在成年後繼續實踐？）"
         ],
         "lv3": [
-          "Some companies argue that being legally forced to disclose data breaches quickly could unfairly damage their reputation. Do you think people's right to know should outweigh business concerns? (部分公司認為被法律強制迅速披露資料外洩事故可能對其聲譽造成不公平的傷害。你認為市民的知情權是否應凌駕於商業考慮之上？)",
-          "In an increasingly digital world, who bears the greatest responsibility for keeping personal data safe — governments, companies, or individual users? Use examples to support your answer. (在日益數碼化的世界，誰應為保護個人資料安全承擔最大責任——政府、企業還是個人用戶？請用例子支持你的答案。)"
+          "Is giving awards to schools an effective way to encourage environmental protection, or are there better approaches governments could take? （向學校頒發獎項是鼓勵環境保護的有效方法嗎？還是政府可以採取更好的做法？）",
+          "Should eco-friendly education be made compulsory in all schools worldwide? What are the benefits and drawbacks of such a policy? （環保教育是否應該在全球所有學校成為必修科目？這樣的政策有什麼好處和壞處？）"
         ]
       }
     },
     {
-      "id": "2026-12-03-zh-1",
+      "id": "2026-12-04-zh-1",
       "lang": "zh",
       "source": "明報",
-      "sourceUrl": "https://news.mingpao.com/ins/%E6%B8%AF%E8%81%9E/section/20261202/s00001",
+      "sourceUrl": "https://news.mingpao.com/ins/%E6%B8%AF%E8%81%9E/article/20261203/s00001/1796313208790/%E4%B8%AD%E5%A4%A7%E9%86%AB%E5%AD%B8%E9%99%A2-%E3%80%8C%E5%AD%A4%E7%AB%8B%E6%80%A7%E5%BF%AB%E9%80%9F%E7%9C%BC%E5%8B%95%E7%9D%A1%E7%9C%A0%E8%A1%8C%E7%82%BA%E9%9A%9C%E7%A4%99%E3%80%8D%E8%80%85%E8%80%85%E8%85%A6%E9%80%80%E5%8C%96%E9%A2%A8%E9%9A%AA%E9%AB%98%E8%BF%9110%E5%80%8D",
       "flag": "🇭🇰",
-      "date": "2026-12-02",
-      "adaptedFrom": "明報，2026年12月2日",
-      "title": "八達通系統遭入侵　逾60萬項資料及700份身份證副本外洩",
-      "summary": "香港八達通系統遭受網絡攻擊，造成嚴重個人資料外洩事故。事件導致約700名個人八達通申請人的身份證副本曝光，另有逾60萬項收款人資料受波及。四大監管機構隨即呼籲市民提高警覺，防範詐騙分子利用外洩資料行騙。專家建議市民留意可疑電話及訊息，並定期檢查個人帳戶動態。政府表示正積極研究加強網絡安全的新措施，以更有效保障市民私隱及個人資料安全，避免同類事件再度發生。",
+      "date": "2026-12-04",
+      "adaptedFrom": "明報",
+      "title": "香港中大研究：睡眠中「說夢話打人」者患腦退化風險高近十倍",
+      "summary": "香港中文大學醫學院最新研究發現，患有「孤立性快速眼動睡眠行為障礙」（iRBD）的人士，出現腦退化症的風險比一般人高出接近十倍。這種睡眠障礙患者在熟睡時會不自覺地大聲說話、喊叫，甚至手腳亂動。研究團隊追蹤超過二百名人士近七年，發現iRBD患者日後患上柏金遜症或認知障礙症的機會大增。專家建議市民若發現家人有異常睡眠行為，應盡早求醫檢查及跟進。",
       "questions": {
         "lv1": [
-          "今次八達通資料外洩事件，大約有多少項收款人資料受到影響？",
-          "事件中，哪類個人身份文件的副本遭到外洩？"
+          "什麼是「孤立性快速眼動睡眠行為障礙」？",
+          "研究發現這種睡眠障礙患者患腦退化症的風險是一般人的多少倍？"
         ],
         "lv2": [
-          "為什麼身份證副本外洩後，市民容易成為詐騙的目標？騙徒可能如何利用這些資料？",
-          "監管機構呼籲市民「提高警覺」，你認為市民應採取哪些具體措施保護自己？"
+          "為什麼及早發現睡眠行為障礙對預防腦退化症如此重要？",
+          "這項研究對香港長者的健康護理有什麼啟示？"
         ],
         "lv3": [
-          "有人認為，企業和機構收集過多用戶個人資料，本身已構成一大安全風險。你認為機構應收集多少個人資料才算合理？應如何在提供服務與保護私隱之間取得平衡？",
-          "政府、企業和個人，在保護個人資料安全方面各自扮演什麼角色？你認為誰應承擔最大責任？為什麼？"
+          "如果一個人被診斷為iRBD患者，社會和醫療系統應如何為他們提供支援？",
+          "科學家應否優先研究腦退化症的預防還是治療？請說明你的立場。"
         ]
       }
     },
     {
-      "id": "2026-12-03-zh-2",
+      "id": "2026-12-04-zh-2",
       "lang": "zh",
       "source": "星島日報",
-      "sourceUrl": "https://www.singtaousa.com/news/china-news/",
+      "sourceUrl": "https://www.singtaousa.com/2026/12/03/news/usa/news-bitcoin-plunge-quantum-computing-cryptocurrency-security-threat/",
       "flag": "🇭🇰",
-      "date": "2026-12-02",
-      "adaptedFrom": "星島日報，2026年12月2日",
-      "title": "港府推18項新措施堵截資料外洩　全面提升網絡安全保障",
-      "summary": "面對近期多宗波及本港不同機構的個人資料外洩事故，香港政府宣布推出18項新措施，全面加強個人資料保護及網絡安全工作。創新科技及工業局局長孫東教授主持記者會，向公眾說明政策細節。今次事故影響包括八達通在內的多個機構，大批市民的個人資料受波及。新措施要求相關機構在發生外洩事故後，必須更迅速地通報並採取補救行動，以減低市民損失，並提升整體網絡防護能力，保障市民私隱。",
+      "date": "2026-12-04",
+      "adaptedFrom": "星島日報",
+      "title": "人工智能或能破解加密技術　比特幣急挫市場憂慮升溫",
+      "summary": "美國政府近日發出警告，指人工智能（AI）技術的最新突破，有可能對現今廣泛使用的數碼加密系統構成嚴重威脅。消息令高度依賴加密技術的加密貨幣市場大受衝擊，比特幣價格在短時間內大幅下跌逾一成四。若加密系統的安全性被削弱，不單是加密貨幣受影響，所有透過互聯網運作的企業和個人資料亦可能面臨風險。市場人士擔心，AI技術的發展速度已超越現有的網絡安全防線。",
       "questions": {
         "lv1": [
-          "香港政府今次公布了多少項加強個人資料保護的新措施？",
-          "負責向公眾講解新措施詳情的政府官員是誰？"
+          "美國政府對人工智能技術發出了什麼警告？",
+          "比特幣在消息公布後價格有什麼變化？"
         ],
         "lv2": [
-          "政府為什麼要求機構在資料外洩後更迅速地通報市民？這樣做對市民有什麼好處？",
-          "你認為單靠政府推出新措施，能夠完全解決香港的網絡安全問題嗎？還需要哪些其他方面的配合？"
+          "為什麼人工智能能夠破解加密技術會對普通市民造成影響？",
+          "網絡安全專家和量子計算公司在這次事件中分別有什麼反應，原因是什麼？"
         ],
         "lv3": [
-          "有意見指，法律規管永遠趕不上黑客的技術進步，因此單靠立法無法有效保護個人資料。你同意這個看法嗎？除了法規，社會上還可以透過什麼方式提升網絡安全意識？",
-          "網絡安全問題日益嚴峻，你認為香港學校應否將網絡安全列為必修科目？這樣做對學生和社會有什麼潛在的好處與挑戰？"
+          "人工智能的發展為社會帶來很多好處，但同時也帶來潛在風險。我們應如何在鼓勵科技創新與保障公眾安全之間取得平衡？",
+          "如果現有的加密技術真的被人工智能破解，哪些群體將受到最嚴重的影響？政府應採取哪些措施應對？"
         ]
       }
     }

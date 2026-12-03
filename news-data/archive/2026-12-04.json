@@ -1,0 +1,107 @@
+{
+  "generated": "2026-12-04T05:57:40.554701+08:00",
+  "date": "2026-12-04",
+  "count": 4,
+  "articles": [
+    {
+      "id": "2026-12-04-en-1",
+      "lang": "en",
+      "source": "Reuters",
+      "sourceUrl": "https://sg.news.yahoo.com/latest-news-bulletin-december-3rd-170026139.html",
+      "flag": "🌐",
+      "date": "2026-12-04",
+      "adaptedFrom": "Reuters",
+      "title": "Chinese AI Finds Dozens of Weak Spots in Digital Security Systems",
+      "summary": "Scientists using Chinese artificial intelligence tools have discovered many hidden weaknesses in encryption technology — the digital locks that keep our private information safe online. Researchers say the AI was able to scan and test security systems far faster than humans can, spotting flaws that could allow bad actors to break into protected data. Governments and technology companies around the world are worried that if these weaknesses are not fixed quickly, sensitive information — including banking details, personal records, and government secrets — could be put at serious risk. Experts are now calling for urgent updates to global cybersecurity systems.",
+      "questions": {
+        "lv1": [
+          "What did Chinese AI tools discover about digital security systems? （中國人工智能工具發現了數碼保安系統的什麼問題？）",
+          "Why are governments and technology companies worried about this discovery? （為什麼各國政府和科技公司對這項發現感到憂慮？）"
+        ],
+        "lv2": [
+          "How could weaknesses in encryption technology affect ordinary people's daily lives? （加密技術的漏洞會如何影響普通人的日常生活？）",
+          "Why might AI be better than humans at finding security flaws in computer systems? （為什麼人工智能在發現電腦系統保安漏洞方面可能比人類更有效？）"
+        ],
+        "lv3": [
+          "Should countries be allowed to use AI to search for security weaknesses in other nations' systems? Is this a form of research or a form of attack? （各國是否應該被允許使用人工智能搜尋其他國家系統的保安漏洞？這是研究還是攻擊行為？）",
+          "If AI can break today's encryption, what responsibilities do technology companies and governments have to protect citizens' data? （如果人工智能能夠破解現有的加密技術，科技公司和政府有什麼責任保護市民的數據？）"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-04-en-2",
+      "lang": "en",
+      "source": "Antara News",
+      "sourceUrl": "https://en.antaranews.com/news/446563/indonesia-honors-2018-schools-for-sustainable-eco-friendly-practices",
+      "flag": "🌏",
+      "date": "2026-12-04",
+      "adaptedFrom": "Antara News",
+      "title": "Indonesia Gives Green Awards to Over 2,000 Schools for Protecting the Environment",
+      "summary": "Indonesia's Ministry of Environment has presented special green awards to more than 2,000 schools and Islamic schools across the country, recognising them for teaching students to care for nature and adopt eco-friendly habits. Called the Adiwiyata Awards, the prizes were given to 1,724 schools across 32 provinces, with East Java receiving the most. An additional 3,054 schools were also given early recognition for joining the country's nature conservation movement — beating the original target by about 15 percent. Officials hope these schools will inspire more young Indonesians to protect the environment for future generations.",
+      "questions": {
+        "lv1": [
+          "What is the name of the green award given to eco-friendly schools in Indonesia? （印度尼西亞頒發給環保學校的獎項叫什麼名稱？）",
+          "How many schools received the main Adiwiyata Award this year? （今年有多少所學校獲得了主要的阿迪維亞塔獎？）"
+        ],
+        "lv2": [
+          "Why do you think the Indonesian government chose to give these awards to schools specifically, rather than to companies or adults? （你認為印度尼西亞政府為什麼選擇特別向學校頒發這些獎項，而不是向企業或成年人頒發？）",
+          "How can schools help students develop eco-friendly habits that they carry into adult life? （學校如何幫助學生養成環保習慣，讓他們在成年後繼續實踐？）"
+        ],
+        "lv3": [
+          "Is giving awards to schools an effective way to encourage environmental protection, or are there better approaches governments could take? （向學校頒發獎項是鼓勵環境保護的有效方法嗎？還是政府可以採取更好的做法？）",
+          "Should eco-friendly education be made compulsory in all schools worldwide? What are the benefits and drawbacks of such a policy? （環保教育是否應該在全球所有學校成為必修科目？這樣的政策有什麼好處和壞處？）"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-04-zh-1",
+      "lang": "zh",
+      "source": "明報",
+      "sourceUrl": "https://news.mingpao.com/ins/%E6%B8%AF%E8%81%9E/article/20261203/s00001/1796313208790/%E4%B8%AD%E5%A4%A7%E9%86%AB%E5%AD%B8%E9%99%A2-%E3%80%8C%E5%AD%A4%E7%AB%8B%E6%80%A7%E5%BF%AB%E9%80%9F%E7%9C%BC%E5%8B%95%E7%9D%A1%E7%9C%A0%E8%A1%8C%E7%82%BA%E9%9A%9C%E7%A4%99%E3%80%8D%E8%80%85%E8%80%85%E8%85%A6%E9%80%80%E5%8C%96%E9%A2%A8%E9%9A%AA%E9%AB%98%E8%BF%9110%E5%80%8D",
+      "flag": "🇭🇰",
+      "date": "2026-12-04",
+      "adaptedFrom": "明報",
+      "title": "香港中大研究：睡眠中「說夢話打人」者患腦退化風險高近十倍",
+      "summary": "香港中文大學醫學院最新研究發現，患有「孤立性快速眼動睡眠行為障礙」（iRBD）的人士，出現腦退化症的風險比一般人高出接近十倍。這種睡眠障礙患者在熟睡時會不自覺地大聲說話、喊叫，甚至手腳亂動。研究團隊追蹤超過二百名人士近七年，發現iRBD患者日後患上柏金遜症或認知障礙症的機會大增。專家建議市民若發現家人有異常睡眠行為，應盡早求醫檢查及跟進。",
+      "questions": {
+        "lv1": [
+          "什麼是「孤立性快速眼動睡眠行為障礙」？",
+          "研究發現這種睡眠障礙患者患腦退化症的風險是一般人的多少倍？"
+        ],
+        "lv2": [
+          "為什麼及早發現睡眠行為障礙對預防腦退化症如此重要？",
+          "這項研究對香港長者的健康護理有什麼啟示？"
+        ],
+        "lv3": [
+          "如果一個人被診斷為iRBD患者，社會和醫療系統應如何為他們提供支援？",
+          "科學家應否優先研究腦退化症的預防還是治療？請說明你的立場。"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-04-zh-2",
+      "lang": "zh",
+      "source": "星島日報",
+      "sourceUrl": "https://www.singtaousa.com/2026/12/03/news/usa/news-bitcoin-plunge-quantum-computing-cryptocurrency-security-threat/",
+      "flag": "🇭🇰",
+      "date": "2026-12-04",
+      "adaptedFrom": "星島日報",
+      "title": "人工智能或能破解加密技術　比特幣急挫市場憂慮升溫",
+      "summary": "美國政府近日發出警告，指人工智能（AI）技術的最新突破，有可能對現今廣泛使用的數碼加密系統構成嚴重威脅。消息令高度依賴加密技術的加密貨幣市場大受衝擊，比特幣價格在短時間內大幅下跌逾一成四。若加密系統的安全性被削弱，不單是加密貨幣受影響，所有透過互聯網運作的企業和個人資料亦可能面臨風險。市場人士擔心，AI技術的發展速度已超越現有的網絡安全防線。",
+      "questions": {
+        "lv1": [
+          "美國政府對人工智能技術發出了什麼警告？",
+          "比特幣在消息公布後價格有什麼變化？"
+        ],
+        "lv2": [
+          "為什麼人工智能能夠破解加密技術會對普通市民造成影響？",
+          "網絡安全專家和量子計算公司在這次事件中分別有什麼反應，原因是什麼？"
+        ],
+        "lv3": [
+          "人工智能的發展為社會帶來很多好處，但同時也帶來潛在風險。我們應如何在鼓勵科技創新與保障公眾安全之間取得平衡？",
+          "如果現有的加密技術真的被人工智能破解，哪些群體將受到最嚴重的影響？政府應採取哪些措施應對？"
+        ]
+      }
+    }
+  ]
+}
