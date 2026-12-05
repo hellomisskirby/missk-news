@@ -1,0 +1,107 @@
+{
+  "generated": "2026-12-05T12:03:22.003121+08:00",
+  "date": "2026-12-05",
+  "count": 4,
+  "articles": [
+    {
+      "id": "2026-12-05-en-1",
+      "lang": "en",
+      "source": "South China Morning Post",
+      "sourceUrl": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3290001/hong-kong-accountants-body-hacked-data-110000-members-stolen",
+      "flag": "🇬🇧",
+      "date": "2026-12-05",
+      "adaptedFrom": "South China Morning Post",
+      "title": "Hackers Steal Personal Data of 110,000 Members of Hong Kong Accountants' Body",
+      "summary": "The Hong Kong Institute of Certified Public Accountants announced on Saturday that its computer systems were illegally broken into by hackers. Around 110,000 current and former members, as well as student members, had their personal information stolen. The stolen data includes names, ID card numbers, home addresses, phone numbers and email addresses. The organisation reported the incident to police and the Privacy Commissioner's Office. It has also taken emergency steps such as strengthening firewalls, resetting passwords and conducting a full security review to prevent further damage.",
+      "questions": {
+        "lv1": [
+          "What is the Hong Kong Institute of Certified Public Accountants? (香港會計師公會是什麼機構？)",
+          "How many people had their personal data stolen in this cyberattack? (今次網絡攻擊中有多少人的個人資料被盜？)"
+        ],
+        "lv2": [
+          "Why is it harmful when personal information such as ID card numbers and addresses is stolen by hackers? (為什麼身份證號碼和地址等個人資料被黑客盜取是有害的？)",
+          "What actions did the HKICPA take after discovering the cyberattack, and do you think those steps were enough? (香港會計師公會在發現網絡攻擊後採取了哪些行動？你認為這些步驟是否足夠？)"
+        ],
+        "lv3": [
+          "Should professional organisations be legally required to meet minimum cybersecurity standards before a data breach occurs, rather than only acting after one? Discuss who should be responsible for protecting people's data. (專業機構是否應在資料外洩發生之前，依法達到最低網絡安全標準，而非事後才作出回應？請討論誰應負責保護市民資料。)",
+          "In an age of increasing cyberattacks, some people say individuals must take more responsibility for protecting their own data, while others say organisations carry the main duty. Which view do you agree with, and why? (在網絡攻擊日益增多的時代，有人認為個人應承擔更多保護自身資料的責任，也有人認為機構負有主要責任。你同意哪種觀點？為什麼？)"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-05-en-2",
+      "lang": "en",
+      "source": "AP News",
+      "sourceUrl": "https://apnews.com/article/china-yak-solar-vest-qinghai-winter-plateau-livestock",
+      "flag": "🇬🇧",
+      "date": "2026-12-05",
+      "adaptedFrom": "AP News",
+      "title": "Chinese Scientists Invent Solar-Powered Vests to Help Yaks Stay Warm in Winter",
+      "summary": "Researchers in Qinghai, China, have developed a special vest for yaks that uses solar energy to produce warmth during cold winters on the high plateau. Every winter, yaks lose body weight because of freezing temperatures, which causes problems for the herders who depend on them. The new invention, known as a photovoltaic vest, captures sunlight and turns it into heat to keep the animals comfortable. Scientists hope this creative solution will help yaks stay healthier throughout winter, improving the lives of local farming communities who rely on these animals for their income.",
+      "questions": {
+        "lv1": [
+          "In which part of China did scientists create the solar-powered yak vest? (中國科學家在哪個地方研發了太陽能氂牛背心？)",
+          "Why do yaks lose body weight during winter on the plateau? (高原上的氂牛為什麼在冬天會體重下降？)"
+        ],
+        "lv2": [
+          "How does the solar-powered vest help yaks, and why does this matter for the herders who look after them? (太陽能背心如何幫助氂牛？這對照料牠們的牧民有什麼重要性？)",
+          "Can you think of other situations where solar-powered technology could help animals or farmers in cold or remote areas? (你能想到其他情況，太陽能科技可以在寒冷或偏遠地區幫助動物或農民嗎？)"
+        ],
+        "lv3": [
+          "Using technology to help livestock survive harsh winters may be innovative, but some argue we should focus more on tackling the root causes of extreme cold and climate change instead. Which approach do you think matters more, and why? (利用科技幫助牲畜在惡劣冬天生存或許很有創意，但有人認為我們更應專注解決極端氣候和氣候變化的根本原因。你認為哪種做法更重要？為什麼？)",
+          "Is it ethical to use animals such as yaks as working livestock, even if we try to improve their welfare with new technology? Consider different cultural, environmental and ethical perspectives. (即使我們嘗試用新科技改善氂牛的福祉，將牠們飼養為工作牲畜是否合乎道德？請考慮不同的文化、環境及道德觀點。)"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-05-zh-1",
+      "lang": "zh",
+      "source": "明報",
+      "sourceUrl": "https://news.mingpao.com/ins/%E6%B8%AF%E8%81%9E/article/20261205/s00001/1796433106566/%E9%A6%99%E6%B8%AF%E6%9C%83%E8%A8%88%E5%B8%AB%E5%85%AC%E6%9C%83%E8%B3%87%E8%A8%8A%E7%B3%BB%E7%B5%B1%E9%81%AD%E9%BB%91%E5%AE%A2%E5%85%A5%E4%BE%B5-%E6%B6%8911%E8%90%AC%E4%BA%BA%E8%B3%87%E6%96%99-%E5%B7%B2%E5%A0%B1%E8%AD%A6%E5%8F%8A%E9%80%9A%E5%A0%B1%E7%A7%81%E9%9A%B1%E7%BD%B2",
+      "flag": "🇭🇰",
+      "date": "2026-12-05",
+      "adaptedFrom": "明報",
+      "title": "香港會計師公會遭黑客入侵　逾11萬人個人資料外洩",
+      "summary": "香港會計師公會今日（5日）公布，其資訊系統遭黑客惡意入侵，約11萬名現任及前任會員與學生成員的個人資料遭到非法存取及盜取，涉及姓名、身份證號碼、聯絡地址、電話及電郵地址等敏感資訊。公會發現事故後即時啟動應急機制，包括加強防火牆保護、重設帳戶密碼及展開全面系統安全評估。事件已通報個人資料私隱專員公署、會計及財務匯報局，並已向警方報案。",
+      "questions": {
+        "lv1": [
+          "今次黑客入侵事件影響了多少名香港會計師公會的成員？",
+          "公會發現被入侵後通報了哪些機構？"
+        ],
+        "lv2": [
+          "黑客盜取個人資料後，可能對受害人造成哪些傷害？",
+          "香港會計師公會採取了哪些緊急措施應對事件？你認為這些措施是否足夠保障成員安全？"
+        ],
+        "lv3": [
+          "在數碼化時代，專業機構應如何平衡資訊科技帶來的便利與保護成員個人私隱的責任？請從機構及個人兩個角度加以討論。",
+          "有人認為香港應立法強制要求各類機構達到最低網絡安全標準，否則須承擔法律責任；也有人認為過多監管會阻礙創新。你認為哪種做法對社會更有利？"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-05-zh-2",
+      "lang": "zh",
+      "source": "星島日報",
+      "sourceUrl": "https://www.singtaousa.com/2026/12/04/news/china/customs-lukshu-intercepts-smuggled-live-birds/",
+      "flag": "🇭🇰",
+      "date": "2026-12-05",
+      "adaptedFrom": "星島日報",
+      "title": "海關羅湖截獲37隻走私活雀鳥　內地男旅客當場被捕",
+      "summary": "香港海關人員日前在羅湖管制站入境大堂進行例行清關檢查，截查一名44歲內地男旅客，在其行李內發現多個鳥籠，共藏有37隻懷疑非法進口的活雀鳥，估計市值約3.9萬港元。涉案男子當場被捕，案件已移交漁農自然護理署跟進調查。海關提醒公眾，未持有效健康證明書而攜帶禽鳥入境香港屬於違法行為，違例者最高可被罰款2.5萬港元。",
+      "questions": {
+        "lv1": [
+          "今次走私活雀鳥案在哪個口岸被海關人員截獲？",
+          "被捕的內地男旅客行李中藏有多少隻活雀鳥？"
+        ],
+        "lv2": [
+          "為什麼攜帶禽鳥入境香港必須持有有效健康證明書？這與保障公共衛生有什麼關係？",
+          "走私活動對香港生態環境和市民健康可能造成哪些風險？"
+        ],
+        "lv3": [
+          "走私野生動物不但違法，更可能危害本地生態及公共衛生。你認為香港現行法例的罰則是否足以阻嚇走私行為？應如何改善執法或教育工作？",
+          "有觀點認為應大幅提高走私動物的刑罰以收阻嚇之效，但也有人主張加強公眾教育才是治本之道。你認為哪種方法更能有效減少走私活動？請說明理由。"
+        ]
+      }
+    }
+  ]
+}

@@ -1,105 +1,105 @@
 {
-  "generated": "2026-12-04T19:24:20.876973+08:00",
-  "date": "2026-12-04",
+  "generated": "2026-12-05T12:03:22.003121+08:00",
+  "date": "2026-12-05",
   "count": 4,
   "articles": [
     {
-      "id": "2026-12-04-en-1",
+      "id": "2026-12-05-en-1",
       "lang": "en",
-      "source": "Reuters",
-      "sourceUrl": "https://sg.news.yahoo.com/latest-news-bulletin-december-4th-060032679.html",
+      "source": "South China Morning Post",
+      "sourceUrl": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3290001/hong-kong-accountants-body-hacked-data-110000-members-stolen",
       "flag": "🇬🇧",
-      "date": "2026-12-04",
-      "adaptedFrom": "Reuters",
-      "title": "Japanese Court Recognises Same-Sex Marriage From Overseas in Historic First",
-      "summary": "A family court in Japan has officially recognised a same-sex marriage that took place in another country. The couple's lawyers believe this may be the first ruling of its kind in Japan. Same-sex marriage is not currently legal in Japan itself, but this decision shows that courts can acknowledge such marriages when they happen abroad. Many people in Japan and around the world are watching closely, as this ruling could encourage further changes to laws about marriage equality in Japan in the future. The case has sparked important conversations about fairness and equal rights for all families.",
+      "date": "2026-12-05",
+      "adaptedFrom": "South China Morning Post",
+      "title": "Hackers Steal Personal Data of 110,000 Members of Hong Kong Accountants' Body",
+      "summary": "The Hong Kong Institute of Certified Public Accountants announced on Saturday that its computer systems were illegally broken into by hackers. Around 110,000 current and former members, as well as student members, had their personal information stolen. The stolen data includes names, ID card numbers, home addresses, phone numbers and email addresses. The organisation reported the incident to police and the Privacy Commissioner's Office. It has also taken emergency steps such as strengthening firewalls, resetting passwords and conducting a full security review to prevent further damage.",
       "questions": {
         "lv1": [
-          "What did the Japanese family court decide about the same-sex marriage? (日本家庭法院對這段同性婚姻作出了什麼裁決？)",
-          "Where did the marriage that the court recognised take place — in Japan or another country? (法院認可的婚姻是在日本還是在其他國家舉行的？)"
+          "What is the Hong Kong Institute of Certified Public Accountants? (香港會計師公會是什麼機構？)",
+          "How many people had their personal data stolen in this cyberattack? (今次網絡攻擊中有多少人的個人資料被盜？)"
         ],
         "lv2": [
-          "Why do you think this court ruling is considered historic or important for Japan? (你認為為什麼這個裁決對日本來說是重要的歷史性時刻？)",
-          "How might this ruling affect people who support equal rights for same-sex couples in Japan? (這個裁決可能如何影響日本支持同性伴侶平等權利的人？)"
+          "Why is it harmful when personal information such as ID card numbers and addresses is stolen by hackers? (為什麼身份證號碼和地址等個人資料被黑客盜取是有害的？)",
+          "What actions did the HKICPA take after discovering the cyberattack, and do you think those steps were enough? (香港會計師公會在發現網絡攻擊後採取了哪些行動？你認為這些步驟是否足夠？)"
         ],
         "lv3": [
-          "Some people believe marriage should only be between a man and a woman, while others argue all couples deserve equal rights. What different values are at the heart of this debate, and how should society balance them? (有些人認為婚姻只應在男女之間，另一些人則主張所有伴侶都應享有平等權利。這場辯論背後涉及哪些不同的價值觀？社會應如何取得平衡？)",
-          "Should courts have the power to change social norms by recognising rights that are not yet written into law? What are the advantages and risks of judges making such decisions? (法院是否應有權通過認可法律上尚未明文規定的權利來改變社會規範？法官作出此類裁決有何利弊？)"
+          "Should professional organisations be legally required to meet minimum cybersecurity standards before a data breach occurs, rather than only acting after one? Discuss who should be responsible for protecting people's data. (專業機構是否應在資料外洩發生之前，依法達到最低網絡安全標準，而非事後才作出回應？請討論誰應負責保護市民資料。)",
+          "In an age of increasing cyberattacks, some people say individuals must take more responsibility for protecting their own data, while others say organisations carry the main duty. Which view do you agree with, and why? (在網絡攻擊日益增多的時代，有人認為個人應承擔更多保護自身資料的責任，也有人認為機構負有主要責任。你同意哪種觀點？為什麼？)"
         ]
       }
     },
     {
-      "id": "2026-12-04-en-2",
+      "id": "2026-12-05-en-2",
       "lang": "en",
-      "source": "Reuters",
-      "sourceUrl": "https://sg.news.yahoo.com/latest-news-bulletin-december-4th-060032679.html",
+      "source": "AP News",
+      "sourceUrl": "https://apnews.com/article/china-yak-solar-vest-qinghai-winter-plateau-livestock",
       "flag": "🇬🇧",
-      "date": "2026-12-04",
-      "adaptedFrom": "Reuters",
-      "title": "Australian Supermarket Woolworths Hit by Cyber Attack Exposing 14 Million Customers",
-      "summary": "Australia's well-known supermarket chain Woolworths has revealed that a cyber-security attack exposed the personal information of around 14 million customers from its membership database. The incident raised serious concerns about how companies store and protect private data online. Cyber attacks like this one can put people's names, email addresses, and other details into the hands of criminals. Experts say this case is a reminder that both businesses and individuals need to take online safety seriously. Woolworths has begun investigating the breach and contacting customers whose information may have been affected.",
+      "date": "2026-12-05",
+      "adaptedFrom": "AP News",
+      "title": "Chinese Scientists Invent Solar-Powered Vests to Help Yaks Stay Warm in Winter",
+      "summary": "Researchers in Qinghai, China, have developed a special vest for yaks that uses solar energy to produce warmth during cold winters on the high plateau. Every winter, yaks lose body weight because of freezing temperatures, which causes problems for the herders who depend on them. The new invention, known as a photovoltaic vest, captures sunlight and turns it into heat to keep the animals comfortable. Scientists hope this creative solution will help yaks stay healthier throughout winter, improving the lives of local farming communities who rely on these animals for their income.",
       "questions": {
         "lv1": [
-          "How many Woolworths customers had their information exposed in the cyber attack? (有多少名Woolworths顧客的資料在網絡攻擊中外洩？)",
-          "What kind of company is Woolworths, and which country is it from? (Woolworths是什麼類型的公司？它來自哪個國家？)"
+          "In which part of China did scientists create the solar-powered yak vest? (中國科學家在哪個地方研發了太陽能氂牛背心？)",
+          "Why do yaks lose body weight during winter on the plateau? (高原上的氂牛為什麼在冬天會體重下降？)"
         ],
         "lv2": [
-          "Why is it dangerous when a company's customer database is accessed by hackers? What kind of harm could it cause to ordinary people? (當公司的顧客資料庫遭黑客入侵時，為什麼會帶來危險？這對普通人可能造成什麼傷害？)",
-          "What steps do you think companies should take to better protect customers' personal data before a cyber attack happens? (你認為公司應在網絡攻擊發生之前採取什麼措施，以更好地保護顧客的個人資料？)"
+          "How does the solar-powered vest help yaks, and why does this matter for the herders who look after them? (太陽能背心如何幫助氂牛？這對照料牠們的牧民有什麼重要性？)",
+          "Can you think of other situations where solar-powered technology could help animals or farmers in cold or remote areas? (你能想到其他情況，太陽能科技可以在寒冷或偏遠地區幫助動物或農民嗎？)"
         ],
         "lv3": [
-          "When companies suffer data breaches, who should bear the greatest responsibility — the hackers, the company, or the government for not regulating data security strictly enough? Argue your position. (當公司發生資料外洩事故時，誰應承擔最大責任——黑客、公司，還是政府未能嚴格規管資料安全？請闡述你的立場。)",
-          "Some people suggest that companies should collect as little personal data as possible to reduce the risks of data breaches. Others argue that more data helps businesses serve customers better. How should we balance privacy with convenience? (有人建議公司應盡量少收集個人資料，以降低資料外洩的風險；另一些人則認為更多資料有助企業更好地服務顧客。我們應如何在私隱與便利之間取得平衡？)"
+          "Using technology to help livestock survive harsh winters may be innovative, but some argue we should focus more on tackling the root causes of extreme cold and climate change instead. Which approach do you think matters more, and why? (利用科技幫助牲畜在惡劣冬天生存或許很有創意，但有人認為我們更應專注解決極端氣候和氣候變化的根本原因。你認為哪種做法更重要？為什麼？)",
+          "Is it ethical to use animals such as yaks as working livestock, even if we try to improve their welfare with new technology? Consider different cultural, environmental and ethical perspectives. (即使我們嘗試用新科技改善氂牛的福祉，將牠們飼養為工作牲畜是否合乎道德？請考慮不同的文化、環境及道德觀點。)"
         ]
       }
     },
     {
-      "id": "2026-12-04-zh-1",
+      "id": "2026-12-05-zh-1",
       "lang": "zh",
       "source": "明報",
-      "sourceUrl": "https://news.mingpao.com/pns/%E6%95%99%E8%82%B2/section/20261204/s00011",
+      "sourceUrl": "https://news.mingpao.com/ins/%E6%B8%AF%E8%81%9E/article/20261205/s00001/1796433106566/%E9%A6%99%E6%B8%AF%E6%9C%83%E8%A8%88%E5%B8%AB%E5%85%AC%E6%9C%83%E8%B3%87%E8%A8%8A%E7%B3%BB%E7%B5%B1%E9%81%AD%E9%BB%91%E5%AE%A2%E5%85%A5%E4%BE%B5-%E6%B6%8911%E8%90%AC%E4%BA%BA%E8%B3%87%E6%96%99-%E5%B7%B2%E5%A0%B1%E8%AD%A6%E5%8F%8A%E9%80%9A%E5%A0%B1%E7%A7%81%E9%9A%B1%E7%BD%B2",
       "flag": "🇭🇰",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "adaptedFrom": "明報",
-      "title": "中大研究：發夢時手腳亂動的人 患腦退化症風險高出十倍",
-      "summary": "香港中文大學醫學院今日發表最新研究成果，發現人體腸道內的微生態環境與大腦健康息息相關。研究指出，部分人在睡眠中進入快速眼動（REM）睡眠階段時，會出現揮拳、踢腳等異常行為，這類人士患上腦退化症的風險，比一般人高出約十倍。科學家認為，腸道微生物的變化可能影響大腦神經，並建議市民留意睡眠質素，如有異常行為應盡早求醫，以便及早預防腦部退化。",
+      "title": "香港會計師公會遭黑客入侵　逾11萬人個人資料外洩",
+      "summary": "香港會計師公會今日（5日）公布，其資訊系統遭黑客惡意入侵，約11萬名現任及前任會員與學生成員的個人資料遭到非法存取及盜取，涉及姓名、身份證號碼、聯絡地址、電話及電郵地址等敏感資訊。公會發現事故後即時啟動應急機制，包括加強防火牆保護、重設帳戶密碼及展開全面系統安全評估。事件已通報個人資料私隱專員公署、會計及財務匯報局，並已向警方報案。",
       "questions": {
         "lv1": [
-          "根據中大的研究，發夢時手腳亂動的人患上哪種疾病的風險會增加？",
-          "中大醫學院發現腸道微生態與人體哪個器官的健康有關聯？"
+          "今次黑客入侵事件影響了多少名香港會計師公會的成員？",
+          "公會發現被入侵後通報了哪些機構？"
         ],
         "lv2": [
-          "為什麼科學家認為腸道健康可能影響我們的腦部？這項發現對預防腦退化症有什麼意義？",
-          "如果你發現家人在睡覺時經常手腳亂動，你認為應該怎樣處理？為什麼盡早求醫很重要？"
+          "黑客盜取個人資料後，可能對受害人造成哪些傷害？",
+          "香港會計師公會採取了哪些緊急措施應對事件？你認為這些措施是否足夠保障成員安全？"
         ],
         "lv3": [
-          "這項研究說明了早期預防疾病的重要性。你認為政府和學校應如何推廣腦部健康意識，讓市民及早察覺潛在風險？",
-          "科學研究需要大量資源和時間，但成果未必立竿見影。你認為社會應如何分配資源，在基礎科學研究與解決即時社會問題之間取得平衡？"
+          "在數碼化時代，專業機構應如何平衡資訊科技帶來的便利與保護成員個人私隱的責任？請從機構及個人兩個角度加以討論。",
+          "有人認為香港應立法強制要求各類機構達到最低網絡安全標準，否則須承擔法律責任；也有人認為過多監管會阻礙創新。你認為哪種做法對社會更有利？"
         ]
       }
     },
     {
-      "id": "2026-12-04-zh-2",
+      "id": "2026-12-05-zh-2",
       "lang": "zh",
-      "source": "明報",
-      "sourceUrl": "https://news.mingpao.com/pns/%E6%B8%AF%E8%81%9E/section/20261204/s00002",
+      "source": "星島日報",
+      "sourceUrl": "https://www.singtaousa.com/2026/12/04/news/china/customs-lukshu-intercepts-smuggled-live-birds/",
       "flag": "🇭🇰",
-      "date": "2026-12-04",
-      "adaptedFrom": "明報",
-      "title": "國際刑警組織大會香港閉幕　AI被用於犯罪成焦點議題",
-      "summary": "國際刑警組織（INTERPOL）第94屆全體大會昨日在香港圓滿閉幕，為期四天的會議聚焦多個全球治安議題，其中人工智能（AI）被不法分子利用的問題備受關注。大會主任指出，AI技術正被犯罪份子用作自動入侵系統漏洞的工具，市民在日常生活中須加強防範。香港警務學院更獲選為國際刑警的官方培訓合作夥伴，明年大會將移師卡塔爾首都多哈舉行。",
+      "date": "2026-12-05",
+      "adaptedFrom": "星島日報",
+      "title": "海關羅湖截獲37隻走私活雀鳥　內地男旅客當場被捕",
+      "summary": "香港海關人員日前在羅湖管制站入境大堂進行例行清關檢查，截查一名44歲內地男旅客，在其行李內發現多個鳥籠，共藏有37隻懷疑非法進口的活雀鳥，估計市值約3.9萬港元。涉案男子當場被捕，案件已移交漁農自然護理署跟進調查。海關提醒公眾，未持有效健康證明書而攜帶禽鳥入境香港屬於違法行為，違例者最高可被罰款2.5萬港元。",
       "questions": {
         "lv1": [
-          "今次國際刑警組織全體大會在哪個城市舉行？",
-          "會議上提到人工智能被用於什麼不好的目的？"
+          "今次走私活雀鳥案在哪個口岸被海關人員截獲？",
+          "被捕的內地男旅客行李中藏有多少隻活雀鳥？"
         ],
         "lv2": [
-          "為什麼人工智能被犯罪份子利用會令執法人員感到擔憂？這與傳統犯罪手法有何不同？",
-          "香港警務學院獲選為國際刑警的培訓夥伴，你認為這對香港有什麼好處？"
+          "為什麼攜帶禽鳥入境香港必須持有有效健康證明書？這與保障公共衛生有什麼關係？",
+          "走私活動對香港生態環境和市民健康可能造成哪些風險？"
         ],
         "lv3": [
-          "人工智能既可幫助警方打擊罪案，也可被犯罪份子利用。你認為社會應如何制定規則，確保AI技術用於正途而非作惡？",
-          "國際間的執法合作（如國際刑警組織）對打擊跨國罪案至關重要，但各國在主權和資訊共享之間存在張力。你認為各國應在多大程度上共享情報？這樣做有什麼潛在風險？"
+          "走私野生動物不但違法，更可能危害本地生態及公共衛生。你認為香港現行法例的罰則是否足以阻嚇走私行為？應如何改善執法或教育工作？",
+          "有觀點認為應大幅提高走私動物的刑罰以收阻嚇之效，但也有人主張加強公眾教育才是治本之道。你認為哪種方法更能有效減少走私活動？請說明理由。"
         ]
       }
     }
