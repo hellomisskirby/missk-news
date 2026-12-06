@@ -1,105 +1,105 @@
 {
-  "generated": "2026-12-05T12:03:22.003121+08:00",
-  "date": "2026-12-05",
+  "generated": "2026-12-06T11:40:00.571669+08:00",
+  "date": "2026-12-06",
   "count": 4,
   "articles": [
     {
-      "id": "2026-12-05-en-1",
+      "id": "2026-12-06-en-1",
       "lang": "en",
-      "source": "South China Morning Post",
-      "sourceUrl": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3290001/hong-kong-accountants-body-hacked-data-110000-members-stolen",
-      "flag": "🇬🇧",
-      "date": "2026-12-05",
-      "adaptedFrom": "South China Morning Post",
-      "title": "Hackers Steal Personal Data of 110,000 Members of Hong Kong Accountants' Body",
-      "summary": "The Hong Kong Institute of Certified Public Accountants announced on Saturday that its computer systems were illegally broken into by hackers. Around 110,000 current and former members, as well as student members, had their personal information stolen. The stolen data includes names, ID card numbers, home addresses, phone numbers and email addresses. The organisation reported the incident to police and the Privacy Commissioner's Office. It has also taken emergency steps such as strengthening firewalls, resetting passwords and conducting a full security review to prevent further damage.",
+      "source": "RTHK News",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/latest-news.htm",
+      "flag": "🇭🇰",
+      "date": "2026-12-06",
+      "adaptedFrom": "RTHK News",
+      "title": "Hong Kong's Route 6 Expressway Fully Open — Drivers Save Time Across Kowloon",
+      "summary": "A major new road in Hong Kong called Route 6 is now fully open to drivers. The last section, the Mid-Kowloon Bypass (Kowloon Bay stretch), switched on at 7 a.m. this morning, completing the entire 12.5-kilometre expressway. All vehicles pay a flat toll of eight dollars. The government says traffic has been flowing smoothly since opening. To celebrate, Citybus organised a special open-top bus tour for the public, travelling from Mong Kok through the Tseung Kwan O–Lam Tin Tunnel and across the Tseung Kwan O Cross Bay Link before returning via the new bypass.",
       "questions": {
         "lv1": [
-          "What is the Hong Kong Institute of Certified Public Accountants? (香港會計師公會是什麼機構？)",
-          "How many people had their personal data stolen in this cyberattack? (今次網絡攻擊中有多少人的個人資料被盜？)"
+          "What is the name of the new expressway that fully opened in Hong Kong today? (今日香港全線通車的新幹線叫甚麼名字？)",
+          "How much does it cost for a vehicle to use Route 6? (使用六號幹線的車輛需要繳交多少費用？)"
         ],
         "lv2": [
-          "Why is it harmful when personal information such as ID card numbers and addresses is stolen by hackers? (為什麼身份證號碼和地址等個人資料被黑客盜取是有害的？)",
-          "What actions did the HKICPA take after discovering the cyberattack, and do you think those steps were enough? (香港會計師公會在發現網絡攻擊後採取了哪些行動？你認為這些步驟是否足夠？)"
+          "Why do you think the government built a new expressway connecting different parts of Kowloon? What problems might it solve for people? (你認為政府為什麼要興建連接九龍各區的新幹線？它可能為市民解決甚麼問題？)",
+          "How might a new expressway affect the environment in a busy city like Hong Kong? (新幹線的開通對香港這樣繁忙的城市在環境方面可能有甚麼影響？)"
         ],
         "lv3": [
-          "Should professional organisations be legally required to meet minimum cybersecurity standards before a data breach occurs, rather than only acting after one? Discuss who should be responsible for protecting people's data. (專業機構是否應在資料外洩發生之前，依法達到最低網絡安全標準，而非事後才作出回應？請討論誰應負責保護市民資料。)",
-          "In an age of increasing cyberattacks, some people say individuals must take more responsibility for protecting their own data, while others say organisations carry the main duty. Which view do you agree with, and why? (在網絡攻擊日益增多的時代，有人認為個人應承擔更多保護自身資料的責任，也有人認為機構負有主要責任。你同意哪種觀點？為什麼？)"
+          "Some people think building more roads encourages more cars and leads to more pollution, while others say better roads reduce traffic jams and help the economy. Which view do you agree with more, and why? (有人認為多建道路會鼓勵更多人駕車，造成更多污染；也有人認為更好的道路能紓緩塞車問題並促進經濟。你較認同哪個觀點？為什麼？)",
+          "Should Hong Kong focus more on expanding public transport or building new roads? Consider the interests of different groups, such as drivers, bus passengers, and environmental groups. (香港應更著重擴展公共交通還是興建新道路？請考慮不同群體的利益，例如駕駛人士、巴士乘客及環保團體。)"
         ]
       }
     },
     {
-      "id": "2026-12-05-en-2",
+      "id": "2026-12-06-en-2",
       "lang": "en",
-      "source": "AP News",
-      "sourceUrl": "https://apnews.com/article/china-yak-solar-vest-qinghai-winter-plateau-livestock",
-      "flag": "🇬🇧",
-      "date": "2026-12-05",
-      "adaptedFrom": "AP News",
-      "title": "Chinese Scientists Invent Solar-Powered Vests to Help Yaks Stay Warm in Winter",
-      "summary": "Researchers in Qinghai, China, have developed a special vest for yaks that uses solar energy to produce warmth during cold winters on the high plateau. Every winter, yaks lose body weight because of freezing temperatures, which causes problems for the herders who depend on them. The new invention, known as a photovoltaic vest, captures sunlight and turns it into heat to keep the animals comfortable. Scientists hope this creative solution will help yaks stay healthier throughout winter, improving the lives of local farming communities who rely on these animals for their income.",
+      "source": "Reuters / WorldAttention Daily Briefing",
+      "sourceUrl": "https://worldattention.com/daily-briefing/2026-12-06",
+      "flag": "🌐",
+      "date": "2026-12-06",
+      "adaptedFrom": "Reuters / WorldAttention Daily Briefing",
+      "title": "Tesla Rolls Out Self-Driving Upgrade for Cars in China",
+      "summary": "Electric car company Tesla has announced that some of its car models sold in China will receive an upgrade to their assisted driving technology. This is a big step for Tesla, which has been working for a long time to bring its advanced driver-assistance features to Chinese customers. The upgrade will help the car take over some driving tasks, such as staying in lanes and adjusting speed, making journeys safer and easier. China is one of the world's biggest markets for electric vehicles, so this news is important for the future of self-driving cars across Asia.",
       "questions": {
         "lv1": [
-          "In which part of China did scientists create the solar-powered yak vest? (中國科學家在哪個地方研發了太陽能氂牛背心？)",
-          "Why do yaks lose body weight during winter on the plateau? (高原上的氂牛為什麼在冬天會體重下降？)"
+          "Which car company announced a new driving upgrade for its cars in China? (哪間汽車公司宣佈為其在中國的汽車推出新的駕駛升級功能？)",
+          "What does assisted driving technology help a car do? (輔助駕駛技術能幫助汽車做甚麼？)"
         ],
         "lv2": [
-          "How does the solar-powered vest help yaks, and why does this matter for the herders who look after them? (太陽能背心如何幫助氂牛？這對照料牠們的牧民有什麼重要性？)",
-          "Can you think of other situations where solar-powered technology could help animals or farmers in cold or remote areas? (你能想到其他情況，太陽能科技可以在寒冷或偏遠地區幫助動物或農民嗎？)"
+          "Why is China considered an important market for companies that make electric and self-driving cars? (為甚麼中國被視為電動及自動駕駛汽車公司的重要市場？)",
+          "What safety benefits and risks might come with assisted driving technology on public roads? (輔助駕駛技術在公共道路上使用，可能帶來哪些安全好處和風險？)"
         ],
         "lv3": [
-          "Using technology to help livestock survive harsh winters may be innovative, but some argue we should focus more on tackling the root causes of extreme cold and climate change instead. Which approach do you think matters more, and why? (利用科技幫助牲畜在惡劣冬天生存或許很有創意，但有人認為我們更應專注解決極端氣候和氣候變化的根本原因。你認為哪種做法更重要？為什麼？)",
-          "Is it ethical to use animals such as yaks as working livestock, even if we try to improve their welfare with new technology? Consider different cultural, environmental and ethical perspectives. (即使我們嘗試用新科技改善氂牛的福祉，將牠們飼養為工作牲畜是否合乎道德？請考慮不同的文化、環境及道德觀點。)"
+          "Some people believe self-driving cars will make roads much safer by removing human error, while others worry about what happens when the technology fails. How should governments decide when it is safe enough to allow these cars on public roads? (有人認為自動駕駛汽車可消除人為失誤，大大提升道路安全；也有人擔心技術故障的後果。政府應如何決定何時才算足夠安全，允許這類汽車在公路上行駛？)",
+          "Should technology companies or governments be held responsible when a self-driving car causes an accident? Consider the perspectives of car owners, tech companies, and accident victims. (當自動駕駛汽車發生意外時，科技公司還是政府應該負責任？請考慮車主、科技公司及事故受害者的不同立場。)"
         ]
       }
     },
     {
-      "id": "2026-12-05-zh-1",
+      "id": "2026-12-06-zh-1",
       "lang": "zh",
       "source": "明報",
-      "sourceUrl": "https://news.mingpao.com/ins/%E6%B8%AF%E8%81%9E/article/20261205/s00001/1796433106566/%E9%A6%99%E6%B8%AF%E6%9C%83%E8%A8%88%E5%B8%AB%E5%85%AC%E6%9C%83%E8%B3%87%E8%A8%8A%E7%B3%BB%E7%B5%B1%E9%81%AD%E9%BB%91%E5%AE%A2%E5%85%A5%E4%BE%B5-%E6%B6%8911%E8%90%AC%E4%BA%BA%E8%B3%87%E6%96%99-%E5%B7%B2%E5%A0%B1%E8%AD%A6%E5%8F%8A%E9%80%9A%E5%A0%B1%E7%A7%81%E9%9A%B1%E7%BD%B2",
+      "sourceUrl": "https://news.mingpao.com/ins/%E6%B8%AF%E8%81%9E/article/20261206/s00001/1796526045226/%E9%9D%92%E5%B1%B1%E9%86%AB%E9%99%A2%E6%88%90%E7%AB%8B65%E5%91%A8%E5%B9%B4-%E9%96%8B%E6%94%BE%E6%97%A51-8%E8%90%AC%E4%BA%BA%E6%AC%A1%E5%8F%83%E8%A7%80",
       "flag": "🇭🇰",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "adaptedFrom": "明報",
-      "title": "香港會計師公會遭黑客入侵　逾11萬人個人資料外洩",
-      "summary": "香港會計師公會今日（5日）公布，其資訊系統遭黑客惡意入侵，約11萬名現任及前任會員與學生成員的個人資料遭到非法存取及盜取，涉及姓名、身份證號碼、聯絡地址、電話及電郵地址等敏感資訊。公會發現事故後即時啟動應急機制，包括加強防火牆保護、重設帳戶密碼及展開全面系統安全評估。事件已通報個人資料私隱專員公署、會計及財務匯報局，並已向警方報案。",
+      "title": "青山醫院慶祝65周年：開放日吸引逾萬市民了解精神健康",
+      "summary": "香港青山醫院昨日舉辦開放日，慶祝成立65周年，主題為「抗逆‧共融」，全日共吸引約1.8萬人次入場參觀。活動設有逾30個精神健康相關攤位，市民可透過遊戲學習認識精神疾病。院方開放成人康復病房，展示病人生活環境及其親手創作的藝術品。醫院更設有全港首間「精神健康體驗館」，讓市民以虛擬實景（VR）技術親身感受精神病患者的經歷，加深對患者的理解與同理心。",
       "questions": {
         "lv1": [
-          "今次黑客入侵事件影響了多少名香港會計師公會的成員？",
-          "公會發現被入侵後通報了哪些機構？"
+          "青山醫院今次開放日的主題是甚麼？",
+          "市民可以在「精神健康體驗館」用甚麼技術體驗精神病患者的感受？"
         ],
         "lv2": [
-          "黑客盜取個人資料後，可能對受害人造成哪些傷害？",
-          "香港會計師公會採取了哪些緊急措施應對事件？你認為這些措施是否足夠保障成員安全？"
+          "醫院舉辦開放日，開放病房及展示病人藝術品，你認為這樣做對社會有甚麼好處？",
+          "為甚麼了解精神病患者的感受對普通市民來說是重要的？"
         ],
         "lv3": [
-          "在數碼化時代，專業機構應如何平衡資訊科技帶來的便利與保護成員個人私隱的責任？請從機構及個人兩個角度加以討論。",
-          "有人認為香港應立法強制要求各類機構達到最低網絡安全標準，否則須承擔法律責任；也有人認為過多監管會阻礙創新。你認為哪種做法對社會更有利？"
+          "社會上有些人對精神病患者存有偏見，不願與他們接觸。你認為應該如何透過教育或社區活動改變這種態度？",
+          "有意見認為，將病人的私人生活環境對外開放參觀，可能侵犯病人私隱；但也有人認為這樣有助消除社會對精神病的誤解。你認為如何在兩者之間取得平衡？"
         ]
       }
     },
     {
-      "id": "2026-12-05-zh-2",
+      "id": "2026-12-06-zh-2",
       "lang": "zh",
       "source": "星島日報",
-      "sourceUrl": "https://www.singtaousa.com/2026/12/04/news/china/customs-lukshu-intercepts-smuggled-live-birds/",
+      "sourceUrl": "https://www.stheadline.com/",
       "flag": "🇭🇰",
-      "date": "2026-12-05",
-      "adaptedFrom": "星島日報",
-      "title": "海關羅湖截獲37隻走私活雀鳥　內地男旅客當場被捕",
-      "summary": "香港海關人員日前在羅湖管制站入境大堂進行例行清關檢查，截查一名44歲內地男旅客，在其行李內發現多個鳥籠，共藏有37隻懷疑非法進口的活雀鳥，估計市值約3.9萬港元。涉案男子當場被捕，案件已移交漁農自然護理署跟進調查。海關提醒公眾，未持有效健康證明書而攜帶禽鳥入境香港屬於違法行為，違例者最高可被罰款2.5萬港元。",
+      "date": "2026-12-06",
+      "adaptedFrom": "星島日報 / 香港電台",
+      "title": "港府為中小企提供免費AI網絡安全掃描　已接獲近300宗申請",
+      "summary": "近期香港接連發生多宗網絡安全事故，政府推出計劃，為本港中小型企業提供一次免費的人工智能（AI）保安掃描服務。數字政策辦公室署理專員表示，計劃推出後反應踴躍，至今已接獲近300宗申請，並將於明日起正式為申請企業進行掃描。他強調，面對黑客攻擊要「鬥快」，呼籲企業盡早修補系統漏洞。政府亦已率先為本身的高風險網絡系統進行AI保安掃描，暫時未發現重大問題。",
       "questions": {
         "lv1": [
-          "今次走私活雀鳥案在哪個口岸被海關人員截獲？",
-          "被捕的內地男旅客行李中藏有多少隻活雀鳥？"
+          "政府為哪類企業提供免費AI保安掃描服務？",
+          "至今已有多少宗企業申請這項免費AI保安掃描？"
         ],
         "lv2": [
-          "為什麼攜帶禽鳥入境香港必須持有有效健康證明書？這與保障公共衛生有什麼關係？",
-          "走私活動對香港生態環境和市民健康可能造成哪些風險？"
+          "為甚麼中小企業特別需要政府協助進行網絡安全保護？",
+          "甚麼是「修補系統漏洞」？為甚麼要盡快修補？"
         ],
         "lv3": [
-          "走私野生動物不但違法，更可能危害本地生態及公共衛生。你認為香港現行法例的罰則是否足以阻嚇走私行為？應如何改善執法或教育工作？",
-          "有觀點認為應大幅提高走私動物的刑罰以收阻嚇之效，但也有人主張加強公眾教育才是治本之道。你認為哪種方法更能有效減少走私活動？請說明理由。"
+          "有人認為政府應強制要求所有企業定期進行網絡安全檢查；也有人認為這樣做會增加企業負擔，應由企業自行決定。你認為哪種做法更合適？",
+          "人工智能既可用於防禦網絡攻擊，也可能被黑客利用發動更複雜的攻擊。你認為社會應如何應對AI技術在網絡安全上的「雙刃劍」效應？"
         ]
       }
     }
