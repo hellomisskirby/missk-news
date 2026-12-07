@@ -1,0 +1,107 @@
+{
+  "generated": "2026-12-07T11:57:38.872428+08:00",
+  "date": "2026-12-07",
+  "count": 4,
+  "articles": [
+    {
+      "id": "2026-12-07-en-1",
+      "lang": "en",
+      "source": "Reuters",
+      "sourceUrl": "http://www.thejakartapost.com/business/2026/12/07/battery-maker-lg-energy-solution-suspends-plants-globally-over-cyberattack",
+      "flag": "🇬🇧",
+      "date": "2026-12-07",
+      "adaptedFrom": "Reuters",
+      "title": "Major Battery Maker Shuts All Factories After Cyber Attack",
+      "summary": "LG Energy Solution, a South Korean company that makes batteries for electric cars, has temporarily closed all of its factories around the world. The company discovered that hackers attacked its computer systems on Sunday and quickly shut everything down to stop further damage. LG Energy Solution supplies batteries to big car companies like Tesla, General Motors, and Hyundai. Workers will only be allowed back into the factories once engineers confirm the computer systems are safe again. Cyber attacks on large companies are becoming a growing concern for businesses everywhere.",
+      "questions": {
+        "lv1": [
+          "What did LG Energy Solution do after finding out it had been hacked? (LG Energy Solution發現遭受黑客入侵後，採取了什麼行動？)",
+          "Name one car company that LG Energy Solution makes batteries for. (請說出一間由LG Energy Solution供應電池的汽車公司。)"
+        ],
+        "lv2": [
+          "Why do you think LG Energy Solution chose to shut down ALL of its factories worldwide, even factories that were not directly attacked? (你認為LG Energy Solution為什麼要關閉全球所有工廠，即使那些工廠並非直接遭受攻擊？)",
+          "How might this factory shutdown affect people who want to buy a new electric car? (這次工廠停產可能會對想購買新電動車的人帶來什麼影響？)"
+        ],
+        "lv3": [
+          "As more industries rely on computers and networks, cyber attacks are becoming more dangerous. Should governments make it a law for companies to report cyber attacks immediately? What are the advantages and disadvantages of such a rule? (隨著工業愈來愈依賴電腦網絡，網絡攻擊的威脅不斷增加。政府是否應立法強制企業即時公開網絡攻擊事件？此類規定有何利弊？)",
+          "Some people say that building electric cars is good for the environment, but events like this cyber attack show how fragile the supply chain is. Do you think the world is becoming too dependent on a small number of battery suppliers? (有人認為生產電動車有益環境，但今次事件顯示供應鏈十分脆弱。你認為全球是否過於依賴少數電池供應商？)"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-07-en-2",
+      "lang": "en",
+      "source": "The AsiaN",
+      "sourceUrl": "https://theasian.asia/archives/205742",
+      "flag": "🇬🇧",
+      "date": "2026-12-07",
+      "adaptedFrom": "The AsiaN",
+      "title": "South Korea Hit by Worst December Rainfall in Nearly 70 Years",
+      "summary": "South Korea experienced unusually heavy rain at the start of December, a time of year when the weather is normally cold and dry. The city of Daegu received more rain in just a couple of days than it usually gets during the entire winter season. Scientists say the rainfall on December 5 broke a record that had stood for 69 years. Three people who were camping got stranded and needed to be rescued, and 52 flights at Jeju Airport were cancelled. Weather experts believe warm winds from the southwest, possibly made stronger by El Niño, caused this unexpected winter downpour.",
+      "questions": {
+        "lv1": [
+          "How many flights were cancelled at Jeju Airport because of the heavy rain? (因為大雨，濟州機場取消了多少班航班？)",
+          "What is unusual about heavy rain falling in South Korea in December? (南韓在十二月下大雨，有什麼不尋常之處？)"
+        ],
+        "lv2": [
+          "Scientists mentioned El Niño as a possible cause of this unusual weather. What is El Niño, and how might it affect weather patterns far away from where it starts? (科學家提到厄爾尼諾現象可能是這次異常天氣的成因。什麼是厄爾尼諾？它如何影響遠離發生地的天氣？)",
+          "Why is it important for governments to update their disaster plans to prepare for unusual weather events like winter flooding? (為什麼政府必須更新應急計劃，以應對冬季洪水等異常天氣？)"
+        ],
+        "lv3": [
+          "Weather records are being broken more and more often around the world. Do you think this proves that climate change is real and getting worse? Can a single weather event alone prove or disprove climate change? (全球氣候紀錄愈來愈頻繁地被打破。你認為這能否證明氣候變化確實存在並持續惡化？單一天氣事件能否證明或反駁氣候變化？)",
+          "When unusual weather causes problems like flight cancellations and stranded campers, who should be responsible — individuals for not checking forecasts, the government for not warning people earlier, or airlines for not being better prepared? Explain your view. (當異常天氣造成航班取消、露營者被困等問題時，誰應該負責——是個人沒有查看天氣預報、政府預警不足，還是航空公司準備不周？請說明你的看法。)"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-07-zh-1",
+      "lang": "zh",
+      "source": "明報",
+      "sourceUrl": "https://news.mingpao.com/ins/%E5%85%A9%E5%B2%B8/article/20261207/s00004/1796605693077/%E4%B8%AD%E5%9C%8B%E8%88%AA%E5%B1%95%E5%91%A8%E4%B8%80%E7%8F%A0%E6%B5%B7%E9%96%8B%E5%B9%95-%E6%96%B0%E5%9E%8B%E9%81%8B%E8%BC%B8%E8%A3%9D%E5%82%99%E4%BA%AE%E7%9B%B8",
+      "flag": "🇨🇳",
+      "date": "2026-12-07",
+      "adaptedFrom": "明報",
+      "title": "珠海航展今開幕 神奇「海燕」貼浪飛行吸眼球",
+      "summary": "第十六屆中國航展今日（7日）至13日在廣東珠海舉行，今年展出多款新型運輸裝備。其中一款名為「海燕」的裝備外形似船又似飛機，能在距水面約一至三米的高度「貼浪飛行」，最大載重一噸，速度可達每小時180公里。官方表示，「海燕」將來可運送藥物及零件等物資，亦可執行巡查、緊急搜救及醫療轉運任務。另有無人直升機配合無人車及機械狗，在500公里範圍內進行物資投放及救援行動，展現中國無人裝備的最新發展成果。",
+      "questions": {
+        "lv1": [
+          "「海燕」在距離水面多高的位置飛行？",
+          "今屆中國航展在哪個城市舉行？"
+        ],
+        "lv2": [
+          "「海燕」同時擁有船和飛機的特點，你認為這樣的設計有什麼實際用途？",
+          "為什麼展出的無人機要與無人車和機械狗配合使用，而不是單獨行動？"
+        ],
+        "lv3": [
+          "中國大力發展無人裝備技術，有人認為這有助提升救災能力，也有人擔心這些技術可能被用於軍事目的。你認為科技發展應如何在民用與軍事用途之間取得平衡？",
+          "隨著無人機、機械狗等自動化裝備愈來愈普及，部分人擔心這將取代人類的工作崗位。你認為社會應如何應對自動化帶來的就業挑戰？"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-07-zh-2",
+      "lang": "zh",
+      "source": "星島日報",
+      "sourceUrl": "https://stepaper.stheadline.com/",
+      "flag": "🇭🇰",
+      "date": "2026-12-07",
+      "adaptedFrom": "星島日報",
+      "title": "六號幹線全線通車！油麻地到將軍澳只需12分鐘",
+      "summary": "香港六號幹線今日（7日）早上七時正式全線開通，當中中九龍繞道（九龍灣段）為最後落成路段，標誌著由油麻地西至將軍澳東的主要幹道貫通。財政司司長陳茂波形容六號幹線為重要交通大動脈，預計可大幅縮短兩地行車時間至約12分鐘。城巴及九巴已安排多條巴士路線改道取用新路段，運輸署亦全程監察交通情況。首個工作日早上車流暢順，對周邊道路有明顯分流作用，有助紓緩九龍區長期擠塞問題。",
+      "questions": {
+        "lv1": [
+          "六號幹線連接香港哪兩個地區？",
+          "六號幹線今日哪個時間正式全線開通？"
+        ],
+        "lv2": [
+          "為什麼一條新道路的開通能幫助減少其他道路的交通擠塞？",
+          "巴士公司為什麼要在新幹線通車後改動巴士路線？這對乘客有什麼好處？"
+        ],
+        "lv3": [
+          "興建大型道路基建工程（如六號幹線）需要耗用大量公共資源，有人認為這筆錢應該用於改善公共交通或環保設施。你認為政府應如何決定基建投資的優先次序？",
+          "新道路的開通固然方便出行，但也可能吸引更多私家車，令道路長遠再度擠塞。你認為香港應如何平衡道路建設與減少私家車使用這兩個目標？"
+        ]
+      }
+    }
+  ]
+}

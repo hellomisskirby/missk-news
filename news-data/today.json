@@ -1,105 +1,105 @@
 {
-  "generated": "2026-12-06T11:40:00.571669+08:00",
-  "date": "2026-12-06",
+  "generated": "2026-12-07T11:57:38.872428+08:00",
+  "date": "2026-12-07",
   "count": 4,
   "articles": [
     {
-      "id": "2026-12-06-en-1",
+      "id": "2026-12-07-en-1",
       "lang": "en",
-      "source": "RTHK News",
-      "sourceUrl": "https://news.rthk.hk/rthk/ch/latest-news.htm",
-      "flag": "🇭🇰",
-      "date": "2026-12-06",
-      "adaptedFrom": "RTHK News",
-      "title": "Hong Kong's Route 6 Expressway Fully Open — Drivers Save Time Across Kowloon",
-      "summary": "A major new road in Hong Kong called Route 6 is now fully open to drivers. The last section, the Mid-Kowloon Bypass (Kowloon Bay stretch), switched on at 7 a.m. this morning, completing the entire 12.5-kilometre expressway. All vehicles pay a flat toll of eight dollars. The government says traffic has been flowing smoothly since opening. To celebrate, Citybus organised a special open-top bus tour for the public, travelling from Mong Kok through the Tseung Kwan O–Lam Tin Tunnel and across the Tseung Kwan O Cross Bay Link before returning via the new bypass.",
+      "source": "Reuters",
+      "sourceUrl": "http://www.thejakartapost.com/business/2026/12/07/battery-maker-lg-energy-solution-suspends-plants-globally-over-cyberattack",
+      "flag": "🇬🇧",
+      "date": "2026-12-07",
+      "adaptedFrom": "Reuters",
+      "title": "Major Battery Maker Shuts All Factories After Cyber Attack",
+      "summary": "LG Energy Solution, a South Korean company that makes batteries for electric cars, has temporarily closed all of its factories around the world. The company discovered that hackers attacked its computer systems on Sunday and quickly shut everything down to stop further damage. LG Energy Solution supplies batteries to big car companies like Tesla, General Motors, and Hyundai. Workers will only be allowed back into the factories once engineers confirm the computer systems are safe again. Cyber attacks on large companies are becoming a growing concern for businesses everywhere.",
       "questions": {
         "lv1": [
-          "What is the name of the new expressway that fully opened in Hong Kong today? (今日香港全線通車的新幹線叫甚麼名字？)",
-          "How much does it cost for a vehicle to use Route 6? (使用六號幹線的車輛需要繳交多少費用？)"
+          "What did LG Energy Solution do after finding out it had been hacked? (LG Energy Solution發現遭受黑客入侵後，採取了什麼行動？)",
+          "Name one car company that LG Energy Solution makes batteries for. (請說出一間由LG Energy Solution供應電池的汽車公司。)"
         ],
         "lv2": [
-          "Why do you think the government built a new expressway connecting different parts of Kowloon? What problems might it solve for people? (你認為政府為什麼要興建連接九龍各區的新幹線？它可能為市民解決甚麼問題？)",
-          "How might a new expressway affect the environment in a busy city like Hong Kong? (新幹線的開通對香港這樣繁忙的城市在環境方面可能有甚麼影響？)"
+          "Why do you think LG Energy Solution chose to shut down ALL of its factories worldwide, even factories that were not directly attacked? (你認為LG Energy Solution為什麼要關閉全球所有工廠，即使那些工廠並非直接遭受攻擊？)",
+          "How might this factory shutdown affect people who want to buy a new electric car? (這次工廠停產可能會對想購買新電動車的人帶來什麼影響？)"
         ],
         "lv3": [
-          "Some people think building more roads encourages more cars and leads to more pollution, while others say better roads reduce traffic jams and help the economy. Which view do you agree with more, and why? (有人認為多建道路會鼓勵更多人駕車，造成更多污染；也有人認為更好的道路能紓緩塞車問題並促進經濟。你較認同哪個觀點？為什麼？)",
-          "Should Hong Kong focus more on expanding public transport or building new roads? Consider the interests of different groups, such as drivers, bus passengers, and environmental groups. (香港應更著重擴展公共交通還是興建新道路？請考慮不同群體的利益，例如駕駛人士、巴士乘客及環保團體。)"
+          "As more industries rely on computers and networks, cyber attacks are becoming more dangerous. Should governments make it a law for companies to report cyber attacks immediately? What are the advantages and disadvantages of such a rule? (隨著工業愈來愈依賴電腦網絡，網絡攻擊的威脅不斷增加。政府是否應立法強制企業即時公開網絡攻擊事件？此類規定有何利弊？)",
+          "Some people say that building electric cars is good for the environment, but events like this cyber attack show how fragile the supply chain is. Do you think the world is becoming too dependent on a small number of battery suppliers? (有人認為生產電動車有益環境，但今次事件顯示供應鏈十分脆弱。你認為全球是否過於依賴少數電池供應商？)"
         ]
       }
     },
     {
-      "id": "2026-12-06-en-2",
+      "id": "2026-12-07-en-2",
       "lang": "en",
-      "source": "Reuters / WorldAttention Daily Briefing",
-      "sourceUrl": "https://worldattention.com/daily-briefing/2026-12-06",
-      "flag": "🌐",
-      "date": "2026-12-06",
-      "adaptedFrom": "Reuters / WorldAttention Daily Briefing",
-      "title": "Tesla Rolls Out Self-Driving Upgrade for Cars in China",
-      "summary": "Electric car company Tesla has announced that some of its car models sold in China will receive an upgrade to their assisted driving technology. This is a big step for Tesla, which has been working for a long time to bring its advanced driver-assistance features to Chinese customers. The upgrade will help the car take over some driving tasks, such as staying in lanes and adjusting speed, making journeys safer and easier. China is one of the world's biggest markets for electric vehicles, so this news is important for the future of self-driving cars across Asia.",
+      "source": "The AsiaN",
+      "sourceUrl": "https://theasian.asia/archives/205742",
+      "flag": "🇬🇧",
+      "date": "2026-12-07",
+      "adaptedFrom": "The AsiaN",
+      "title": "South Korea Hit by Worst December Rainfall in Nearly 70 Years",
+      "summary": "South Korea experienced unusually heavy rain at the start of December, a time of year when the weather is normally cold and dry. The city of Daegu received more rain in just a couple of days than it usually gets during the entire winter season. Scientists say the rainfall on December 5 broke a record that had stood for 69 years. Three people who were camping got stranded and needed to be rescued, and 52 flights at Jeju Airport were cancelled. Weather experts believe warm winds from the southwest, possibly made stronger by El Niño, caused this unexpected winter downpour.",
       "questions": {
         "lv1": [
-          "Which car company announced a new driving upgrade for its cars in China? (哪間汽車公司宣佈為其在中國的汽車推出新的駕駛升級功能？)",
-          "What does assisted driving technology help a car do? (輔助駕駛技術能幫助汽車做甚麼？)"
+          "How many flights were cancelled at Jeju Airport because of the heavy rain? (因為大雨，濟州機場取消了多少班航班？)",
+          "What is unusual about heavy rain falling in South Korea in December? (南韓在十二月下大雨，有什麼不尋常之處？)"
         ],
         "lv2": [
-          "Why is China considered an important market for companies that make electric and self-driving cars? (為甚麼中國被視為電動及自動駕駛汽車公司的重要市場？)",
-          "What safety benefits and risks might come with assisted driving technology on public roads? (輔助駕駛技術在公共道路上使用，可能帶來哪些安全好處和風險？)"
+          "Scientists mentioned El Niño as a possible cause of this unusual weather. What is El Niño, and how might it affect weather patterns far away from where it starts? (科學家提到厄爾尼諾現象可能是這次異常天氣的成因。什麼是厄爾尼諾？它如何影響遠離發生地的天氣？)",
+          "Why is it important for governments to update their disaster plans to prepare for unusual weather events like winter flooding? (為什麼政府必須更新應急計劃，以應對冬季洪水等異常天氣？)"
         ],
         "lv3": [
-          "Some people believe self-driving cars will make roads much safer by removing human error, while others worry about what happens when the technology fails. How should governments decide when it is safe enough to allow these cars on public roads? (有人認為自動駕駛汽車可消除人為失誤，大大提升道路安全；也有人擔心技術故障的後果。政府應如何決定何時才算足夠安全，允許這類汽車在公路上行駛？)",
-          "Should technology companies or governments be held responsible when a self-driving car causes an accident? Consider the perspectives of car owners, tech companies, and accident victims. (當自動駕駛汽車發生意外時，科技公司還是政府應該負責任？請考慮車主、科技公司及事故受害者的不同立場。)"
+          "Weather records are being broken more and more often around the world. Do you think this proves that climate change is real and getting worse? Can a single weather event alone prove or disprove climate change? (全球氣候紀錄愈來愈頻繁地被打破。你認為這能否證明氣候變化確實存在並持續惡化？單一天氣事件能否證明或反駁氣候變化？)",
+          "When unusual weather causes problems like flight cancellations and stranded campers, who should be responsible — individuals for not checking forecasts, the government for not warning people earlier, or airlines for not being better prepared? Explain your view. (當異常天氣造成航班取消、露營者被困等問題時，誰應該負責——是個人沒有查看天氣預報、政府預警不足，還是航空公司準備不周？請說明你的看法。)"
         ]
       }
     },
     {
-      "id": "2026-12-06-zh-1",
+      "id": "2026-12-07-zh-1",
       "lang": "zh",
       "source": "明報",
-      "sourceUrl": "https://news.mingpao.com/ins/%E6%B8%AF%E8%81%9E/article/20261206/s00001/1796526045226/%E9%9D%92%E5%B1%B1%E9%86%AB%E9%99%A2%E6%88%90%E7%AB%8B65%E5%91%A8%E5%B9%B4-%E9%96%8B%E6%94%BE%E6%97%A51-8%E8%90%AC%E4%BA%BA%E6%AC%A1%E5%8F%83%E8%A7%80",
-      "flag": "🇭🇰",
-      "date": "2026-12-06",
+      "sourceUrl": "https://news.mingpao.com/ins/%E5%85%A9%E5%B2%B8/article/20261207/s00004/1796605693077/%E4%B8%AD%E5%9C%8B%E8%88%AA%E5%B1%95%E5%91%A8%E4%B8%80%E7%8F%A0%E6%B5%B7%E9%96%8B%E5%B9%95-%E6%96%B0%E5%9E%8B%E9%81%8B%E8%BC%B8%E8%A3%9D%E5%82%99%E4%BA%AE%E7%9B%B8",
+      "flag": "🇨🇳",
+      "date": "2026-12-07",
       "adaptedFrom": "明報",
-      "title": "青山醫院慶祝65周年：開放日吸引逾萬市民了解精神健康",
-      "summary": "香港青山醫院昨日舉辦開放日，慶祝成立65周年，主題為「抗逆‧共融」，全日共吸引約1.8萬人次入場參觀。活動設有逾30個精神健康相關攤位，市民可透過遊戲學習認識精神疾病。院方開放成人康復病房，展示病人生活環境及其親手創作的藝術品。醫院更設有全港首間「精神健康體驗館」，讓市民以虛擬實景（VR）技術親身感受精神病患者的經歷，加深對患者的理解與同理心。",
+      "title": "珠海航展今開幕 神奇「海燕」貼浪飛行吸眼球",
+      "summary": "第十六屆中國航展今日（7日）至13日在廣東珠海舉行，今年展出多款新型運輸裝備。其中一款名為「海燕」的裝備外形似船又似飛機，能在距水面約一至三米的高度「貼浪飛行」，最大載重一噸，速度可達每小時180公里。官方表示，「海燕」將來可運送藥物及零件等物資，亦可執行巡查、緊急搜救及醫療轉運任務。另有無人直升機配合無人車及機械狗，在500公里範圍內進行物資投放及救援行動，展現中國無人裝備的最新發展成果。",
       "questions": {
         "lv1": [
-          "青山醫院今次開放日的主題是甚麼？",
-          "市民可以在「精神健康體驗館」用甚麼技術體驗精神病患者的感受？"
+          "「海燕」在距離水面多高的位置飛行？",
+          "今屆中國航展在哪個城市舉行？"
         ],
         "lv2": [
-          "醫院舉辦開放日，開放病房及展示病人藝術品，你認為這樣做對社會有甚麼好處？",
-          "為甚麼了解精神病患者的感受對普通市民來說是重要的？"
+          "「海燕」同時擁有船和飛機的特點，你認為這樣的設計有什麼實際用途？",
+          "為什麼展出的無人機要與無人車和機械狗配合使用，而不是單獨行動？"
         ],
         "lv3": [
-          "社會上有些人對精神病患者存有偏見，不願與他們接觸。你認為應該如何透過教育或社區活動改變這種態度？",
-          "有意見認為，將病人的私人生活環境對外開放參觀，可能侵犯病人私隱；但也有人認為這樣有助消除社會對精神病的誤解。你認為如何在兩者之間取得平衡？"
+          "中國大力發展無人裝備技術，有人認為這有助提升救災能力，也有人擔心這些技術可能被用於軍事目的。你認為科技發展應如何在民用與軍事用途之間取得平衡？",
+          "隨著無人機、機械狗等自動化裝備愈來愈普及，部分人擔心這將取代人類的工作崗位。你認為社會應如何應對自動化帶來的就業挑戰？"
         ]
       }
     },
     {
-      "id": "2026-12-06-zh-2",
+      "id": "2026-12-07-zh-2",
       "lang": "zh",
       "source": "星島日報",
-      "sourceUrl": "https://www.stheadline.com/",
+      "sourceUrl": "https://stepaper.stheadline.com/",
       "flag": "🇭🇰",
-      "date": "2026-12-06",
-      "adaptedFrom": "星島日報 / 香港電台",
-      "title": "港府為中小企提供免費AI網絡安全掃描　已接獲近300宗申請",
-      "summary": "近期香港接連發生多宗網絡安全事故，政府推出計劃，為本港中小型企業提供一次免費的人工智能（AI）保安掃描服務。數字政策辦公室署理專員表示，計劃推出後反應踴躍，至今已接獲近300宗申請，並將於明日起正式為申請企業進行掃描。他強調，面對黑客攻擊要「鬥快」，呼籲企業盡早修補系統漏洞。政府亦已率先為本身的高風險網絡系統進行AI保安掃描，暫時未發現重大問題。",
+      "date": "2026-12-07",
+      "adaptedFrom": "星島日報",
+      "title": "六號幹線全線通車！油麻地到將軍澳只需12分鐘",
+      "summary": "香港六號幹線今日（7日）早上七時正式全線開通，當中中九龍繞道（九龍灣段）為最後落成路段，標誌著由油麻地西至將軍澳東的主要幹道貫通。財政司司長陳茂波形容六號幹線為重要交通大動脈，預計可大幅縮短兩地行車時間至約12分鐘。城巴及九巴已安排多條巴士路線改道取用新路段，運輸署亦全程監察交通情況。首個工作日早上車流暢順，對周邊道路有明顯分流作用，有助紓緩九龍區長期擠塞問題。",
       "questions": {
         "lv1": [
-          "政府為哪類企業提供免費AI保安掃描服務？",
-          "至今已有多少宗企業申請這項免費AI保安掃描？"
+          "六號幹線連接香港哪兩個地區？",
+          "六號幹線今日哪個時間正式全線開通？"
         ],
         "lv2": [
-          "為甚麼中小企業特別需要政府協助進行網絡安全保護？",
-          "甚麼是「修補系統漏洞」？為甚麼要盡快修補？"
+          "為什麼一條新道路的開通能幫助減少其他道路的交通擠塞？",
+          "巴士公司為什麼要在新幹線通車後改動巴士路線？這對乘客有什麼好處？"
         ],
         "lv3": [
-          "有人認為政府應強制要求所有企業定期進行網絡安全檢查；也有人認為這樣做會增加企業負擔，應由企業自行決定。你認為哪種做法更合適？",
-          "人工智能既可用於防禦網絡攻擊，也可能被黑客利用發動更複雜的攻擊。你認為社會應如何應對AI技術在網絡安全上的「雙刃劍」效應？"
+          "興建大型道路基建工程（如六號幹線）需要耗用大量公共資源，有人認為這筆錢應該用於改善公共交通或環保設施。你認為政府應如何決定基建投資的優先次序？",
+          "新道路的開通固然方便出行，但也可能吸引更多私家車，令道路長遠再度擠塞。你認為香港應如何平衡道路建設與減少私家車使用這兩個目標？"
         ]
       }
     }
