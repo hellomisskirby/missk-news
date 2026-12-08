@@ -1,105 +1,105 @@
 {
-  "generated": "2026-12-07T11:57:38.872428+08:00",
-  "date": "2026-12-07",
+  "generated": "2026-12-08T15:59:46.067275+08:00",
+  "date": "2026-12-08",
   "count": 4,
   "articles": [
     {
-      "id": "2026-12-07-en-1",
+      "id": "2026-12-08-en-1",
       "lang": "en",
       "source": "Reuters",
-      "sourceUrl": "http://www.thejakartapost.com/business/2026/12/07/battery-maker-lg-energy-solution-suspends-plants-globally-over-cyberattack",
+      "sourceUrl": "https://www.reuters.com/world/china/china-unveils-new-submarine-hunting-capabilities-seeks-protect-aircraft-carriers-2026-12-08/",
       "flag": "🇬🇧",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "adaptedFrom": "Reuters",
-      "title": "Major Battery Maker Shuts All Factories After Cyber Attack",
-      "summary": "LG Energy Solution, a South Korean company that makes batteries for electric cars, has temporarily closed all of its factories around the world. The company discovered that hackers attacked its computer systems on Sunday and quickly shut everything down to stop further damage. LG Energy Solution supplies batteries to big car companies like Tesla, General Motors, and Hyundai. Workers will only be allowed back into the factories once engineers confirm the computer systems are safe again. Cyber attacks on large companies are becoming a growing concern for businesses everywhere.",
+      "title": "China Shows Off New Helicopter Designed to Hunt Submarines at Major Air Show",
+      "summary": "China has revealed a brand-new military helicopter at its largest air show, held in the city of Zhuhai. The aircraft is designed to detect and track enemy submarines from the deck of a warship. This kind of helicopter is an important tool for protecting large navy ships, especially aircraft carriers. Military experts say the unveiling shows that China is working hard to build a stronger and more modern navy. Air shows like the one in Zhuhai give countries a chance to display their newest technology and show the world what their armed forces can do.",
       "questions": {
         "lv1": [
-          "What did LG Energy Solution do after finding out it had been hacked? (LG Energy Solution發現遭受黑客入侵後，採取了什麼行動？)",
-          "Name one car company that LG Energy Solution makes batteries for. (請說出一間由LG Energy Solution供應電池的汽車公司。)"
+          "What type of military aircraft did China show at the Zhuhai air show? (中國在珠海航空展上展示了哪種軍用飛機？)",
+          "What is a submarine-hunting helicopter used for? (反潛直升機有什麼用途？)"
         ],
         "lv2": [
-          "Why do you think LG Energy Solution chose to shut down ALL of its factories worldwide, even factories that were not directly attacked? (你認為LG Energy Solution為什麼要關閉全球所有工廠，即使那些工廠並非直接遭受攻擊？)",
-          "How might this factory shutdown affect people who want to buy a new electric car? (這次工廠停產可能會對想購買新電動車的人帶來什麼影響？)"
+          "Why is it important for a country to be able to protect its aircraft carriers from submarines? (為什麼一個國家能夠保護航空母艦免受潛艇威脅非常重要？)",
+          "Why do you think countries hold air shows to display their military equipment? (你認為各國為什麼舉辦航空展來展示軍事裝備？)"
         ],
         "lv3": [
-          "As more industries rely on computers and networks, cyber attacks are becoming more dangerous. Should governments make it a law for companies to report cyber attacks immediately? What are the advantages and disadvantages of such a rule? (隨著工業愈來愈依賴電腦網絡，網絡攻擊的威脅不斷增加。政府是否應立法強制企業即時公開網絡攻擊事件？此類規定有何利弊？)",
-          "Some people say that building electric cars is good for the environment, but events like this cyber attack show how fragile the supply chain is. Do you think the world is becoming too dependent on a small number of battery suppliers? (有人認為生產電動車有益環境，但今次事件顯示供應鏈十分脆弱。你認為全球是否過於依賴少數電池供應商？)"
+          "Some people believe that showing off military technology helps keep peace by making other countries think twice before starting a conflict. Others argue it makes the world more dangerous. Which view do you agree with more, and why? (有人認為展示軍事技術有助維持和平，讓其他國家不敢輕易開戰；也有人認為這會令世界更危險。你較同意哪個觀點？為什麼？)",
+          "Should international air shows be allowed to display weapons and military equipment, or should they only showcase civilian technology? Discuss from multiple perspectives. (國際航空展應否展示武器及軍事裝備，還是只展示民用科技？請從多個角度討論。)"
         ]
       }
     },
     {
-      "id": "2026-12-07-en-2",
+      "id": "2026-12-08-en-2",
       "lang": "en",
-      "source": "The AsiaN",
-      "sourceUrl": "https://theasian.asia/archives/205742",
+      "source": "Reuters",
+      "sourceUrl": "https://www.reuters.com/technology/cybersecurity/south-koreas-nhn-payco-says-data-breach-exposed-personal-information-about-6-2026-12-08/",
       "flag": "🇬🇧",
-      "date": "2026-12-07",
-      "adaptedFrom": "The AsiaN",
-      "title": "South Korea Hit by Worst December Rainfall in Nearly 70 Years",
-      "summary": "South Korea experienced unusually heavy rain at the start of December, a time of year when the weather is normally cold and dry. The city of Daegu received more rain in just a couple of days than it usually gets during the entire winter season. Scientists say the rainfall on December 5 broke a record that had stood for 69 years. Three people who were camping got stranded and needed to be rescued, and 52 flights at Jeju Airport were cancelled. Weather experts believe warm winds from the southwest, possibly made stronger by El Niño, caused this unexpected winter downpour.",
+      "date": "2026-12-08",
+      "adaptedFrom": "Reuters",
+      "title": "South Korean Payment App Hit by Cyberattack: Personal Data of Nearly 6 Million People Leaked",
+      "summary": "A popular payment app in South Korea called NHN Payco has suffered a serious cyberattack. Hackers broke into the company's computer systems and accessed the personal information of around 5.7 million people, including both individual users and businesses. This kind of attack is called a data breach, and it can put people's private details — like names, phone numbers, and account information — at risk. The incident is a reminder of how important it is to keep our digital information safe. Cybersecurity experts warn that as more people use apps to pay for things, the risk of such attacks continues to grow.",
       "questions": {
         "lv1": [
-          "How many flights were cancelled at Jeju Airport because of the heavy rain? (因為大雨，濟州機場取消了多少班航班？)",
-          "What is unusual about heavy rain falling in South Korea in December? (南韓在十二月下大雨，有什麼不尋常之處？)"
+          "What is the name of the South Korean app that was hacked? (被黑客入侵的韓國應用程式叫什麼名字？)",
+          "How many people had their personal information exposed in this cyberattack? (這次網絡攻擊中，有多少人的個人資料遭到洩露？)"
         ],
         "lv2": [
-          "Scientists mentioned El Niño as a possible cause of this unusual weather. What is El Niño, and how might it affect weather patterns far away from where it starts? (科學家提到厄爾尼諾現象可能是這次異常天氣的成因。什麼是厄爾尼諾？它如何影響遠離發生地的天氣？)",
-          "Why is it important for governments to update their disaster plans to prepare for unusual weather events like winter flooding? (為什麼政府必須更新應急計劃，以應對冬季洪水等異常天氣？)"
+          "Why is it dangerous when a hacker gets hold of your personal information from a payment app? (當黑客從支付應用程式取得你的個人資料時，為什麼會帶來危險？)",
+          "What steps do you think companies should take to better protect their users' data from cyberattacks? (你認為公司應採取哪些措施，更好地保護用戶資料免受網絡攻擊？)"
         ],
         "lv3": [
-          "Weather records are being broken more and more often around the world. Do you think this proves that climate change is real and getting worse? Can a single weather event alone prove or disprove climate change? (全球氣候紀錄愈來愈頻繁地被打破。你認為這能否證明氣候變化確實存在並持續惡化？單一天氣事件能否證明或反駁氣候變化？)",
-          "When unusual weather causes problems like flight cancellations and stranded campers, who should be responsible — individuals for not checking forecasts, the government for not warning people earlier, or airlines for not being better prepared? Explain your view. (當異常天氣造成航班取消、露營者被困等問題時，誰應該負責——是個人沒有查看天氣預報、政府預警不足，還是航空公司準備不周？請說明你的看法。)"
+          "When a company suffers a data breach, who do you think should be held responsible — the company, the hackers, or the government for not having strict enough rules? Present arguments for more than one point of view. (當公司遭遇資料外洩時，你認為誰應該負責——公司本身、黑客，還是政府因法規不夠嚴格？請從多於一個角度提出論點。)",
+          "Some people say we should stop storing so much personal data in apps and online services to reduce the risk of breaches. Others say the convenience is worth the risk. What do you think, and how should society balance privacy with convenience? (有人認為我們應減少在應用程式及網上服務儲存個人資料，以降低外洩風險；也有人認為便利性值得承擔風險。你怎麼看？社會應如何在私隱與便利之間取得平衡？)"
         ]
       }
     },
     {
-      "id": "2026-12-07-zh-1",
+      "id": "2026-12-08-zh-1",
       "lang": "zh",
       "source": "明報",
-      "sourceUrl": "https://news.mingpao.com/ins/%E5%85%A9%E5%B2%B8/article/20261207/s00004/1796605693077/%E4%B8%AD%E5%9C%8B%E8%88%AA%E5%B1%95%E5%91%A8%E4%B8%80%E7%8F%A0%E6%B5%B7%E9%96%8B%E5%B9%95-%E6%96%B0%E5%9E%8B%E9%81%8B%E8%BC%B8%E8%A3%9D%E5%82%99%E4%BA%AE%E7%9B%B8",
-      "flag": "🇨🇳",
-      "date": "2026-12-07",
+      "sourceUrl": "https://news.mingpao.com/pns/%E8%A6%81%E8%81%9E/section/20261208/s00001",
+      "flag": "🇭🇰",
+      "date": "2026-12-08",
       "adaptedFrom": "明報",
-      "title": "珠海航展今開幕 神奇「海燕」貼浪飛行吸眼球",
-      "summary": "第十六屆中國航展今日（7日）至13日在廣東珠海舉行，今年展出多款新型運輸裝備。其中一款名為「海燕」的裝備外形似船又似飛機，能在距水面約一至三米的高度「貼浪飛行」，最大載重一噸，速度可達每小時180公里。官方表示，「海燕」將來可運送藥物及零件等物資，亦可執行巡查、緊急搜救及醫療轉運任務。另有無人直升機配合無人車及機械狗，在500公里範圍內進行物資投放及救援行動，展現中國無人裝備的最新發展成果。",
+      "title": "日語考試現作弊醜聞：有人以微耳機傳遞答案，小紅書廣告索價三萬元",
+      "summary": "香港有人涉嫌在日語能力試中以高科技手段作弊，據報有人在小紅書以約三萬元出售作弊服務，聲稱可透過微型耳機即時接收答案，保證考生能取得最高級別N1。此舉引發社會廣泛關注，不少人擔憂考試制度的公平性受損。誠信是考試的基礎，作弊不但對其他考生不公平，更會令個人所得資歷失去真實價值，最終只會害了自己。",
       "questions": {
         "lv1": [
-          "「海燕」在距離水面多高的位置飛行？",
-          "今屆中國航展在哪個城市舉行？"
+          "報道中，有人用什麼工具在日語考試中作弊？",
+          "涉嫌出售作弊服務的廣告在哪個平台出現？"
         ],
         "lv2": [
-          "「海燕」同時擁有船和飛機的特點，你認為這樣的設計有什麼實際用途？",
-          "為什麼展出的無人機要與無人車和機械狗配合使用，而不是單獨行動？"
+          "為什麼考試作弊對其他考生不公平？這會帶來什麼影響？",
+          "你認為考試機構應如何加強防範高科技作弊手段？"
         ],
         "lv3": [
-          "中國大力發展無人裝備技術，有人認為這有助提升救災能力，也有人擔心這些技術可能被用於軍事目的。你認為科技發展應如何在民用與軍事用途之間取得平衡？",
-          "隨著無人機、機械狗等自動化裝備愈來愈普及，部分人擔心這將取代人類的工作崗位。你認為社會應如何應對自動化帶來的就業挑戰？"
+          "有人認為，若考試制度過於強調死記硬背，學生才會鋌而走險作弊。你同意嗎？考試制度應如何改革才能減少作弊誘因？",
+          "科技發展令作弊手法愈來愈隱蔽，有人主張考場應全面禁用電子設備，甚至進行人身搜查。這樣的措施是否合理？請從個人自由與公平考試兩個角度討論。"
         ]
       }
     },
     {
-      "id": "2026-12-07-zh-2",
+      "id": "2026-12-08-zh-2",
       "lang": "zh",
-      "source": "星島日報",
-      "sourceUrl": "https://stepaper.stheadline.com/",
+      "source": "明報",
+      "sourceUrl": "https://news.mingpao.com/pns/%E6%B8%AF%E8%81%9E/section/20261208/s00002",
       "flag": "🇭🇰",
-      "date": "2026-12-07",
-      "adaptedFrom": "星島日報",
-      "title": "六號幹線全線通車！油麻地到將軍澳只需12分鐘",
-      "summary": "香港六號幹線今日（7日）早上七時正式全線開通，當中中九龍繞道（九龍灣段）為最後落成路段，標誌著由油麻地西至將軍澳東的主要幹道貫通。財政司司長陳茂波形容六號幹線為重要交通大動脈，預計可大幅縮短兩地行車時間至約12分鐘。城巴及九巴已安排多條巴士路線改道取用新路段，運輸署亦全程監察交通情況。首個工作日早上車流暢順，對周邊道路有明顯分流作用，有助紓緩九龍區長期擠塞問題。",
+      "date": "2026-12-08",
+      "adaptedFrom": "明報",
+      "title": "私隱公署提醒市民：使用社交媒體和通訊軟件前，請三思才分享個人資料",
+      "summary": "香港個人資料私隱專員公署今日發布最新版本的社交媒體及即時通訊軟件使用指引，提醒市民在網上分享個人資料前要仔細考慮。指引旨在幫助市民了解相關風險，例如資料被盜用或外洩的可能。在日常生活中，不少人習慣在社交媒體分享個人照片、地址甚至行蹤，卻往往忽略潛在危險。公署建議大家分享資料前先想清楚：這些資料會否被陌生人看到？會否帶來安全風險？",
       "questions": {
         "lv1": [
-          "六號幹線連接香港哪兩個地區？",
-          "六號幹線今日哪個時間正式全線開通？"
+          "香港哪個機構今日發布了社交媒體使用指引？",
+          "指引提醒市民在網上分享資料前應該怎樣做？"
         ],
         "lv2": [
-          "為什麼一條新道路的開通能幫助減少其他道路的交通擠塞？",
-          "巴士公司為什麼要在新幹線通車後改動巴士路線？這對乘客有什麼好處？"
+          "為什麼在社交媒體上隨意分享個人資料可能帶來危險？請舉出一個例子說明。",
+          "你認為學校應如何教導同學正確使用社交媒體和保護個人私隱？"
         ],
         "lv3": [
-          "興建大型道路基建工程（如六號幹線）需要耗用大量公共資源，有人認為這筆錢應該用於改善公共交通或環保設施。你認為政府應如何決定基建投資的優先次序？",
-          "新道路的開通固然方便出行，但也可能吸引更多私家車，令道路長遠再度擠塞。你認為香港應如何平衡道路建設與減少私家車使用這兩個目標？"
+          "有人認為，社交媒體公司應負上更大責任保護用戶資料，而非只靠政府發指引提醒市民。你同意嗎？政府、科技公司與個人，各自應承擔什麼責任？",
+          "青少年在網上分享個人資料的情況十分普遍，有人主張應立法限制未成年人使用社交媒體。這樣的做法能有效保護青少年嗎？還是會侵犯他們的自由？請從不同角度討論。"
         ]
       }
     }
