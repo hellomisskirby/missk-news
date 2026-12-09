@@ -1,105 +1,105 @@
 {
-  "generated": "2026-12-08T15:59:46.067275+08:00",
-  "date": "2026-12-08",
+  "generated": "2026-12-09T15:26:04.809483+08:00",
+  "date": "2026-12-09",
   "count": 4,
   "articles": [
     {
-      "id": "2026-12-08-en-1",
+      "id": "2026-12-09-en-1",
       "lang": "en",
       "source": "Reuters",
-      "sourceUrl": "https://www.reuters.com/world/china/china-unveils-new-submarine-hunting-capabilities-seeks-protect-aircraft-carriers-2026-12-08/",
+      "sourceUrl": "https://sg.news.yahoo.com/latest-news-bulletin-december-9th-060032159.html",
       "flag": "🇬🇧",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "adaptedFrom": "Reuters",
-      "title": "China Shows Off New Helicopter Designed to Hunt Submarines at Major Air Show",
-      "summary": "China has revealed a brand-new military helicopter at its largest air show, held in the city of Zhuhai. The aircraft is designed to detect and track enemy submarines from the deck of a warship. This kind of helicopter is an important tool for protecting large navy ships, especially aircraft carriers. Military experts say the unveiling shows that China is working hard to build a stronger and more modern navy. Air shows like the one in Zhuhai give countries a chance to display their newest technology and show the world what their armed forces can do.",
+      "title": "Hong Kong Records Its First-Ever December Thunderstorm in Nearly 80 Years of Weather History",
+      "summary": "Something truly rare happened in Hong Kong on Wednesday morning — the city experienced a thunderstorm in December for the very first time since weather officials started keeping detailed records back in 1947. The Hong Kong Observatory issued a Yellow Rainstorm Warning as heavy rain swept across the city. A cold front moving down from northern Guangdong was forecast to cross the coast, bringing north-easterly winds and a sharp drop in temperature. This unusual December storm surprised many residents and reminded us that weather patterns can be unpredictable, even in a city that rarely sees thunder and lightning during winter months.",
       "questions": {
         "lv1": [
-          "What type of military aircraft did China show at the Zhuhai air show? (中國在珠海航空展上展示了哪種軍用飛機？)",
-          "What is a submarine-hunting helicopter used for? (反潛直升機有什麼用途？)"
+          "What type of weather warning did Hong Kong issue on the morning of 9 December 2026? (香港在2026年12月9日早上發出了什麼天氣警告？)",
+          "Since which year has the Hong Kong Observatory been keeping complete weather records? (香港天文台從哪一年開始保存完整的天氣紀錄？)"
         ],
         "lv2": [
-          "Why is it important for a country to be able to protect its aircraft carriers from submarines? (為什麼一個國家能夠保護航空母艦免受潛艇威脅非常重要？)",
-          "Why do you think countries hold air shows to display their military equipment? (你認為各國為什麼舉辦航空展來展示軍事裝備？)"
+          "Why is it unusual for Hong Kong to have a thunderstorm in December, and what weather system caused this event? (為什麼香港在12月出現雷暴十分罕見？是什麼天氣系統造成了這次事件？)",
+          "How might a sudden cold front in December affect daily life for students and families in Hong Kong? (12月突然來臨的冷鋒會怎樣影響香港學生和家庭的日常生活？)"
         ],
         "lv3": [
-          "Some people believe that showing off military technology helps keep peace by making other countries think twice before starting a conflict. Others argue it makes the world more dangerous. Which view do you agree with more, and why? (有人認為展示軍事技術有助維持和平，讓其他國家不敢輕易開戰；也有人認為這會令世界更危險。你較同意哪個觀點？為什麼？)",
-          "Should international air shows be allowed to display weapons and military equipment, or should they only showcase civilian technology? Discuss from multiple perspectives. (國際航空展應否展示武器及軍事裝備，還是只展示民用科技？請從多個角度討論。)"
+          "Do you think unusual weather events like a December thunderstorm are a sign of climate change? What evidence would you look for to support or challenge this idea? (你認為12月雷暴這類罕見天氣事件是氣候變化的跡象嗎？你會尋找什麼證據來支持或反駁這個看法？)",
+          "Should Hong Kong invest more resources in improving its weather warning systems given increasingly unpredictable weather? Who should be responsible for funding such improvements? (鑒於天氣愈來愈難以預測，香港是否應投放更多資源改善天氣預警系統？誰應該負責資助這些改善措施？)"
         ]
       }
     },
     {
-      "id": "2026-12-08-en-2",
+      "id": "2026-12-09-en-2",
       "lang": "en",
       "source": "Reuters",
-      "sourceUrl": "https://www.reuters.com/technology/cybersecurity/south-koreas-nhn-payco-says-data-breach-exposed-personal-information-about-6-2026-12-08/",
+      "sourceUrl": "https://sg.news.yahoo.com/latest-news-bulletin-december-9th-060032159.html",
       "flag": "🇬🇧",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "adaptedFrom": "Reuters",
-      "title": "South Korean Payment App Hit by Cyberattack: Personal Data of Nearly 6 Million People Leaked",
-      "summary": "A popular payment app in South Korea called NHN Payco has suffered a serious cyberattack. Hackers broke into the company's computer systems and accessed the personal information of around 5.7 million people, including both individual users and businesses. This kind of attack is called a data breach, and it can put people's private details — like names, phone numbers, and account information — at risk. The incident is a reminder of how important it is to keep our digital information safe. Cybersecurity experts warn that as more people use apps to pay for things, the risk of such attacks continues to grow.",
+      "title": "Australia Bans Smart Glasses in Public Schools, Calling Them a Hidden Danger for Students",
+      "summary": "The Australian state of New South Wales has decided to ban smart glasses from all government schools, describing the technology as a hidden threat to student safety and wellbeing. Officials warned that these high-tech wearable devices could be misused to secretly record other people, raising serious concerns about student privacy. The ban adds to existing restrictions already in place for smartphones in schools across the region. Supporters of the decision believe it will help students focus better on learning without digital distractions. Critics, however, question whether banning new technology is the right approach, arguing that students should instead be taught how to use it responsibly.",
       "questions": {
         "lv1": [
-          "What is the name of the South Korean app that was hacked? (被黑客入侵的韓國應用程式叫什麼名字？)",
-          "How many people had their personal information exposed in this cyberattack? (這次網絡攻擊中，有多少人的個人資料遭到洩露？)"
+          "Which Australian state announced a ban on smart glasses in public schools? (哪個澳洲州份宣布禁止在公立學校使用智能眼鏡？)",
+          "Give one reason why officials said smart glasses could be dangerous in schools. (請說出一個官員指智能眼鏡在學校可能帶來危險的原因。)"
         ],
         "lv2": [
-          "Why is it dangerous when a hacker gets hold of your personal information from a payment app? (當黑客從支付應用程式取得你的個人資料時，為什麼會帶來危險？)",
-          "What steps do you think companies should take to better protect their users' data from cyberattacks? (你認為公司應採取哪些措施，更好地保護用戶資料免受網絡攻擊？)"
+          "Why might smart glasses be considered more of a privacy risk than ordinary smartphones in a school setting? (為什麼智能眼鏡在學校環境中可能比普通智能手機帶來更大的私隱風險？)",
+          "Do you think banning technology from schools is an effective way to protect students? What other strategies might work? (你認為禁止科技產品進入學校是保護學生的有效方法嗎？還有什麼其他策略可能奏效？)"
         ],
         "lv3": [
-          "When a company suffers a data breach, who do you think should be held responsible — the company, the hackers, or the government for not having strict enough rules? Present arguments for more than one point of view. (當公司遭遇資料外洩時，你認為誰應該負責——公司本身、黑客，還是政府因法規不夠嚴格？請從多於一個角度提出論點。)",
-          "Some people say we should stop storing so much personal data in apps and online services to reduce the risk of breaches. Others say the convenience is worth the risk. What do you think, and how should society balance privacy with convenience? (有人認為我們應減少在應用程式及網上服務儲存個人資料，以降低外洩風險；也有人認為便利性值得承擔風險。你怎麼看？社會應如何在私隱與便利之間取得平衡？)"
+          "Should schools prioritise digital literacy education over technology bans? Consider the perspectives of students, teachers, parents, and technology companies. (學校應該優先推行數碼素養教育，而非禁止科技產品嗎？請從學生、教師、家長及科技公司的角度思考。)",
+          "If smart glasses become as common as smartphones in the future, how should schools adapt their rules and teaching methods? Is it possible to fully separate technology from education? (如果智能眼鏡未來像智能手機一樣普及，學校應如何調整校規和教學方式？科技與教育是否可以完全分開？)"
         ]
       }
     },
     {
-      "id": "2026-12-08-zh-1",
+      "id": "2026-12-09-zh-1",
       "lang": "zh",
       "source": "明報",
-      "sourceUrl": "https://news.mingpao.com/pns/%E8%A6%81%E8%81%9E/section/20261208/s00001",
+      "sourceUrl": "https://news.mingpao.com/pns/%E6%B8%AF%E8%81%9E/section/20261209/s00002",
       "flag": "🇭🇰",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "adaptedFrom": "明報",
-      "title": "日語考試現作弊醜聞：有人以微耳機傳遞答案，小紅書廣告索價三萬元",
-      "summary": "香港有人涉嫌在日語能力試中以高科技手段作弊，據報有人在小紅書以約三萬元出售作弊服務，聲稱可透過微型耳機即時接收答案，保證考生能取得最高級別N1。此舉引發社會廣泛關注，不少人擔憂考試制度的公平性受損。誠信是考試的基礎，作弊不但對其他考生不公平，更會令個人所得資歷失去真實價值，最終只會害了自己。",
+      "title": "私隱專員公署發新指引　教市民保護社交媒體個人資料",
+      "summary": "近期香港接連發生個人資料外洩事故，私隱專員公署於12月9日發布最新版本的社交媒體個人資料保障指引，提醒市民在使用社交平台及即時通訊應用程式時，需注意保護自己的私人資料。公署建議用戶定期檢視私隱設定，避免過度公開個人資訊，以降低資料被盜用的風險。此舉旨在提高市民的網絡安全意識，讓大家在享用社交媒體之餘，也能妥善保護自身私隱。",
       "questions": {
         "lv1": [
-          "報道中，有人用什麼工具在日語考試中作弊？",
-          "涉嫌出售作弊服務的廣告在哪個平台出現？"
+          "私隱專員公署在12月9日發布了什麼新文件？",
+          "為什麼公署建議市民定期檢視社交媒體的私隱設定？"
         ],
         "lv2": [
-          "為什麼考試作弊對其他考生不公平？這會帶來什麼影響？",
-          "你認為考試機構應如何加強防範高科技作弊手段？"
+          "資料外洩事故對個人有什麼影響？為何政府需要向市民提供保護個人資料的指引？",
+          "你認為社交媒體公司和用戶個人，各自應負上什麼責任來防止資料外洩？"
         ],
         "lv3": [
-          "有人認為，若考試制度過於強調死記硬背，學生才會鋌而走險作弊。你同意嗎？考試制度應如何改革才能減少作弊誘因？",
-          "科技發展令作弊手法愈來愈隱蔽，有人主張考場應全面禁用電子設備，甚至進行人身搜查。這樣的措施是否合理？請從個人自由與公平考試兩個角度討論。"
+          "在數碼時代，個人私隱與使用社交媒體的便利之間，應如何取得平衡？政府、企業和個人各應扮演什麼角色？",
+          "如果你是學校校長，你會如何教導學生保護自己在網上的個人資料？這些教育應從幾歲開始？"
         ]
       }
     },
     {
-      "id": "2026-12-08-zh-2",
+      "id": "2026-12-09-zh-2",
       "lang": "zh",
-      "source": "明報",
-      "sourceUrl": "https://news.mingpao.com/pns/%E6%B8%AF%E8%81%9E/section/20261208/s00002",
+      "source": "星島日報",
+      "sourceUrl": "https://stepaper.stheadline.com/",
       "flag": "🇭🇰",
-      "date": "2026-12-08",
-      "adaptedFrom": "明報",
-      "title": "私隱公署提醒市民：使用社交媒體和通訊軟件前，請三思才分享個人資料",
-      "summary": "香港個人資料私隱專員公署今日發布最新版本的社交媒體及即時通訊軟件使用指引，提醒市民在網上分享個人資料前要仔細考慮。指引旨在幫助市民了解相關風險，例如資料被盜用或外洩的可能。在日常生活中，不少人習慣在社交媒體分享個人照片、地址甚至行蹤，卻往往忽略潛在危險。公署建議大家分享資料前先想清楚：這些資料會否被陌生人看到？會否帶來安全風險？",
+      "date": "2026-12-09",
+      "adaptedFrom": "星島日報",
+      "title": "港府擬推飲料容器回贈計劃　每個膠樽或紙盒可獲1毫鼓勵回收",
+      "summary": "香港政府計劃推行「塑膠飲料容器及紙包飲品盒生產者責任計劃」，建議市民每歸還一個合資格的飲料容器，可獲不少於1毫港元的回贈獎勵。環境及生態局局長謝展寰表示，此回贈金額具有吸引力，有助推動市民養成回收習慣。此計劃旨在減少廢棄膠樽和紙包飲品盒對環境造成的污染，配合香港整體的減廢及環保目標，鼓勵市民積極參與廢物回收。",
       "questions": {
         "lv1": [
-          "香港哪個機構今日發布了社交媒體使用指引？",
-          "指引提醒市民在網上分享資料前應該怎樣做？"
+          "根據新計劃，市民每歸還一個飲料容器，最少可獲多少回贈？",
+          "此計劃針對哪兩類飲料容器？"
         ],
         "lv2": [
-          "為什麼在社交媒體上隨意分享個人資料可能帶來危險？請舉出一個例子說明。",
-          "你認為學校應如何教導同學正確使用社交媒體和保護個人私隱？"
+          "為什麼政府選擇用金錢回贈來鼓勵市民回收，而不是採用罰款方式？這種做法有什麼優點和缺點？",
+          "1毫港元的回贈金額是否足以改變市民的回收習慣？你認為應設定多少才更有效？"
         ],
         "lv3": [
-          "有人認為，社交媒體公司應負上更大責任保護用戶資料，而非只靠政府發指引提醒市民。你同意嗎？政府、科技公司與個人，各自應承擔什麼責任？",
-          "青少年在網上分享個人資料的情況十分普遍，有人主張應立法限制未成年人使用社交媒體。這樣的做法能有效保護青少年嗎？還是會侵犯他們的自由？請從不同角度討論。"
+          "「生產者責任計劃」的概念是讓製造商為產品的廢棄物負責。你認為這樣的責任分配公平嗎？消費者、生產商和政府各應承擔多少責任？",
+          "香港的回收基礎設施是否足夠支持此計劃的推行？若你是政策制定者，你會同時推行哪些配套措施？"
         ]
       }
     }
