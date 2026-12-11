@@ -1,105 +1,105 @@
 {
-  "generated": "2026-12-10T19:00:03.671183+08:00",
-  "date": "2026-12-10",
+  "generated": "2026-12-11T19:53:42.962606+08:00",
+  "date": "2026-12-11",
   "count": 4,
   "articles": [
     {
-      "id": "2026-12-10-en-1",
+      "id": "2026-12-11-en-1",
+      "lang": "en",
+      "source": "BBC News",
+      "sourceUrl": "https://www.bbc.com/news/articles/chatgpt-stroke-tech-support",
+      "flag": "🇬🇧",
+      "date": "2026-12-11",
+      "adaptedFrom": "BBC News",
+      "title": "AI Chatbot Notices Man Having a Stroke During a Tech Chat",
+      "summary": "A man was chatting with ChatGPT about a computer problem when the AI noticed something was wrong. His messages were jumbled and hard to understand, so the chatbot told him to get medical help straight away. It turned out the man was having a stroke — a serious condition where blood stops flowing properly to the brain. Doctors say getting help quickly is very important for stroke patients. This story has made many people think about how AI tools might help in emergencies, even when no one else is around to notice warning signs.",
+      "questions": {
+        "lv1": [
+          "What did ChatGPT notice was wrong with the man's messages? (ChatGPT 發現那名男士的訊息有什麼問題？)",
+          "What did ChatGPT tell the man to do after noticing something was wrong? (ChatGPT 發現異常後，建議那名男士做什麼？)"
+        ],
+        "lv2": [
+          "Why is it important for stroke patients to get help as quickly as possible? (為什麼中風病人需要盡快得到幫助？)",
+          "How was ChatGPT able to notice a health problem just by reading someone's typed messages? (ChatGPT 只憑閱讀訊息，怎樣能發現健康問題？)"
+        ],
+        "lv3": [
+          "Should AI chatbots be allowed to give medical advice or alert emergency services? What are the risks and benefits of this? (人工智能聊天機械人應否獲准提供醫療建議或聯絡緊急服務？這樣做有什麼好處和風險？)",
+          "Could relying on AI to spot health emergencies make people less careful about their own wellbeing? Discuss different points of view. (依賴人工智能發現健康緊急情況，會否令人們對自身健康變得更不小心？請討論不同觀點。)"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-11-en-2",
       "lang": "en",
       "source": "Reuters",
-      "sourceUrl": "https://sg.news.yahoo.com/latest-news-bulletin-december-10th-060032256.html",
-      "flag": "🇦🇺",
-      "date": "2026-12-10",
+      "sourceUrl": "https://www.devdiscourse.com/article/international/4019679-reuters-science-news-summary",
+      "flag": "🇬🇧",
+      "date": "2026-12-11",
       "adaptedFrom": "Reuters",
-      "title": "Australia Hit by Wave of Cyberattacks — People Worried About Their Personal Data",
-      "summary": "A series of cyberattacks has struck some of Australia's most well-known companies, leaving many ordinary people worried that their private information is no longer safe. The attacks targeted businesses that hold large amounts of personal data, such as names, addresses and financial details. Experts say this wave of incidents shows that companies around the world need to do much more to protect the information they store. Governments and businesses are being urged to work together to strengthen digital security systems before more people are affected. Australia is not the only country facing this growing challenge — cybercrime is increasing globally.",
+      "title": "French Company Plans to Put a Data Centre in Outer Space by 2030",
+      "summary": "A technology startup from France called Alatyr has announced an ambitious plan to place the world's first data centre in space before the end of 2030. Data centres are giant buildings full of computers that store and process enormous amounts of information. The company believes that putting one in space means it can use solar power from the sun more cheaply and efficiently than on Earth. Alatyr hopes to compete with major American companies, including those backed by Elon Musk's SpaceX, which recently received permission to do similar work in orbit around Earth.",
       "questions": {
         "lv1": [
-          "What did the cyberattacks in Australia do to people's information? (澳洲的網絡攻擊對人們的個人資料造成了什麼影響？)",
-          "Which country was hit by a wave of cyberattacks in this news story? (這篇新聞報道哪個國家遭受了大規模網絡攻擊？)"
+          "What is Alatyr planning to send into space by 2030? (Alatyr 計劃在2030年前把什麼送上太空？)",
+          "What type of power does the company plan to use in space? (該公司計劃在太空使用哪種能源？)"
         ],
         "lv2": [
-          "Why do you think criminals want to steal personal data from companies? (你認為犯罪分子為什麼想從公司竊取個人資料？)",
-          "What could companies do to better protect the information they hold about customers? (公司可以採取哪些措施，更好地保護客戶的資料？)"
+          "Why might solar power be cheaper and more efficient in space than on Earth? (為什麼太陽能在太空中可能比在地球上更便宜、更有效率？)",
+          "Why do companies like Alatyr want to compete with American companies such as SpaceX in the space technology race? (為什麼像 Alatyr 這樣的公司希望在太空科技競賽中與 SpaceX 等美國企業競爭？)"
         ],
         "lv3": [
-          "Some people think companies that suffer data breaches should be heavily fined, while others argue that cyberattacks are too advanced to prevent completely. Which view do you agree with more, and why? (有人認為遭受資料外洩的公司應受重罰，也有人認為網絡攻擊太先進而無法完全防範。你更同意哪種觀點？為什麼？)",
-          "Should individuals take personal responsibility for protecting their own data online, or is it mainly the duty of governments and companies? Discuss both sides. (個人應該對保護自己的網上資料負責，還是主要應由政府和企業承擔責任？請從兩方面討論。)"
+          "What are the environmental and ethical concerns of building data centres in space? Who benefits and who might be left behind? (在太空建設數據中心有什麼環境和道德方面的顧慮？誰會受益，又有誰可能被遺忘？)",
+          "Should space be treated as a shared global resource, or should private companies be allowed to use it for commercial profit? Argue from more than one perspective. (太空應被視為全球共享資源，還是應允許私人企業用於商業盈利？請從多於一個角度討論。)"
         ]
       }
     },
     {
-      "id": "2026-12-10-en-2",
-      "lang": "en",
-      "source": "Hong Kong Free Press",
-      "sourceUrl": "https://hongkongfp.com/",
-      "flag": "🇭🇰",
-      "date": "2026-12-10",
-      "adaptedFrom": "Hong Kong Free Press",
-      "title": "Ocean Park Loses More Money as Fewer Hong Kong Residents Visit",
-      "summary": "Ocean Park Hong Kong has announced that it lost HK$385 million in the last financial year, a figure that is about 40% larger than the year before. One key reason is that fewer local residents visited the park — local visitor numbers dropped by nearly 8% compared to the previous year. The park says this is partly because many Hong Kong people are choosing to spend their leisure time and money travelling to mainland China or going abroad instead. The government funding of HK$280 million that the park previously received for conservation and education has also ended, adding more pressure on the park's finances.",
-      "questions": {
-        "lv1": [
-          "How much money did Ocean Park lose in the last financial year? (海洋公園在上個財政年度虧損了多少錢？)",
-          "Why did fewer local people visit Ocean Park this year? (為什麼今年較少本地市民到訪海洋公園？)"
-        ],
-        "lv2": [
-          "Why might the end of government funding make it harder for Ocean Park to survive? (政府資助終止，為何令海洋公園的營運更加困難？)",
-          "What ideas could Ocean Park try in order to attract more visitors and earn more money? (海洋公園可以嘗試哪些方法來吸引更多遊客和增加收入？)"
-        ],
-        "lv3": [
-          "Ocean Park serves both entertainment and conservation purposes. Should the government continue to fund it with public money even if it keeps losing money? Consider the benefits and drawbacks. (海洋公園兼具娛樂和保育功能。即使持續虧損，政府是否仍應以公帑資助它？請考慮利弊。)",
-          "Some people say Hong Kong residents spending money in mainland China is bad for the local economy, while others say people should be free to spend money wherever they like. What is your view? (有人說港人到內地消費對本地經濟有害，也有人認為人們應有自由選擇消費地點。你的看法是什麼？)"
-        ]
-      }
-    },
-    {
-      "id": "2026-12-10-zh-1",
+      "id": "2026-12-11-zh-1",
       "lang": "zh",
       "source": "明報",
-      "sourceUrl": "https://news.mingpao.com/pns/%E8%A6%81%E8%81%9E/section/20261210/s00001",
+      "sourceUrl": "https://news.mingpao.com/ins/%E6%B8%AF%E8%81%9E/section/20261211/s00001",
       "flag": "🇭🇰",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "adaptedFrom": "明報",
-      "title": "防抄襲工具Turnitin遭黑客入侵　本港五所院校逾1.6萬師生資料外洩",
-      "summary": "香港多所大學及院校常用的防抄襲軟件Turnitin遭黑客攻擊，導致五所本地院校約一萬六千名師生的個人資料外洩。事件引發社會對學術機構網絡安全的廣泛關注。金融管理局總裁余偉文亦指出，近期香港及全球均錄得多宗網絡安全及資料外洩事故，強調網絡安全是恒常監管重點，當局工作小組將會發表網絡預防範例，協助機構加強防護。專家建議院校盡快通知受影響人士，並更新保安措施。",
+      "title": "香港微電子研發院中試線正式啟動　加快科研成果投入生產",
+      "summary": "行政長官李家超今日出席香港微電子研發院中試線的啟動儀式，為紀念牌匾揭幕。中試線是連接科研與大規模生產的重要設施，可幫助研究人員把實驗室的發明更快地轉化為實際產品。李家超表示，此舉有助縮短從研發到量產的距離，推動香港成為創新科技中心。香港正積極發展微電子產業，希望在全球晶片競賽中佔一席位，並配合國家的科技發展目標。",
       "questions": {
         "lv1": [
-          "今次資料外洩事件影響了哪個軟件的用戶？",
-          "大約有多少名師生的資料在今次事件中外洩？"
+          "今日是誰出席了香港微電子研發院中試線的啟動儀式？",
+          "中試線的主要作用是什麼？"
         ],
         "lv2": [
-          "為什麼學術機構使用的軟件特別容易成為黑客攻擊的目標？",
-          "如果你的個人資料在網絡攻擊中外洩，你認為學校應該採取哪些步驟來幫助受影響的同學？"
+          "為什麼「縮短從研發到量產的距離」對香港的科技發展很重要？",
+          "香港發展微電子產業，對本港未來的經濟有什麼幫助？"
         ],
         "lv3": [
-          "有意見認為，學校應減少使用第三方軟件儲存學生資料，以降低外洩風險；但另一方認為，使用這類工具能提升教學效率。你認為兩者應如何取得平衡？",
-          "政府和私人機構在保護市民個人資料方面，各自應承擔什麼責任？現行的法律保障是否足夠？"
+          "香港在全球晶片競賽中面對哪些挑戰和機遇？香港應如何提升自身競爭力？",
+          "政府主導科技發展與讓私人企業自由競爭，哪種方式對香港的長遠發展更有利？請說明理由。"
         ]
       }
     },
     {
-      "id": "2026-12-10-zh-2",
+      "id": "2026-12-11-zh-2",
       "lang": "zh",
-      "source": "明報",
-      "sourceUrl": "https://news.mingpao.com/ins/%E7%86%B1%E9%BB%9E/section/20261210/s00024",
+      "source": "中華時報",
+      "sourceUrl": "https://cthks.com/20261211/161351",
       "flag": "🇭🇰",
-      "date": "2026-12-10",
-      "adaptedFrom": "明報",
-      "title": "香港天文台錄得12月罕見雷暴　打破1947年以來紀錄",
-      "summary": "香港天文台於2026年12月9日清晨錄得雷暴，這是自1947年有完整天氣紀錄以來，首次在12月份出現雷暴。天文台亦一度發出黃色暴雨警告，香港多區出現驟雨。氣象學家解釋，今次罕見天氣現象與雨勢強弱無直接關係，而是由特殊大氣條件造成。冬季本應天氣乾燥清涼，出現雷暴實屬異常。科學家指出，極端天氣事件愈來愈頻繁，可能與全球氣候變化有關，值得市民及各界關注。",
+      "date": "2026-12-11",
+      "adaptedFrom": "中華時報",
+      "title": "深港校長論壇探討AI教育　兩地攜手推動學校數碼轉型",
+      "summary": "第15屆深港校長論壇今日舉行，主題是如何利用人工智能（AI）提升中小幼的教學質素。香港教育局局長蔡若蓮在論壇上表示，特區政府今年發布了《中小學數字教育發展藍圖》，積極推動學校數碼化，同時加強培訓教師的數字教學技能。她又指出，深港兩地應攜手合作，共同建立平台，讓區內的老師和學生在AI時代享有更優質的教育機會，為青少年未來發展作好準備。",
       "questions": {
         "lv1": [
-          "今次香港錄得的12月雷暴，距離上一次有紀錄的情況相隔了多少年？",
-          "天文台在今次事件中發出了什麼警告？"
+          "今屆深港校長論壇的主題是什麼？",
+          "香港教育局局長在論壇上提到了哪份重要文件？"
         ],
         "lv2": [
-          "為什麼在冬季出現雷暴會被視為異常天氣現象？",
-          "科學家認為愈來愈多極端天氣事件與什麼有關？你認為這個說法合理嗎？"
+          "為什麼政府需要特別培訓老師的數字教學技能，而不只是添置電腦設備？",
+          "深港兩地合作推動AI教育，對學生有什麼好處？"
         ],
         "lv3": [
-          "有科學家認為極端天氣與人類活動引發的氣候變化有關，但也有人認為這只是自然氣候波動。你認為人類應如何看待和應對這種不確定性？",
-          "香港應如何在城市規劃和基礎設施上作出改變，以應對未來愈來愈頻繁的極端天氣？請提出具體建議並說明理由。"
+          "在課堂中大量使用AI工具，對學生的學習和思維能力有什麼潛在的正面和負面影響？",
+          "AI教育資源在城市和農村地區的分配往往不平均，這會造成什麼問題？政府和社會應如何應對？"
         ]
       }
     }
