@@ -1,105 +1,105 @@
 {
-  "generated": "2026-12-11T19:53:42.962606+08:00",
-  "date": "2026-12-11",
+  "generated": "2026-12-12T20:04:59.866520+08:00",
+  "date": "2026-12-12",
   "count": 4,
   "articles": [
     {
-      "id": "2026-12-11-en-1",
-      "lang": "en",
-      "source": "BBC News",
-      "sourceUrl": "https://www.bbc.com/news/articles/chatgpt-stroke-tech-support",
-      "flag": "🇬🇧",
-      "date": "2026-12-11",
-      "adaptedFrom": "BBC News",
-      "title": "AI Chatbot Notices Man Having a Stroke During a Tech Chat",
-      "summary": "A man was chatting with ChatGPT about a computer problem when the AI noticed something was wrong. His messages were jumbled and hard to understand, so the chatbot told him to get medical help straight away. It turned out the man was having a stroke — a serious condition where blood stops flowing properly to the brain. Doctors say getting help quickly is very important for stroke patients. This story has made many people think about how AI tools might help in emergencies, even when no one else is around to notice warning signs.",
-      "questions": {
-        "lv1": [
-          "What did ChatGPT notice was wrong with the man's messages? (ChatGPT 發現那名男士的訊息有什麼問題？)",
-          "What did ChatGPT tell the man to do after noticing something was wrong? (ChatGPT 發現異常後，建議那名男士做什麼？)"
-        ],
-        "lv2": [
-          "Why is it important for stroke patients to get help as quickly as possible? (為什麼中風病人需要盡快得到幫助？)",
-          "How was ChatGPT able to notice a health problem just by reading someone's typed messages? (ChatGPT 只憑閱讀訊息，怎樣能發現健康問題？)"
-        ],
-        "lv3": [
-          "Should AI chatbots be allowed to give medical advice or alert emergency services? What are the risks and benefits of this? (人工智能聊天機械人應否獲准提供醫療建議或聯絡緊急服務？這樣做有什麼好處和風險？)",
-          "Could relying on AI to spot health emergencies make people less careful about their own wellbeing? Discuss different points of view. (依賴人工智能發現健康緊急情況，會否令人們對自身健康變得更不小心？請討論不同觀點。)"
-        ]
-      }
-    },
-    {
-      "id": "2026-12-11-en-2",
+      "id": "2026-12-12-en-1",
       "lang": "en",
       "source": "Reuters",
-      "sourceUrl": "https://www.devdiscourse.com/article/international/4019679-reuters-science-news-summary",
+      "sourceUrl": "https://www.reuters.com/technology/openai-sets-up-first-mainland-china-subsidiary-2026-12-11/",
       "flag": "🇬🇧",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "adaptedFrom": "Reuters",
-      "title": "French Company Plans to Put a Data Centre in Outer Space by 2030",
-      "summary": "A technology startup from France called Alatyr has announced an ambitious plan to place the world's first data centre in space before the end of 2030. Data centres are giant buildings full of computers that store and process enormous amounts of information. The company believes that putting one in space means it can use solar power from the sun more cheaply and efficiently than on Earth. Alatyr hopes to compete with major American companies, including those backed by Elon Musk's SpaceX, which recently received permission to do similar work in orbit around Earth.",
+      "title": "OpenAI Opens Its First Office in Mainland China to Build AI Gadgets",
+      "summary": "The company behind ChatGPT, OpenAI, has set up its very first office in mainland China. The new company, based in Shanghai's free trade zone, is focused on managing supply chains — not selling ChatGPT to Chinese users. OpenAI wants to make its own AI-powered gadgets and needs Chinese factories to help build them. The company bought a hardware startup from famous Apple designer Jony Ive last year for US$6.5 billion. Even though OpenAI now has an office in China, ChatGPT still cannot be used by people in mainland China or Hong Kong. This move shows how important Chinese manufacturers are for the global technology industry.",
       "questions": {
         "lv1": [
-          "What is Alatyr planning to send into space by 2030? (Alatyr 計劃在2030年前把什麼送上太空？)",
-          "What type of power does the company plan to use in space? (該公司計劃在太空使用哪種能源？)"
+          "What kind of company did OpenAI set up in China? (OpenAI在中國成立了甚麼類型的公司？)",
+          "Can people in Hong Kong use ChatGPT? (香港市民可以使用ChatGPT嗎？)"
         ],
         "lv2": [
-          "Why might solar power be cheaper and more efficient in space than on Earth? (為什麼太陽能在太空中可能比在地球上更便宜、更有效率？)",
-          "Why do companies like Alatyr want to compete with American companies such as SpaceX in the space technology race? (為什麼像 Alatyr 這樣的公司希望在太空科技競賽中與 SpaceX 等美國企業競爭？)"
+          "Why would OpenAI need to set up an office in China if ChatGPT is not available there? (如果ChatGPT在中國不可用，為甚麼OpenAI還要在中國開設辦公室？)",
+          "What does it mean for a company to manage a 'supply chain', and why is China important for technology supply chains? (管理「供應鏈」是甚麼意思？為甚麼中國對科技產品的供應鏈如此重要？)"
         ],
         "lv3": [
-          "What are the environmental and ethical concerns of building data centres in space? Who benefits and who might be left behind? (在太空建設數據中心有什麼環境和道德方面的顧慮？誰會受益，又有誰可能被遺忘？)",
-          "Should space be treated as a shared global resource, or should private companies be allowed to use it for commercial profit? Argue from more than one perspective. (太空應被視為全球共享資源，還是應允許私人企業用於商業盈利？請從多於一個角度討論。)"
+          "OpenAI relies on Chinese factories to build its hardware, yet keeps ChatGPT blocked in China. Do you think this is a fair arrangement? Who benefits and who loses out? (OpenAI依靠中國工廠生產硬件，但同時封鎖中國用戶使用ChatGPT。你認為這種安排公平嗎？誰從中獲益，誰又蒙受損失？)",
+          "As AI companies expand globally, should governments have the right to block foreign AI tools from their citizens? What are the advantages and disadvantages of such restrictions? (隨著人工智能公司向全球擴張，政府是否有權阻止本國公民使用外國AI工具？這類限制有甚麼好處和壞處？)"
         ]
       }
     },
     {
-      "id": "2026-12-11-zh-1",
+      "id": "2026-12-12-zh-1",
       "lang": "zh",
       "source": "明報",
-      "sourceUrl": "https://news.mingpao.com/ins/%E6%B8%AF%E8%81%9E/section/20261211/s00001",
+      "sourceUrl": "https://news.mingpao.com/pns/%E6%B8%AF%E8%81%9E/section/20261212/s00002",
       "flag": "🇭🇰",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "adaptedFrom": "明報",
-      "title": "香港微電子研發院中試線正式啟動　加快科研成果投入生產",
-      "summary": "行政長官李家超今日出席香港微電子研發院中試線的啟動儀式，為紀念牌匾揭幕。中試線是連接科研與大規模生產的重要設施，可幫助研究人員把實驗室的發明更快地轉化為實際產品。李家超表示，此舉有助縮短從研發到量產的距離，推動香港成為創新科技中心。香港正積極發展微電子產業，希望在全球晶片競賽中佔一席位，並配合國家的科技發展目標。",
+      "title": "港府擬撥3億成立「社福AI實驗室」　用人工智能找出高危個案",
+      "summary": "香港政府計劃撥款三億元，成立「社福AI實驗室」，將人工智能技術引入社會福利服務。實驗室的首要工作是透過數據分析，協助識別有需要的高危人士，讓社工能更快提供適切支援。此舉是本年度《施政報告》的重點政策之一，目標是提升社福服務的效率和精準度。有關計劃尚待正式申請撥款，預料日後將惠及長者、兒童及其他弱勢社群，標誌著香港社會服務邁向智慧化發展的重要一步。",
       "questions": {
         "lv1": [
-          "今日是誰出席了香港微電子研發院中試線的啟動儀式？",
-          "中試線的主要作用是什麼？"
+          "政府打算撥款多少錢成立「社福AI實驗室」？",
+          "「社福AI實驗室」主要用人工智能做甚麼工作？"
         ],
         "lv2": [
-          "為什麼「縮短從研發到量產的距離」對香港的科技發展很重要？",
-          "香港發展微電子產業，對本港未來的經濟有什麼幫助？"
+          "為甚麼利用數據分析找出「高危個案」對社會服務很重要？",
+          "人工智能如何幫助社工更有效地照顧有需要的市民？"
         ],
         "lv3": [
-          "香港在全球晶片競賽中面對哪些挑戰和機遇？香港應如何提升自身競爭力？",
-          "政府主導科技發展與讓私人企業自由競爭，哪種方式對香港的長遠發展更有利？請說明理由。"
+          "將人工智能應用於社會福利服務，有可能帶來哪些好處和風險？例如個人私隱方面應如何保障？",
+          "你認為政府應優先將資源投放在AI科技還是增加人手？兩者各有甚麼優缺點？"
         ]
       }
     },
     {
-      "id": "2026-12-11-zh-2",
-      "lang": "zh",
-      "source": "中華時報",
-      "sourceUrl": "https://cthks.com/20261211/161351",
-      "flag": "🇭🇰",
-      "date": "2026-12-11",
-      "adaptedFrom": "中華時報",
-      "title": "深港校長論壇探討AI教育　兩地攜手推動學校數碼轉型",
-      "summary": "第15屆深港校長論壇今日舉行，主題是如何利用人工智能（AI）提升中小幼的教學質素。香港教育局局長蔡若蓮在論壇上表示，特區政府今年發布了《中小學數字教育發展藍圖》，積極推動學校數碼化，同時加強培訓教師的數字教學技能。她又指出，深港兩地應攜手合作，共同建立平台，讓區內的老師和學生在AI時代享有更優質的教育機會，為青少年未來發展作好準備。",
+      "id": "2026-12-12-en-2",
+      "lang": "en",
+      "source": "RTHK News",
+      "sourceUrl": "https://news.rthk.hk/rthk/en/latest-news.htm",
+      "flag": "🇭🇧",
+      "date": "2026-12-12",
+      "adaptedFrom": "RTHK News",
+      "title": "Hong Kong Hit by Wave of Cyberattacks: Pricerite and AXA Customer Data at Risk",
+      "summary": "Hong Kong has been struck by a serious wave of cyberattacks targeting major companies. Home goods retailer Pricerite discovered that a third-party platform it used was broken into by hackers, putting the personal information of around 1.34 million members at risk. Insurance company AXA was also attacked, with some customers' and financial advisers' data accessed without permission. The city's Privacy Commissioner's Office is investigating both incidents. Meanwhile, the government's technology secretary warned that Hong Kong has recently faced a surge of powerful AI-assisted cyberattacks. The government has been offering free AI security scans to local businesses to help them better protect their systems.",
       "questions": {
         "lv1": [
-          "今屆深港校長論壇的主題是什麼？",
-          "香港教育局局長在論壇上提到了哪份重要文件？"
+          "Which two companies in Hong Kong had their customer data attacked by hackers? (香港哪兩間公司的客戶資料遭黑客攻擊？)",
+          "Approximately how many Pricerite members may have had their information stolen? (實惠約有多少名會員的資料可能被盜取？)"
         ],
         "lv2": [
-          "為什麼政府需要特別培訓老師的數字教學技能，而不只是添置電腦設備？",
-          "深港兩地合作推動AI教育，對學生有什麼好處？"
+          "Why is it dangerous when hackers steal personal information from large companies? What could they do with that data? (為甚麼黑客從大公司盜取個人資料是危險的？他們可能利用這些資料做甚麼？)",
+          "Why do you think hackers are now using AI to carry out cyberattacks, and how might this make attacks more difficult to stop? (你認為黑客為甚麼開始使用AI發動網絡攻擊？這會令攻擊更難防範嗎？)"
         ],
         "lv3": [
-          "在課堂中大量使用AI工具，對學生的學習和思維能力有什麼潛在的正面和負面影響？",
-          "AI教育資源在城市和農村地區的分配往往不平均，這會造成什麼問題？政府和社會應如何應對？"
+          "When companies store your personal data and get hacked, should they be held legally responsible for your losses? How should governments protect citizens from data breaches? (當公司儲存你的個人資料後遭黑客入侵，他們是否應該為你的損失承擔法律責任？政府應如何保護市民免受資料外洩的影響？)",
+          "As more of our daily lives move online, how should individuals, companies, and governments each take responsibility for cybersecurity? Is it possible to be fully safe online? (隨著我們的日常生活越來越依賴網絡，個人、公司和政府應各自承擔甚麼網絡安全責任？在網絡上能做到完全安全嗎？)"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-12-zh-2",
+      "lang": "zh",
+      "source": "星島日報",
+      "sourceUrl": "https://www.singtaousa.com/news/china-news/",
+      "flag": "🇭🇰",
+      "date": "2026-12-12",
+      "adaptedFrom": "星島日報",
+      "title": "「超級厄爾尼諾」令香港12月暖如春天　專家警告明年或再破高溫紀錄",
+      "summary": "香港今年12月氣溫異常偏高，冬天暖得像春天一樣。天文台前助理台長梁榮武指出，這是因為今年出現了有紀錄以來最強烈的「超級厄爾尼諾」現象，帶來罕見的偏南暖濕氣流，令冬季氣溫大幅上升。他進一步警告，受厄爾尼諾的滯後效應影響，明年全球氣溫極有可能再度打破紀錄。厄爾尼諾是一種週期性的氣候現象，源於太平洋海水溫度異常上升，對全球天氣造成廣泛影響，包括引發旱災、洪水及極端氣溫。",
+      "questions": {
+        "lv1": [
+          "今年令香港12月變得特別暖和的氣候現象叫甚麼名字？",
+          "梁榮武預測明年的全球氣溫會怎樣？"
+        ],
+        "lv2": [
+          "「厄爾尼諾」現象是如何形成的？它為甚麼會影響香港的冬天氣溫？",
+          "氣溫持續偏高對香港市民的日常生活和環境有甚麼影響？"
+        ],
+        "lv3": [
+          "全球氣候變化與厄爾尼諾現象有何關係？人類的活動是否令極端天氣變得愈來愈頻繁？我們應該如何應對？",
+          "若明年全球氣溫再破紀錄，政府、企業和個人各自應承擔甚麼責任來減少對環境的傷害？"
         ]
       }
     }
