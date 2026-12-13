@@ -1,0 +1,107 @@
+{
+  "generated": "2026-12-13T17:53:24.080167+08:00",
+  "date": "2026-12-13",
+  "count": 4,
+  "articles": [
+    {
+      "id": "2026-12-13-en-1",
+      "lang": "en",
+      "source": "Reuters",
+      "sourceUrl": "https://www.yahoo.com/news/science/articles/cop31-did-not-fail-showed-045111169.html",
+      "flag": "🇬🇧",
+      "date": "2026-12-13",
+      "adaptedFrom": "Reuters",
+      "title": "Escaped Tiger in India Safely Caught After Rescue Operation",
+      "summary": "A wild tiger that broke free from an animal rescue centre in the southern Indian state of Tamil Nadu has been successfully caught. The male tiger, around 12 years old, managed to escape from the facility before wildlife officials tracked it down. Forest workers used a tranquiliser dart to safely put the tiger to sleep so it could be recaptured without being harmed. India's forest minister confirmed the news on Sunday. Tigers are an endangered species, and rescue centres help care for animals that cannot survive on their own in the wild. This story reminds us how important it is to protect and carefully manage wildlife.",
+      "questions": {
+        "lv1": [
+          "How old was the tiger that escaped from the rescue centre in India? (印度救助中心逃走的老虎大約幾歲？)",
+          "What did wildlife workers use to safely catch the tiger? (野生動物工作人員用了什麼方法安全捉回老虎？)"
+        ],
+        "lv2": [
+          "Why do you think wildlife rescue centres are important for animals like tigers? (你認為野生動物救助中心對老虎等動物有什麼重要性？)",
+          "Why do you think officials chose to use a tranquiliser dart instead of other methods to catch the tiger? (你認為官員為何選擇使用麻醉針，而不是其他方法來捉回老虎？)"
+        ],
+        "lv3": [
+          "Some people believe wild animals like tigers should never be kept in rescue centres and should always live freely in nature. Do you agree or disagree? Give reasons for your view. (有人認為老虎等野生動物不應被關在救助中心，應永遠在野外自由生活。你同意嗎？請說明理由。)",
+          "India is home to many endangered animals. What responsibilities do governments and citizens share in protecting wildlife? Who should do more? (印度有許多瀕危動物。政府和市民在保護野生動物方面各有什麼責任？誰應該做得更多？)"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-13-en-2",
+      "lang": "en",
+      "source": "Reuters",
+      "sourceUrl": "https://www.yahoo.com/news/science/articles/cop31-did-not-fail-showed-045111169.html",
+      "flag": "🇬🇧",
+      "date": "2026-12-13",
+      "adaptedFrom": "Reuters",
+      "title": "World Climate Talks End Without Full Agreement on Fossil Fuels",
+      "summary": "The latest global climate conference, COP31, ended without countries reaching a complete agreement on how to handle fossil fuels such as oil, coal and gas. Two opposing views dominated the talks: some nations argued that burning fossil fuels must stop urgently to prevent serious climate damage, while others insisted that their economies still depend heavily on oil and gas for energy and national security. During the past year, high energy prices and fuel shortages in parts of Asia and Europe made it even harder for nations to agree. Scientists continue to warn that burning fossil fuels is the main cause of rising global temperatures.",
+      "questions": {
+        "lv1": [
+          "What is the name of the global climate conference that recently ended? (最近結束的全球氣候會議叫什麼名字？)",
+          "Name one type of fossil fuel mentioned in the article. (文章中提到了哪一種化石燃料？)"
+        ],
+        "lv2": [
+          "Why do some countries find it difficult to stop using fossil fuels even though they know it harms the environment? (為什麼有些國家明知化石燃料損害環境，卻仍難以停用？)",
+          "How might high energy prices make it harder for countries to agree on climate action? (能源價格上升，會怎樣令各國更難就氣候行動達成協議？)"
+        ],
+        "lv3": [
+          "Some argue that rich countries, which used fossil fuels to become wealthy, should take more responsibility for climate change than poorer countries. Do you think this is fair? Why or why not? (有人認為靠化石燃料致富的富裕國家，應比貧窮國家承擔更多氣候責任。你認為這公平嗎？為什麼？)",
+          "If your country had to choose between economic growth and cutting fossil fuel use immediately, which would you prioritise? What would be the consequences of each choice? (如果你的國家必須在經濟發展和立即減少化石燃料使用之間選擇，你會優先哪一個？兩種選擇各有什麼後果？)"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-13-zh-1",
+      "lang": "zh",
+      "source": "明報",
+      "sourceUrl": "https://news.mingpao.com/pns/%E6%B8%AF%E8%81%9E/section/20261213/s00002",
+      "flag": "🇭🇰",
+      "date": "2026-12-13",
+      "adaptedFrom": "明報",
+      "title": "港七處珊瑚出現白化現象　漁護署指夏季水溫偏高是主因",
+      "summary": "漁護署最新報告顯示，香港共有七個地點的珊瑚出現輕微白化現象。當局指出，白化成因主要與今年夏天海水溫度上升有關。珊瑚白化是指珊瑚因水溫過高而將體內共生藻類排出，令珊瑚變白，若情況持續便可能死亡。香港海域有豐富的珊瑚生態，是眾多海洋生物的家園。專家提醒，氣候變化導致全球海洋溫度持續上升，對珊瑚礁構成長遠威脅，市民應減少破壞海洋環境的行為，共同保護這片珍貴的自然資源。",
+      "questions": {
+        "lv1": [
+          "根據報道，香港有多少個地點的珊瑚出現白化？",
+          "珊瑚白化的主要原因是什麼？"
+        ],
+        "lv2": [
+          "為什麼海水溫度上升會令珊瑚變白甚至死亡？",
+          "珊瑚礁對海洋生態有什麼重要作用？"
+        ],
+        "lv3": [
+          "有人認為保護珊瑚礁是政府的責任，普通市民無需理會。你同意嗎？市民可以如何參與保護海洋環境？",
+          "氣候變化對香港海洋生態的影響日益嚴重。你認為香港應採取哪些具體措施，在經濟發展與保護自然環境之間取得平衡？"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-13-zh-2",
+      "lang": "zh",
+      "source": "明報",
+      "sourceUrl": "https://news.mingpao.com/pns/%E6%B8%AF%E8%81%9E/section/20261213/s00002",
+      "flag": "🇭🇰",
+      "date": "2026-12-13",
+      "adaptedFrom": "明報",
+      "title": "連鎖家品店實惠約134萬客戶資料遭黑客竊取　私隱公署介入調查",
+      "summary": "香港連鎖家品店「實惠集團」旗下一個第三方網上平台疑遭黑客入侵，私隱專員公署接獲通報後確認，事件可能影響約134萬名會員的個人資料。有網民反映，直至近日才收到通知，質疑商戶通報時間過長。有立法會議員建議當局設定企業資料外洩的通報時限，並研究相應罰則，以保障消費者權益。事件再次引起社會對網絡安全及個人私隱保護的關注，提醒市民定期更新密碼及留意可疑通訊。",
+      "questions": {
+        "lv1": [
+          "今次資料外洩事件可能影響多少名會員的個人資料？",
+          "哪個政府機構負責跟進香港的個人資料外洩事件？"
+        ],
+        "lv2": [
+          "為什麼有議員建議設定企業通報資料外洩事件的時限？這對消費者有什麼好處？",
+          "黑客盜取個人資料後，可以如何利用這些資料傷害受害者？"
+        ],
+        "lv3": [
+          "有人認為企業收集大量客戶資料是商業需要，但也帶來嚴重私隱風險。你認為企業有責任保護客戶資料嗎？若資料外洩，企業應承擔什麼後果？",
+          "香港現行的個人資料保護法律是否足夠？政府、企業和市民各應如何分擔保護個人私隱的責任？"
+        ]
+      }
+    }
+  ]
+}
