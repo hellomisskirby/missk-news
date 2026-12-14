@@ -1,105 +1,105 @@
 {
-  "generated": "2026-12-13T17:53:24.080167+08:00",
-  "date": "2026-12-13",
+  "generated": "2026-12-14T18:23:48.582809+08:00",
+  "date": "2026-12-14",
   "count": 4,
   "articles": [
     {
-      "id": "2026-12-13-en-1",
+      "id": "2026-12-14-en-1",
       "lang": "en",
       "source": "Reuters",
-      "sourceUrl": "https://www.yahoo.com/news/science/articles/cop31-did-not-fail-showed-045111169.html",
-      "flag": "🇬🇧",
-      "date": "2026-12-13",
+      "sourceUrl": "https://tech.yahoo.com/ai/articles/south-korea-launch-free-homegrown-051035854.html",
+      "flag": "🇰🇷",
+      "date": "2026-12-14",
       "adaptedFrom": "Reuters",
-      "title": "Escaped Tiger in India Safely Caught After Rescue Operation",
-      "summary": "A wild tiger that broke free from an animal rescue centre in the southern Indian state of Tamil Nadu has been successfully caught. The male tiger, around 12 years old, managed to escape from the facility before wildlife officials tracked it down. Forest workers used a tranquiliser dart to safely put the tiger to sleep so it could be recaptured without being harmed. India's forest minister confirmed the news on Sunday. Tigers are an endangered species, and rescue centres help care for animals that cannot survive on their own in the wild. This story reminds us how important it is to protect and carefully manage wildlife.",
+      "title": "South Korea Launches Free AI Service for Everyone",
+      "summary": "South Korea has introduced a new, free artificial intelligence service called 'AI for All', created by local companies SK Telecom, KT, and Kakao. The service officially launches on Tuesday and can be used through apps, websites, phone calls, and even text messages. The government says it wants to give people a local alternative to paid foreign AI tools like ChatGPT. South Korea's science minister said the service performs at almost 90% of the level of paid international AI platforms. The government has promised that user privacy and safety will be a top priority. South Korea is one of the world's biggest markets for paid AI services.",
       "questions": {
         "lv1": [
-          "How old was the tiger that escaped from the rescue centre in India? (印度救助中心逃走的老虎大約幾歲？)",
-          "What did wildlife workers use to safely catch the tiger? (野生動物工作人員用了什麼方法安全捉回老虎？)"
+          "What is the name of South Korea's new free AI service? (南韓新推出的免費人工智能服務叫甚麼名字？)",
+          "Which three companies helped build the 'AI for All' service? (哪三間公司協助建立「全民AI」服務？)"
         ],
         "lv2": [
-          "Why do you think wildlife rescue centres are important for animals like tigers? (你認為野生動物救助中心對老虎等動物有什麼重要性？)",
-          "Why do you think officials chose to use a tranquiliser dart instead of other methods to catch the tiger? (你認為官員為何選擇使用麻醉針，而不是其他方法來捉回老虎？)"
+          "Why do you think the South Korean government wants to offer its own AI service instead of letting people use foreign ones? (你認為南韓政府為何想推出自家AI服務，而不讓市民繼續使用外國的服務？)",
+          "What does it mean when the minister says the service is '90% as good' as paid foreign AI? Why might it be hard to measure this? (部長說服務達到付費外國AI「九成水平」，這是甚麼意思？為何這樣的比較可能並不容易？)"
         ],
         "lv3": [
-          "Some people believe wild animals like tigers should never be kept in rescue centres and should always live freely in nature. Do you agree or disagree? Give reasons for your view. (有人認為老虎等野生動物不應被關在救助中心，應永遠在野外自由生活。你同意嗎？請說明理由。)",
-          "India is home to many endangered animals. What responsibilities do governments and citizens share in protecting wildlife? Who should do more? (印度有許多瀕危動物。政府和市民在保護野生動物方面各有什麼責任？誰應該做得更多？)"
+          "Should governments provide free AI services to their citizens, or should this be left to private companies? What are the benefits and risks of each approach? (政府是否應該為市民提供免費AI服務，還是應該交由私人企業負責？兩種做法各有甚麼好處和風險？)",
+          "If a country builds its own AI tools, what might this mean for international competition, data privacy, and digital independence? Do you think Hong Kong should consider doing the same? (若一個國家自行研發AI工具，對國際競爭、數據私隱及數碼自主權有甚麼影響？你認為香港是否應該考慮做同樣的事？)"
         ]
       }
     },
     {
-      "id": "2026-12-13-en-2",
+      "id": "2026-12-14-en-2",
       "lang": "en",
-      "source": "Reuters",
-      "sourceUrl": "https://www.yahoo.com/news/science/articles/cop31-did-not-fail-showed-045111169.html",
-      "flag": "🇬🇧",
-      "date": "2026-12-13",
-      "adaptedFrom": "Reuters",
-      "title": "World Climate Talks End Without Full Agreement on Fossil Fuels",
-      "summary": "The latest global climate conference, COP31, ended without countries reaching a complete agreement on how to handle fossil fuels such as oil, coal and gas. Two opposing views dominated the talks: some nations argued that burning fossil fuels must stop urgently to prevent serious climate damage, while others insisted that their economies still depend heavily on oil and gas for energy and national security. During the past year, high energy prices and fuel shortages in parts of Asia and Europe made it even harder for nations to agree. Scientists continue to warn that burning fossil fuels is the main cause of rising global temperatures.",
+      "source": "BBC News",
+      "sourceUrl": "https://cors.archive.org/details/BBCNEWS_20261214_020000_Newsday",
+      "flag": "🌏",
+      "date": "2026-12-14",
+      "adaptedFrom": "BBC News / Reuters",
+      "title": "Deadly Earthquake Strikes Northwest China, Killing Over 60 People",
+      "summary": "A powerful magnitude 5.8 earthquake hit Gansu Province in northwest China early on Monday morning, killing at least 61 people and injuring more than 100 others. Thousands of homes were damaged by the tremors. Local authorities quickly launched an emergency response to help people who were trapped or needed assistance. Rescue teams were sent to the affected areas to search for survivors and provide support to families. Earthquakes are common in this region of China due to the movement of tectonic plates underground. This disaster has reminded many people of the importance of earthquake safety education and emergency preparedness.",
       "questions": {
         "lv1": [
-          "What is the name of the global climate conference that recently ended? (最近結束的全球氣候會議叫什麼名字？)",
-          "Name one type of fossil fuel mentioned in the article. (文章中提到了哪一種化石燃料？)"
+          "In which part of China did the earthquake happen? (今次地震發生在中國哪個地區？)",
+          "How strong was the earthquake that struck Gansu Province? (甘肅省發生的地震有多強烈？)"
         ],
         "lv2": [
-          "Why do some countries find it difficult to stop using fossil fuels even though they know it harms the environment? (為什麼有些國家明知化石燃料損害環境，卻仍難以停用？)",
-          "How might high energy prices make it harder for countries to agree on climate action? (能源價格上升，會怎樣令各國更難就氣候行動達成協議？)"
+          "Why do you think the government started an emergency response so quickly after the earthquake? (你認為政府為甚麼在地震發生後要迅速啟動緊急應變措施？)",
+          "Why are some parts of China more likely to experience earthquakes than others? (為甚麼中國某些地方比其他地方更容易發生地震？)"
         ],
         "lv3": [
-          "Some argue that rich countries, which used fossil fuels to become wealthy, should take more responsibility for climate change than poorer countries. Do you think this is fair? Why or why not? (有人認為靠化石燃料致富的富裕國家，應比貧窮國家承擔更多氣候責任。你認為這公平嗎？為什麼？)",
-          "If your country had to choose between economic growth and cutting fossil fuel use immediately, which would you prioritise? What would be the consequences of each choice? (如果你的國家必須在經濟發展和立即減少化石燃料使用之間選擇，你會優先哪一個？兩種選擇各有什麼後果？)"
+          "What responsibilities do governments and communities have in preparing for natural disasters like earthquakes? Who should bear the most responsibility — local governments, the national government, or individuals? (政府和社區在應對地震等天然災害方面有甚麼責任？地方政府、中央政府還是個人，誰應負最大責任？)",
+          "How can education in schools help students stay safe during earthquakes or other natural disasters? Should earthquake drills be made compulsory in Hong Kong? (學校教育如何幫助學生在地震或其他天然災害中保持安全？香港是否應該強制推行地震演習？)"
         ]
       }
     },
     {
-      "id": "2026-12-13-zh-1",
+      "id": "2026-12-14-zh-1",
       "lang": "zh",
       "source": "明報",
-      "sourceUrl": "https://news.mingpao.com/pns/%E6%B8%AF%E8%81%9E/section/20261213/s00002",
+      "sourceUrl": "https://news.mingpao.com/pns/%E6%B8%AF%E8%81%9E/section/20261214/s00002",
       "flag": "🇭🇰",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "adaptedFrom": "明報",
-      "title": "港七處珊瑚出現白化現象　漁護署指夏季水溫偏高是主因",
-      "summary": "漁護署最新報告顯示，香港共有七個地點的珊瑚出現輕微白化現象。當局指出，白化成因主要與今年夏天海水溫度上升有關。珊瑚白化是指珊瑚因水溫過高而將體內共生藻類排出，令珊瑚變白，若情況持續便可能死亡。香港海域有豐富的珊瑚生態，是眾多海洋生物的家園。專家提醒，氣候變化導致全球海洋溫度持續上升，對珊瑚礁構成長遠威脅，市民應減少破壞海洋環境的行為，共同保護這片珍貴的自然資源。",
+      "title": "調查：香港近八成青少年睡眠不足，逾四成主動熬夜",
+      "summary": "香港中華基督教青年會最新調查顯示，約76.4%的受訪香港青少年表示自己睡眠時間不夠，當中更有43.8%是主動選擇熬夜，而非因為外在原因無法入睡。睡眠不足會影響學習、情緒及身體健康，專家建議青少年養成規律作息習慣，每晚確保充足睡眠。這項調查結果令人關注，反映不少年輕人對睡眠健康的重視程度仍有待提升。",
       "questions": {
         "lv1": [
-          "根據報道，香港有多少個地點的珊瑚出現白化？",
-          "珊瑚白化的主要原因是什麼？"
+          "根據調查，大約有多少比例的香港青少年表示睡眠不足？",
+          "調查發現青少年熬夜的原因是甚麼？"
         ],
         "lv2": [
-          "為什麼海水溫度上升會令珊瑚變白甚至死亡？",
-          "珊瑚礁對海洋生態有什麼重要作用？"
+          "睡眠不足會對青少年的學習和健康造成甚麼影響？",
+          "你認為為甚麼有那麼多青少年選擇主動熬夜，而不是早點睡覺？"
         ],
         "lv3": [
-          "有人認為保護珊瑚礁是政府的責任，普通市民無需理會。你同意嗎？市民可以如何參與保護海洋環境？",
-          "氣候變化對香港海洋生態的影響日益嚴重。你認為香港應採取哪些具體措施，在經濟發展與保護自然環境之間取得平衡？"
+          "學校、家長和學生各自應如何改善青少年睡眠不足的問題？誰的責任最大？",
+          "如果政府規定中學不得早於某個時間上課，以保障學生睡眠，你認為這個做法是否可行？會有甚麼利與弊？"
         ]
       }
     },
     {
-      "id": "2026-12-13-zh-2",
+      "id": "2026-12-14-zh-2",
       "lang": "zh",
       "source": "明報",
-      "sourceUrl": "https://news.mingpao.com/pns/%E6%B8%AF%E8%81%9E/section/20261213/s00002",
+      "sourceUrl": "https://news.mingpao.com/ins/%E5%8D%B3%E6%99%82%E6%96%B0%E8%81%9E/main",
       "flag": "🇭🇰",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "adaptedFrom": "明報",
-      "title": "連鎖家品店實惠約134萬客戶資料遭黑客竊取　私隱公署介入調查",
-      "summary": "香港連鎖家品店「實惠集團」旗下一個第三方網上平台疑遭黑客入侵，私隱專員公署接獲通報後確認，事件可能影響約134萬名會員的個人資料。有網民反映，直至近日才收到通知，質疑商戶通報時間過長。有立法會議員建議當局設定企業資料外洩的通報時限，並研究相應罰則，以保障消費者權益。事件再次引起社會對網絡安全及個人私隱保護的關注，提醒市民定期更新密碼及留意可疑通訊。",
+      "title": "雙子座流星雨今晚達高峰　太空館網上直播讓市民觀賞",
+      "summary": "一年一度的雙子座流星雨將於今晚（12月14日）達到最高峰。若天氣晴朗，在視野廣闊且光害較少的戶外地點，每小時或可看到大量流星劃過天空。香港太空館特別安排於晚上9時30分在網上直播，讓無法外出的市民也能欣賞這場天文奇觀。雙子座流星雨是每年最壯觀的流星雨之一，流星來自小行星碎片進入地球大氣層時燃燒所產生的光跡。",
       "questions": {
         "lv1": [
-          "今次資料外洩事件可能影響多少名會員的個人資料？",
-          "哪個政府機構負責跟進香港的個人資料外洩事件？"
+          "雙子座流星雨的高峰期在甚麼時候？",
+          "香港太空館計劃如何讓市民觀看今晚的流星雨？"
         ],
         "lv2": [
-          "為什麼有議員建議設定企業通報資料外洩事件的時限？這對消費者有什麼好處？",
-          "黑客盜取個人資料後，可以如何利用這些資料傷害受害者？"
+          "為甚麼在光害少、視野廣闊的地方才能更清楚看到流星雨？",
+          "流星是怎樣形成的？為甚麼我們能在地球上看到它們燃燒發光？"
         ],
         "lv3": [
-          "有人認為企業收集大量客戶資料是商業需要，但也帶來嚴重私隱風險。你認為企業有責任保護客戶資料嗎？若資料外洩，企業應承擔什麼後果？",
-          "香港現行的個人資料保護法律是否足夠？政府、企業和市民各應如何分擔保護個人私隱的責任？"
+          "香港的光污染問題嚴重，市民難以在市區觀星。你認為政府和社會應如何減少光污染，讓更多人接觸天文學？",
+          "網上直播天文現象雖然方便，但是否能取代親身觀察的體驗？科技帶來的便利是否有時候反而令我們與大自然更疏遠？"
         ]
       }
     }

@@ -1,0 +1,107 @@
+{
+  "generated": "2026-12-14T18:23:48.582809+08:00",
+  "date": "2026-12-14",
+  "count": 4,
+  "articles": [
+    {
+      "id": "2026-12-14-en-1",
+      "lang": "en",
+      "source": "Reuters",
+      "sourceUrl": "https://tech.yahoo.com/ai/articles/south-korea-launch-free-homegrown-051035854.html",
+      "flag": "🇰🇷",
+      "date": "2026-12-14",
+      "adaptedFrom": "Reuters",
+      "title": "South Korea Launches Free AI Service for Everyone",
+      "summary": "South Korea has introduced a new, free artificial intelligence service called 'AI for All', created by local companies SK Telecom, KT, and Kakao. The service officially launches on Tuesday and can be used through apps, websites, phone calls, and even text messages. The government says it wants to give people a local alternative to paid foreign AI tools like ChatGPT. South Korea's science minister said the service performs at almost 90% of the level of paid international AI platforms. The government has promised that user privacy and safety will be a top priority. South Korea is one of the world's biggest markets for paid AI services.",
+      "questions": {
+        "lv1": [
+          "What is the name of South Korea's new free AI service? (南韓新推出的免費人工智能服務叫甚麼名字？)",
+          "Which three companies helped build the 'AI for All' service? (哪三間公司協助建立「全民AI」服務？)"
+        ],
+        "lv2": [
+          "Why do you think the South Korean government wants to offer its own AI service instead of letting people use foreign ones? (你認為南韓政府為何想推出自家AI服務，而不讓市民繼續使用外國的服務？)",
+          "What does it mean when the minister says the service is '90% as good' as paid foreign AI? Why might it be hard to measure this? (部長說服務達到付費外國AI「九成水平」，這是甚麼意思？為何這樣的比較可能並不容易？)"
+        ],
+        "lv3": [
+          "Should governments provide free AI services to their citizens, or should this be left to private companies? What are the benefits and risks of each approach? (政府是否應該為市民提供免費AI服務，還是應該交由私人企業負責？兩種做法各有甚麼好處和風險？)",
+          "If a country builds its own AI tools, what might this mean for international competition, data privacy, and digital independence? Do you think Hong Kong should consider doing the same? (若一個國家自行研發AI工具，對國際競爭、數據私隱及數碼自主權有甚麼影響？你認為香港是否應該考慮做同樣的事？)"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-14-en-2",
+      "lang": "en",
+      "source": "BBC News",
+      "sourceUrl": "https://cors.archive.org/details/BBCNEWS_20261214_020000_Newsday",
+      "flag": "🌏",
+      "date": "2026-12-14",
+      "adaptedFrom": "BBC News / Reuters",
+      "title": "Deadly Earthquake Strikes Northwest China, Killing Over 60 People",
+      "summary": "A powerful magnitude 5.8 earthquake hit Gansu Province in northwest China early on Monday morning, killing at least 61 people and injuring more than 100 others. Thousands of homes were damaged by the tremors. Local authorities quickly launched an emergency response to help people who were trapped or needed assistance. Rescue teams were sent to the affected areas to search for survivors and provide support to families. Earthquakes are common in this region of China due to the movement of tectonic plates underground. This disaster has reminded many people of the importance of earthquake safety education and emergency preparedness.",
+      "questions": {
+        "lv1": [
+          "In which part of China did the earthquake happen? (今次地震發生在中國哪個地區？)",
+          "How strong was the earthquake that struck Gansu Province? (甘肅省發生的地震有多強烈？)"
+        ],
+        "lv2": [
+          "Why do you think the government started an emergency response so quickly after the earthquake? (你認為政府為甚麼在地震發生後要迅速啟動緊急應變措施？)",
+          "Why are some parts of China more likely to experience earthquakes than others? (為甚麼中國某些地方比其他地方更容易發生地震？)"
+        ],
+        "lv3": [
+          "What responsibilities do governments and communities have in preparing for natural disasters like earthquakes? Who should bear the most responsibility — local governments, the national government, or individuals? (政府和社區在應對地震等天然災害方面有甚麼責任？地方政府、中央政府還是個人，誰應負最大責任？)",
+          "How can education in schools help students stay safe during earthquakes or other natural disasters? Should earthquake drills be made compulsory in Hong Kong? (學校教育如何幫助學生在地震或其他天然災害中保持安全？香港是否應該強制推行地震演習？)"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-14-zh-1",
+      "lang": "zh",
+      "source": "明報",
+      "sourceUrl": "https://news.mingpao.com/pns/%E6%B8%AF%E8%81%9E/section/20261214/s00002",
+      "flag": "🇭🇰",
+      "date": "2026-12-14",
+      "adaptedFrom": "明報",
+      "title": "調查：香港近八成青少年睡眠不足，逾四成主動熬夜",
+      "summary": "香港中華基督教青年會最新調查顯示，約76.4%的受訪香港青少年表示自己睡眠時間不夠，當中更有43.8%是主動選擇熬夜，而非因為外在原因無法入睡。睡眠不足會影響學習、情緒及身體健康，專家建議青少年養成規律作息習慣，每晚確保充足睡眠。這項調查結果令人關注，反映不少年輕人對睡眠健康的重視程度仍有待提升。",
+      "questions": {
+        "lv1": [
+          "根據調查，大約有多少比例的香港青少年表示睡眠不足？",
+          "調查發現青少年熬夜的原因是甚麼？"
+        ],
+        "lv2": [
+          "睡眠不足會對青少年的學習和健康造成甚麼影響？",
+          "你認為為甚麼有那麼多青少年選擇主動熬夜，而不是早點睡覺？"
+        ],
+        "lv3": [
+          "學校、家長和學生各自應如何改善青少年睡眠不足的問題？誰的責任最大？",
+          "如果政府規定中學不得早於某個時間上課，以保障學生睡眠，你認為這個做法是否可行？會有甚麼利與弊？"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-14-zh-2",
+      "lang": "zh",
+      "source": "明報",
+      "sourceUrl": "https://news.mingpao.com/ins/%E5%8D%B3%E6%99%82%E6%96%B0%E8%81%9E/main",
+      "flag": "🇭🇰",
+      "date": "2026-12-14",
+      "adaptedFrom": "明報",
+      "title": "雙子座流星雨今晚達高峰　太空館網上直播讓市民觀賞",
+      "summary": "一年一度的雙子座流星雨將於今晚（12月14日）達到最高峰。若天氣晴朗，在視野廣闊且光害較少的戶外地點，每小時或可看到大量流星劃過天空。香港太空館特別安排於晚上9時30分在網上直播，讓無法外出的市民也能欣賞這場天文奇觀。雙子座流星雨是每年最壯觀的流星雨之一，流星來自小行星碎片進入地球大氣層時燃燒所產生的光跡。",
+      "questions": {
+        "lv1": [
+          "雙子座流星雨的高峰期在甚麼時候？",
+          "香港太空館計劃如何讓市民觀看今晚的流星雨？"
+        ],
+        "lv2": [
+          "為甚麼在光害少、視野廣闊的地方才能更清楚看到流星雨？",
+          "流星是怎樣形成的？為甚麼我們能在地球上看到它們燃燒發光？"
+        ],
+        "lv3": [
+          "香港的光污染問題嚴重，市民難以在市區觀星。你認為政府和社會應如何減少光污染，讓更多人接觸天文學？",
+          "網上直播天文現象雖然方便，但是否能取代親身觀察的體驗？科技帶來的便利是否有時候反而令我們與大自然更疏遠？"
+        ]
+      }
+    }
+  ]
+}
