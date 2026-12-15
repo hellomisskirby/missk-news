@@ -1,0 +1,107 @@
+{
+  "generated": "2026-12-16T00:22:16.501642+08:00",
+  "date": "2026-12-16",
+  "count": 4,
+  "articles": [
+    {
+      "id": "2026-12-16-en-1",
+      "lang": "en",
+      "source": "Reuters",
+      "sourceUrl": "https://www.reuters.com/world/india/rescuers-race-reach-50-workers-trapped-india-coal-mine-explosion-2026-12-15/",
+      "flag": "🌍",
+      "date": "2026-12-15",
+      "adaptedFrom": "Reuters",
+      "title": "Rescuers Race to Save Over 50 Miners Trapped in India Coal Mine Blast",
+      "summary": "More than 50 workers are trapped deep underground at a coal mine in West Bengal, India, after a powerful explosion struck on Sunday evening. The blast happened at the Chinakuri mine near the city of Asansol. Rescue teams worked through the night to restore fresh air to the lower tunnels and push further down to reach the workers. Officials said rescuers managed to clear the ventilation system up to the 27th level and were pushing toward the 32nd level, where the explosion occurred. Families waited anxiously outside the mine as the rescue operation continued more than a day after the incident.",
+      "questions": {
+        "lv1": [
+          "Where did the coal mine accident happen? (這次礦山事故發生在哪裏？)",
+          "How many workers were trapped underground? (有多少工人被困在地底？)"
+        ],
+        "lv2": [
+          "Why is it so difficult to rescue workers trapped deep inside a coal mine? (為甚麼救援被困在礦井深處的工人如此困難？)",
+          "Why is it important to restore ventilation before rescuers can go deeper into the mine? (為甚麼救援人員在深入礦井前需要先恢復通風？)"
+        ],
+        "lv3": [
+          "Should governments around the world ban underground coal mining to protect workers' lives, even if it means less energy supply? (各國政府是否應該禁止地下採煤以保障工人生命，即使這意味着能源供應減少？)",
+          "Who do you think should be responsible for making sure coal mines are safe — the mining company, the government, or both? Explain your view. (你認為誰應該負責確保煤礦安全——採礦公司、政府，還是兩者都有責任？請解釋你的看法。)"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-16-en-2",
+      "lang": "en",
+      "source": "Reuters",
+      "sourceUrl": "https://www.reuters.com/world/asia-pacific/dead-sea-turtles-washing-ashore-philippine-beaches-scientists-mystified-2026-12-15/",
+      "flag": "🌏",
+      "date": "2026-12-15",
+      "adaptedFrom": "Reuters",
+      "title": "Mystery Deaths: Dozens of Sea Turtles Found Dead on Philippine Beaches",
+      "summary": "Scientists are puzzled after dozens of sea turtles were found washed up dead on beaches in the central Philippines over recent days. The animals appeared on otherwise clean and beautiful shorelines, but researchers have been unable to explain where the turtles came from or what caused them to die. Sea turtles are protected animals that play an important role in ocean ecosystems. They help keep seagrass healthy and support coral reefs. Experts are now conducting tests to find out more. This unusual event has raised concerns about the health of the ocean environment around the Philippines, one of the world's most important marine biodiversity regions.",
+      "questions": {
+        "lv1": [
+          "What animals were found dead on the beaches of the Philippines? (在菲律賓海灘上發現了甚麼動物死亡？)",
+          "Are sea turtles important to the ocean? (海龜對海洋重要嗎？)"
+        ],
+        "lv2": [
+          "Why might scientists find it difficult to figure out what caused the sea turtles to die? (為甚麼科學家可能難以找出海龜死亡的原因？)",
+          "How do sea turtles help keep the ocean healthy, and why does losing them matter? (海龜如何幫助維持海洋健康，失去牠們為甚麼重要？)"
+        ],
+        "lv3": [
+          "What does the mysterious death of so many sea turtles tell us about the state of our oceans today? (這麼多海龜神秘死亡，反映了當今海洋的甚麼狀況？)",
+          "Some people argue that protecting endangered animals like sea turtles should come before fishing and tourism. Do you agree? Give reasons. (有人認為保護海龜等瀕危動物應比捕魚和旅遊業更優先。你同意嗎？請說明理由。)"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-16-zh-1",
+      "lang": "zh",
+      "source": "明報",
+      "sourceUrl": "https://news.mingpao.com/pns/%E5%89%AF%E5%88%8A/section/20261215/s00005",
+      "flag": "🇭🇰",
+      "date": "2026-12-15",
+      "adaptedFrom": "明報",
+      "title": "香港國際機場榮獲「全球最佳機場」大獎",
+      "summary": "香港國際機場近日獲頒「全球最佳機場」獎項，是對本港航空業的高度肯定。香港機場一直以設施先進、服務優質及交通便捷見稱，每年接待數以千萬計旅客往來世界各地。這項國際獎項不僅展示了香港作為亞洲航空樞紐的地位，也反映機場團隊在管理與服務上的不懈努力。有關消息令市民感到鼓舞，並引發各界對香港如何繼續提升旅遊競爭力的討論。",
+      "questions": {
+        "lv1": [
+          "香港國際機場獲得了甚麼獎項？",
+          "香港機場以甚麼特點聞名於世？"
+        ],
+        "lv2": [
+          "為甚麼獲得「全球最佳機場」這個獎項對香港來說非常重要？",
+          "一個優秀的機場需要具備哪些條件才能吸引旅客？"
+        ],
+        "lv3": [
+          "香港要保持國際航空樞紐的地位，面對哪些挑戰？你認為應如何應對？",
+          "有人認為機場擴建對經濟有利，但同時可能破壞環境。你認為應如何在發展與保護環境之間取得平衡？"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-16-zh-2",
+      "lang": "zh",
+      "source": "星島日報",
+      "sourceUrl": "https://www.singtaousa.com/2026/12/15/news/china/weather-forecast-cold-front-christmas-eve-2/",
+      "flag": "🇭🇰",
+      "date": "2026-12-15",
+      "adaptedFrom": "星島日報",
+      "title": "寒流下周殺到！冬至前夕氣溫料跌至11度　聖誕前回暖",
+      "summary": "香港天文台預測，受強烈冬季季候風影響，下周初氣溫將大幅下降。冬至前夕（12月21日），市區最低氣溫可能低至11度，新界部分地區更可能跌至個位數，市民需提早準備禦寒衣物。天文台已連續多日調低氣溫預測。預計氣溫其後逐步回升，平安夜（12月24日）最高氣溫可望達20度，並有短暫陽光。未來數日天氣多雲，間中有雨，早晚清涼。",
+      "questions": {
+        "lv1": [
+          "根據天文台預測，冬至前夕香港市區最低氣溫大約是多少度？",
+          "新界的氣溫和市區比較，哪裏會更冷？"
+        ],
+        "lv2": [
+          "為甚麼冬季季候風會令香港氣溫下降？季候風是從哪個方向來的？",
+          "天文台為甚麼需要連續多日調低氣溫預測，而不是一次過準確預報？"
+        ],
+        "lv3": [
+          "有科學家指出，全球暖化令極端天氣（包括異常寒冷和酷熱）變得更頻繁。你認為香港應如何應對未來更多的極端天氣？",
+          "政府在極端天氣下對市民有哪些責任？你認為現時的應對措施是否足夠？請說明理由。"
+        ]
+      }
+    }
+  ]
+}
