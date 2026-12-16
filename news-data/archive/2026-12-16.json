@@ -1,30 +1,30 @@
 {
-  "generated": "2026-12-16T00:22:16.501642+08:00",
+  "generated": "2026-12-16T18:02:22.037114+08:00",
   "date": "2026-12-16",
   "count": 4,
   "articles": [
     {
       "id": "2026-12-16-en-1",
       "lang": "en",
-      "source": "Reuters",
-      "sourceUrl": "https://www.reuters.com/world/india/rescuers-race-reach-50-workers-trapped-india-coal-mine-explosion-2026-12-15/",
-      "flag": "🌍",
-      "date": "2026-12-15",
-      "adaptedFrom": "Reuters",
-      "title": "Rescuers Race to Save Over 50 Miners Trapped in India Coal Mine Blast",
-      "summary": "More than 50 workers are trapped deep underground at a coal mine in West Bengal, India, after a powerful explosion struck on Sunday evening. The blast happened at the Chinakuri mine near the city of Asansol. Rescue teams worked through the night to restore fresh air to the lower tunnels and push further down to reach the workers. Officials said rescuers managed to clear the ventilation system up to the 27th level and were pushing toward the 32nd level, where the explosion occurred. Families waited anxiously outside the mine as the rescue operation continued more than a day after the incident.",
+      "source": "BBC News",
+      "sourceUrl": "https://archive.org/details/BBCNEWS_20261216_043000_Business_Today",
+      "flag": "🇬🇧",
+      "date": "2026-12-16",
+      "adaptedFrom": "BBC News",
+      "title": "South Korea Launches Free AI Chatbot for Everyone in the Country",
+      "summary": "South Korea's government has introduced a brand-new artificial intelligence chatbot that any person living in the country can use for free. Called 'AI for All,' the tool was created by the government to make AI technology accessible to ordinary people, not just technology experts. South Korea has been working hard to bring AI into everyday life, including placing thousands of trained AI teachers in schools. The country is also focusing on keeping its most advanced computer chip technology at home, as microchips are essential for running powerful AI systems. This launch shows how governments in Asia are increasingly using AI to serve their citizens directly.",
       "questions": {
         "lv1": [
-          "Where did the coal mine accident happen? (這次礦山事故發生在哪裏？)",
-          "How many workers were trapped underground? (有多少工人被困在地底？)"
+          "What is the name of South Korea's new AI chatbot? (南韓新人工智能聊天機器人叫甚麼名字？)",
+          "Who is allowed to use the 'AI for All' chatbot? (誰可以使用「AI for All」聊天機器人？)"
         ],
         "lv2": [
-          "Why is it so difficult to rescue workers trapped deep inside a coal mine? (為甚麼救援被困在礦井深處的工人如此困難？)",
-          "Why is it important to restore ventilation before rescuers can go deeper into the mine? (為甚麼救援人員在深入礦井前需要先恢復通風？)"
+          "Why do you think South Korea's government wanted to create a free AI chatbot for everyone, instead of letting only private companies offer AI tools? (你認為南韓政府為何要為所有人免費提供人工智能聊天機器人，而不是讓私人公司提供？)",
+          "How might having AI teachers in schools and an AI chatbot for the public work together to help people learn? (在學校設有人工智能老師，同時為公眾提供人工智能聊天機器人，兩者如何互相配合幫助人們學習？)"
         ],
         "lv3": [
-          "Should governments around the world ban underground coal mining to protect workers' lives, even if it means less energy supply? (各國政府是否應該禁止地下採煤以保障工人生命，即使這意味着能源供應減少？)",
-          "Who do you think should be responsible for making sure coal mines are safe — the mining company, the government, or both? Explain your view. (你認為誰應該負責確保煤礦安全——採礦公司、政府，還是兩者都有責任？請解釋你的看法。)"
+          "Some people worry that government-run AI tools could be used to monitor citizens or spread one-sided information. Do you think governments should build their own AI chatbots, or leave this to private companies? Give reasons for your view. (有人擔心由政府營運的人工智能工具可能被用來監控市民或傳播片面資訊。你認為政府應自行開發人工智能聊天機器人，還是交由私人公司負責？請說明你的理由。)",
+          "If Hong Kong were to launch its own government AI chatbot, what features would be most important to include, and what risks should the government be careful about? (如果香港推出政府人工智能聊天機器人，你認為最重要加入哪些功能？政府又應注意哪些風險？)"
         ]
       }
     },
@@ -32,24 +32,24 @@
       "id": "2026-12-16-en-2",
       "lang": "en",
       "source": "Reuters",
-      "sourceUrl": "https://www.reuters.com/world/asia-pacific/dead-sea-turtles-washing-ashore-philippine-beaches-scientists-mystified-2026-12-15/",
-      "flag": "🌏",
-      "date": "2026-12-15",
-      "adaptedFrom": "Reuters",
-      "title": "Mystery Deaths: Dozens of Sea Turtles Found Dead on Philippine Beaches",
-      "summary": "Scientists are puzzled after dozens of sea turtles were found washed up dead on beaches in the central Philippines over recent days. The animals appeared on otherwise clean and beautiful shorelines, but researchers have been unable to explain where the turtles came from or what caused them to die. Sea turtles are protected animals that play an important role in ocean ecosystems. They help keep seagrass healthy and support coral reefs. Experts are now conducting tests to find out more. This unusual event has raised concerns about the health of the ocean environment around the Philippines, one of the world's most important marine biodiversity regions.",
+      "sourceUrl": "https://www.brightsurf.com/archive/2026/december/16",
+      "flag": "🇬🇧",
+      "date": "2026-12-16",
+      "adaptedFrom": "Reuters / Institute of Science and Technology Austria (Nature Communications)",
+      "title": "Scientists Find the Switch That Controls How Big Our Brain Cells Grow",
+      "summary": "Researchers at the Institute of Science and Technology Austria have made an exciting discovery about how the human brain develops. They found that a biological process called the mTOR signalling pathway plays an important role in controlling the size of individual brain cells. Before this study, most scientists believed that brain size was mainly decided by how many cells the brain had, not how large each cell was. This new finding changes that understanding and could help doctors better treat a condition called microcephaly, where children are born with unusually small heads and brains. The research was published in the journal Nature Communications on 16 December 2026.",
       "questions": {
         "lv1": [
-          "What animals were found dead on the beaches of the Philippines? (在菲律賓海灘上發現了甚麼動物死亡？)",
-          "Are sea turtles important to the ocean? (海龜對海洋重要嗎？)"
+          "What did scientists discover controls the size of brain cells? (科學家發現甚麼控制腦細胞的大小？)",
+          "What is the name of the condition where children are born with unusually small brains? (嬰兒出生時腦部異常細小的病症叫甚麼名稱？)"
         ],
         "lv2": [
-          "Why might scientists find it difficult to figure out what caused the sea turtles to die? (為甚麼科學家可能難以找出海龜死亡的原因？)",
-          "How do sea turtles help keep the ocean healthy, and why does losing them matter? (海龜如何幫助維持海洋健康，失去牠們為甚麼重要？)"
+          "Why is it important for scientists to understand what makes brain cells grow to a certain size? (為甚麼科學家了解腦細胞生長至某一大小的原因很重要？)",
+          "How might this discovery change the way doctors help children who have microcephaly in the future? (這個發現將來可能如何改變醫生治療小腦症兒童的方法？)"
         ],
         "lv3": [
-          "What does the mysterious death of so many sea turtles tell us about the state of our oceans today? (這麼多海龜神秘死亡，反映了當今海洋的甚麼狀況？)",
-          "Some people argue that protecting endangered animals like sea turtles should come before fishing and tourism. Do you agree? Give reasons. (有人認為保護海龜等瀕危動物應比捕魚和旅遊業更優先。你同意嗎？請說明理由。)"
+          "If scientists can one day control how brain cells grow, this could lead to both medical treatments and controversial possibilities like enhancing intelligence. Where should the line be drawn between treating illness and enhancing the human body, and who should decide? (如果科學家將來能控制腦細胞的生長，這既可用於治療疾病，也可能引發增強智力等爭議。你認為治療疾病與改造人體之間的界線應劃在哪裏？又應由誰來決定？)",
+          "Scientific research like this is often funded by governments or universities. Should the public have a say in which areas of science receive the most funding? Why or why not? (像這樣的科學研究通常由政府或大學資助。你認為公眾是否應該就哪些科學領域獲得最多資助發表意見？為甚麼？)"
         ]
       }
     },
@@ -57,24 +57,24 @@
       "id": "2026-12-16-zh-1",
       "lang": "zh",
       "source": "明報",
-      "sourceUrl": "https://news.mingpao.com/pns/%E5%89%AF%E5%88%8A/section/20261215/s00005",
+      "sourceUrl": "https://news.mingpao.com/pns/%E6%95%99%E8%82%B2/section/20261216/s00011",
       "flag": "🇭🇰",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "adaptedFrom": "明報",
-      "title": "香港國際機場榮獲「全球最佳機場」大獎",
-      "summary": "香港國際機場近日獲頒「全球最佳機場」獎項，是對本港航空業的高度肯定。香港機場一直以設施先進、服務優質及交通便捷見稱，每年接待數以千萬計旅客往來世界各地。這項國際獎項不僅展示了香港作為亞洲航空樞紐的地位，也反映機場團隊在管理與服務上的不懈努力。有關消息令市民感到鼓舞，並引發各界對香港如何繼續提升旅遊競爭力的討論。",
+      "title": "港大研發87款遊戲系統 幫助讀寫障礙學生發揮潛能",
+      "summary": "香港大學教育學院的研究團隊研發了一套名為「I-DID」的系統，專門協助患有讀寫障礙的學生。全球約有百分之七的小學生因讀寫障礙而在閱讀和書寫上遇到困難。這套系統內含八十七款互動遊戲，透過有趣的方式評估和訓練學生的語言及讀寫能力，讓他們在遊戲中發掘自身潛能。研究人員指出，傳統的評估方法未必適合所有學生，而這套新系統可提供更個人化的支援，幫助老師更了解每位學生的需要。",
       "questions": {
         "lv1": [
-          "香港國際機場獲得了甚麼獎項？",
-          "香港機場以甚麼特點聞名於世？"
+          "港大研發的新系統叫甚麼名字？",
+          "這個系統共有多少款遊戲？"
         ],
         "lv2": [
-          "為甚麼獲得「全球最佳機場」這個獎項對香港來說非常重要？",
-          "一個優秀的機場需要具備哪些條件才能吸引旅客？"
+          "為甚麼研究人員選擇用遊戲來幫助讀寫障礙學生，而不是用傳統的練習？",
+          "這套系統如何幫助老師更好地了解學生的學習需要？"
         ],
         "lv3": [
-          "香港要保持國際航空樞紐的地位，面對哪些挑戰？你認為應如何應對？",
-          "有人認為機場擴建對經濟有利，但同時可能破壞環境。你認為應如何在發展與保護環境之間取得平衡？"
+          "有人認為學校應該投放更多資源在科技輔助學習工具上，但也有人認為面對面的師生互動更重要。你認為兩者應如何取得平衡？",
+          "讀寫障礙學生在學校往往面對標籤問題。你認為學校和同學可以怎樣創造一個更具包容性的學習環境？"
         ]
       }
     },
@@ -82,24 +82,24 @@
       "id": "2026-12-16-zh-2",
       "lang": "zh",
       "source": "星島日報",
-      "sourceUrl": "https://www.singtaousa.com/2026/12/15/news/china/weather-forecast-cold-front-christmas-eve-2/",
+      "sourceUrl": "https://www.singtaousa.com/news/china-news/",
       "flag": "🇭🇰",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "adaptedFrom": "星島日報",
-      "title": "寒流下周殺到！冬至前夕氣溫料跌至11度　聖誕前回暖",
-      "summary": "香港天文台預測，受強烈冬季季候風影響，下周初氣溫將大幅下降。冬至前夕（12月21日），市區最低氣溫可能低至11度，新界部分地區更可能跌至個位數，市民需提早準備禦寒衣物。天文台已連續多日調低氣溫預測。預計氣溫其後逐步回升，平安夜（12月24日）最高氣溫可望達20度，並有短暫陽光。未來數日天氣多雲，間中有雨，早晚清涼。",
+      "title": "超級厄爾尼諾令香港12月暖如春天 專家警告明年高溫可能破紀錄",
+      "summary": "香港近日天氣異常，十二月氣溫持續偏高，不像冬天。天文台前助理台長梁榮武解釋，這與有記錄以來最強烈的「超級厄爾尼諾」現象有關，它帶來罕見的偏南氣流，令本港冬季氣溫大幅上升。他進一步指出，由於氣候影響往往有滯後效應，預計明年全球氣溫極有可能再創新高，打破歷史紀錄。厄爾尼諾是一種影響全球天氣的自然現象，當它變得特別強烈時，對各地氣候的衝擊也會更加明顯。",
       "questions": {
         "lv1": [
-          "根據天文台預測，冬至前夕香港市區最低氣溫大約是多少度？",
-          "新界的氣溫和市區比較，哪裏會更冷？"
+          "甚麼現象導致香港今年十二月氣溫異常偏高？",
+          "梁榮武是哪個機構的前助理台長？"
         ],
         "lv2": [
-          "為甚麼冬季季候風會令香港氣溫下降？季候風是從哪個方向來的？",
-          "天文台為甚麼需要連續多日調低氣溫預測，而不是一次過準確預報？"
+          "為甚麼「超級厄爾尼諾」會令香港冬天感覺像春天？它是如何影響氣溫的？",
+          "甚麼是「滯後效應」？為甚麼它令專家擔心明年的氣溫會更高？"
         ],
         "lv3": [
-          "有科學家指出，全球暖化令極端天氣（包括異常寒冷和酷熱）變得更頻繁。你認為香港應如何應對未來更多的極端天氣？",
-          "政府在極端天氣下對市民有哪些責任？你認為現時的應對措施是否足夠？請說明理由。"
+          "全球氣候變化和厄爾尼諾現象都會導致氣溫上升，但兩者成因不同。你認為人類有責任應對氣候變化嗎？政府、企業和個人各應承擔甚麼角色？",
+          "如果香港未來的冬天愈來愈暖，這對城市的生活、農業、能源使用和生態環境會帶來哪些影響？你認為香港應如何提前準備？"
         ]
       }
     }
