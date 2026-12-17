@@ -1,105 +1,105 @@
 {
-  "generated": "2026-12-16T18:02:22.037114+08:00",
-  "date": "2026-12-16",
+  "generated": "2026-12-17T10:57:56.655809+08:00",
+  "date": "2026-12-17",
   "count": 4,
   "articles": [
     {
-      "id": "2026-12-16-en-1",
+      "id": "2026-12-17-en-1",
       "lang": "en",
       "source": "BBC News",
-      "sourceUrl": "https://archive.org/details/BBCNEWS_20261216_043000_Business_Today",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c4735c986ec03a6f",
       "flag": "🇬🇧",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "adaptedFrom": "BBC News",
-      "title": "South Korea Launches Free AI Chatbot for Everyone in the Country",
-      "summary": "South Korea's government has introduced a brand-new artificial intelligence chatbot that any person living in the country can use for free. Called 'AI for All,' the tool was created by the government to make AI technology accessible to ordinary people, not just technology experts. South Korea has been working hard to bring AI into everyday life, including placing thousands of trained AI teachers in schools. The country is also focusing on keeping its most advanced computer chip technology at home, as microchips are essential for running powerful AI systems. This launch shows how governments in Asia are increasingly using AI to serve their citizens directly.",
+      "title": "Scientists Say 2026 Is the Hottest Year Ever Recorded in the UK",
+      "summary": "The UK's official weather service, the Met Office, announced on 17 December that 2026 is on track to become the hottest year in British history — for the second year running. Records show the average temperature this year is heading towards 10.24°C, beating the previous record set in 2025. Scientists say the main reason is greenhouse gas emissions from burning fossil fuels. England has been especially warm, with heatwaves in May and August, the hottest June ever, and the driest July ever seen in England and Wales. Experts warn that all ten of the UK's warmest years have happened since 2006, showing how rapidly the climate is changing.",
       "questions": {
         "lv1": [
-          "What is the name of South Korea's new AI chatbot? (南韓新人工智能聊天機器人叫甚麼名字？)",
-          "Who is allowed to use the 'AI for All' chatbot? (誰可以使用「AI for All」聊天機器人？)"
+          "What organisation announced that 2026 is the UK's warmest year on record? （哪個機構宣布2026年是英國有記錄以來最熱的一年？）",
+          "What is the projected average temperature for the UK in 2026? （科學家預測2026年英國全年的平均氣溫是多少？）"
         ],
         "lv2": [
-          "Why do you think South Korea's government wanted to create a free AI chatbot for everyone, instead of letting only private companies offer AI tools? (你認為南韓政府為何要為所有人免費提供人工智能聊天機器人，而不是讓私人公司提供？)",
-          "How might having AI teachers in schools and an AI chatbot for the public work together to help people learn? (在學校設有人工智能老師，同時為公眾提供人工智能聊天機器人，兩者如何互相配合幫助人們學習？)"
+          "Why do scientists think 2026 has been so much warmer than usual in the UK? （科學家認為為什麼2026年英國的氣溫比平時高出那麼多？）",
+          "Why is it significant that all ten of the UK's warmest years have happened since 2006? （為什麼英國最暖的十個年份全部在2006年之後出現是一件值得關注的事？）"
         ],
         "lv3": [
-          "Some people worry that government-run AI tools could be used to monitor citizens or spread one-sided information. Do you think governments should build their own AI chatbots, or leave this to private companies? Give reasons for your view. (有人擔心由政府營運的人工智能工具可能被用來監控市民或傳播片面資訊。你認為政府應自行開發人工智能聊天機器人，還是交由私人公司負責？請說明你的理由。)",
-          "If Hong Kong were to launch its own government AI chatbot, what features would be most important to include, and what risks should the government be careful about? (如果香港推出政府人工智能聊天機器人，你認為最重要加入哪些功能？政府又應注意哪些風險？)"
+          "Some people argue that individuals should change their daily habits to fight climate change, while others say only governments and big companies can make a real difference. Which view do you agree with more, and why? （有人認為個人應改變日常習慣來應對氣候變化，另一些人則認為只有政府和大企業才能發揮真正作用。你更認同哪個觀點？為什麼？）",
+          "If the UK keeps breaking temperature records every year, what changes might we see in daily life, farming, and wildlife over the next 20 years? Who would be most affected? （如果英國每年持續打破氣溫紀錄，未來20年的日常生活、農業和野生動物會出現什麼變化？哪些人會受到最大影響？）"
         ]
       }
     },
     {
-      "id": "2026-12-16-en-2",
+      "id": "2026-12-17-en-2",
       "lang": "en",
-      "source": "Reuters",
-      "sourceUrl": "https://www.brightsurf.com/archive/2026/december/16",
-      "flag": "🇬🇧",
-      "date": "2026-12-16",
-      "adaptedFrom": "Reuters / Institute of Science and Technology Austria (Nature Communications)",
-      "title": "Scientists Find the Switch That Controls How Big Our Brain Cells Grow",
-      "summary": "Researchers at the Institute of Science and Technology Austria have made an exciting discovery about how the human brain develops. They found that a biological process called the mTOR signalling pathway plays an important role in controlling the size of individual brain cells. Before this study, most scientists believed that brain size was mainly decided by how many cells the brain had, not how large each cell was. This new finding changes that understanding and could help doctors better treat a condition called microcephaly, where children are born with unusually small heads and brains. The research was published in the journal Nature Communications on 16 December 2026.",
+      "source": "Eco-Business",
+      "sourceUrl": "https://www.eco-business.com/news/overheated-world-asias-worst-extreme-weather-events-of-2026/",
+      "flag": "🌏",
+      "date": "2026-12-17",
+      "adaptedFrom": "Eco-Business",
+      "title": "Asia's Year of Extremes: Wildfires, Floods, and Wildlife at Risk in 2026",
+      "summary": "A report published on 17 December highlights how Asia suffered some of its worst weather disasters in 2026. In Indonesia's West Kalimantan, massive wildfires destroyed forests, leaving wild animals like orangutans without food or water. Rescue teams saved at least 43 orangutans from fire-damaged areas, many suffering from burns and starvation. Scientists found that human-caused climate change raised temperatures during Indonesia's fire season by 1.6°C, making the blazes far worse. Separately, the Himalayas experienced deadly flash floods after recording their lowest snowfall in 24 years. Experts say these events are a warning that extreme weather is becoming more frequent and severe across Asia.",
       "questions": {
         "lv1": [
-          "What did scientists discover controls the size of brain cells? (科學家發現甚麼控制腦細胞的大小？)",
-          "What is the name of the condition where children are born with unusually small brains? (嬰兒出生時腦部異常細小的病症叫甚麼名稱？)"
+          "How many orangutans were rescued from fire-affected areas in Indonesia in 2026? （2026年印尼有多少隻紅毛猩猩從受火災影響的地區獲救？）",
+          "What unusual weather event happened in the Himalayan mountains in 2026? （2026年喜馬拉雅山脈發生了什麼異常天氣事件？）"
         ],
         "lv2": [
-          "Why is it important for scientists to understand what makes brain cells grow to a certain size? (為甚麼科學家了解腦細胞生長至某一大小的原因很重要？)",
-          "How might this discovery change the way doctors help children who have microcephaly in the future? (這個發現將來可能如何改變醫生治療小腦症兒童的方法？)"
+          "How did climate change make the wildfires in Indonesia worse in 2026? （氣候變化如何令2026年印尼的山火情況更加嚴重？）",
+          "Why is it a problem for animals like orangutans when forests catch fire? （當森林發生火災時，為什麼對紅毛猩猩等動物來說是一個嚴重問題？）"
         ],
         "lv3": [
-          "If scientists can one day control how brain cells grow, this could lead to both medical treatments and controversial possibilities like enhancing intelligence. Where should the line be drawn between treating illness and enhancing the human body, and who should decide? (如果科學家將來能控制腦細胞的生長，這既可用於治療疾病，也可能引發增強智力等爭議。你認為治療疾病與改造人體之間的界線應劃在哪裏？又應由誰來決定？)",
-          "Scientific research like this is often funded by governments or universities. Should the public have a say in which areas of science receive the most funding? Why or why not? (像這樣的科學研究通常由政府或大學資助。你認為公眾是否應該就哪些科學領域獲得最多資助發表意見？為甚麼？)"
+          "Some countries in Asia rely on clearing forests for farming and economic development. How should governments balance the need to protect forests and wildlife with the needs of people who depend on the land for their livelihoods? （亞洲一些國家依靠開墾森林來發展農業和經濟。政府應如何在保護森林和野生動物，以及滿足靠土地維生的人的需要之間取得平衡？）",
+          "As extreme weather events become more common in Asia, do you think wealthier countries have a responsibility to help poorer countries cope with the damage? Give reasons for your answer. （隨著亞洲極端天氣事件越來越頻繁，你認為富裕國家是否有責任協助較貧窮的國家應對災害損失？請說明你的理由。）"
         ]
       }
     },
     {
-      "id": "2026-12-16-zh-1",
+      "id": "2026-12-17-zh-1",
       "lang": "zh",
       "source": "明報",
-      "sourceUrl": "https://news.mingpao.com/pns/%E6%95%99%E8%82%B2/section/20261216/s00011",
+      "sourceUrl": "https://news.mingpao.com/ins/%E6%B8%AF%E8%81%9E/section/20261216/s00001",
       "flag": "🇭🇰",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "adaptedFrom": "明報",
-      "title": "港大研發87款遊戲系統 幫助讀寫障礙學生發揮潛能",
-      "summary": "香港大學教育學院的研究團隊研發了一套名為「I-DID」的系統，專門協助患有讀寫障礙的學生。全球約有百分之七的小學生因讀寫障礙而在閱讀和書寫上遇到困難。這套系統內含八十七款互動遊戲，透過有趣的方式評估和訓練學生的語言及讀寫能力，讓他們在遊戲中發掘自身潛能。研究人員指出，傳統的評估方法未必適合所有學生，而這套新系統可提供更個人化的支援，幫助老師更了解每位學生的需要。",
+      "title": "入境處擴大「e-道」使用範圍　7歲以上香港居民可自助過關",
+      "summary": "香港入境事務處由2026年12月17日起，將「e-道」自助出入境檢查服務擴展至年齡介乎7至10歲、身高達1.1米或以上，並持有有效香港身分證或簽證身份書的香港居民。過去此服務只適用於年紀較大的市民，今次擴展讓更多小朋友可以自行使用「e-道」過關，毋須每次依賴成人協助辦理手續，有助加快出入境人流，令通關更方便快捷。當局提醒家長，使用「e-道」的兒童仍須由成人陪同前往，以確保安全。",
       "questions": {
         "lv1": [
-          "港大研發的新系統叫甚麼名字？",
-          "這個系統共有多少款遊戲？"
+          "由12月17日起，幾歲或以上的香港居民可以使用「e-道」過關？",
+          "使用「e-道」的兒童須符合哪些身高要求？"
         ],
         "lv2": [
-          "為甚麼研究人員選擇用遊戲來幫助讀寫障礙學生，而不是用傳統的練習？",
-          "這套系統如何幫助老師更好地了解學生的學習需要？"
+          "為什麼擴大「e-道」服務範圍有助加快出入境通關速度？",
+          "為什麼當局規定使用「e-道」的兒童仍須由成人陪同？"
         ],
         "lv3": [
-          "有人認為學校應該投放更多資源在科技輔助學習工具上，但也有人認為面對面的師生互動更重要。你認為兩者應如何取得平衡？",
-          "讀寫障礙學生在學校往往面對標籤問題。你認為學校和同學可以怎樣創造一個更具包容性的學習環境？"
+          "有意見認為讓年幼兒童自行使用自助過關系統有潛在風險，亦有意見認為此舉能培養小朋友的自理能力。你認為哪個角度更值得重視？請提出理由。",
+          "隨著科技進步，愈來愈多公共服務改用自助模式。這種趨勢對不同年齡層的市民有何好處與壞處？"
         ]
       }
     },
     {
-      "id": "2026-12-16-zh-2",
+      "id": "2026-12-17-zh-2",
       "lang": "zh",
-      "source": "星島日報",
-      "sourceUrl": "https://www.singtaousa.com/news/china-news/",
+      "source": "大公報",
+      "sourceUrl": "https://www.tkww.hk/epaper/tkp/section/20261217/2133270266707578880.html",
       "flag": "🇭🇰",
-      "date": "2026-12-16",
-      "adaptedFrom": "星島日報",
-      "title": "超級厄爾尼諾令香港12月暖如春天 專家警告明年高溫可能破紀錄",
-      "summary": "香港近日天氣異常，十二月氣溫持續偏高，不像冬天。天文台前助理台長梁榮武解釋，這與有記錄以來最強烈的「超級厄爾尼諾」現象有關，它帶來罕見的偏南氣流，令本港冬季氣溫大幅上升。他進一步指出，由於氣候影響往往有滯後效應，預計明年全球氣溫極有可能再創新高，打破歷史紀錄。厄爾尼諾是一種影響全球天氣的自然現象，當它變得特別強烈時，對各地氣候的衝擊也會更加明顯。",
+      "date": "2026-12-17",
+      "adaptedFrom": "大公報",
+      "title": "啟德智慧綠色運輸系統落實採用中車智軌　預計2031年通車",
+      "summary": "香港政府宣布，啟德「智慧綠色集體運輸系統」將由新鴻基地產與載通國際旗下的綠色智軌集團承辦，造價約33億港元。該系統採用中國中車集團研發的智能軌道快運技術，全線共設六個站，市民預計票價為6元。由於工程採用特別的組裝建造方式，政府表示可減少對附近居民的影響。系統預計最快於2031年正式通車，屆時將為啟德發展區居民提供更便捷的公共交通選擇，並連接附近的啟德醫院等重要設施。",
       "questions": {
         "lv1": [
-          "甚麼現象導致香港今年十二月氣溫異常偏高？",
-          "梁榮武是哪個機構的前助理台長？"
+          "啟德智慧綠色集體運輸系統計劃哪一年通車？",
+          "乘客預計需要付多少錢乘搭這個新交通系統？"
         ],
         "lv2": [
-          "為甚麼「超級厄爾尼諾」會令香港冬天感覺像春天？它是如何影響氣溫的？",
-          "甚麼是「滯後效應」？為甚麼它令專家擔心明年的氣溫會更高？"
+          "為什麼政府選擇採用組裝建造方式來興建啟德智慧綠色運輸系統？",
+          "啟德智慧綠色運輸系統建成後，對啟德發展區的居民有什麼好處？"
         ],
         "lv3": [
-          "全球氣候變化和厄爾尼諾現象都會導致氣溫上升，但兩者成因不同。你認為人類有責任應對氣候變化嗎？政府、企業和個人各應承擔甚麼角色？",
-          "如果香港未來的冬天愈來愈暖，這對城市的生活、農業、能源使用和生態環境會帶來哪些影響？你認為香港應如何提前準備？"
+          "有意見認為香港應優先使用本地或國際品牌的交通系統技術，而非中國內地品牌。你認為政府在選擇基建技術時應考慮哪些因素？",
+          "香港發展新型智慧交通系統，對環境保護和可持續發展有什麼潛在貢獻？又可能帶來什麼挑戰？"
         ]
       }
     }

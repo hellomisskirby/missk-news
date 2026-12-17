@@ -1,0 +1,107 @@
+{
+  "generated": "2026-12-17T10:57:56.655809+08:00",
+  "date": "2026-12-17",
+  "count": 4,
+  "articles": [
+    {
+      "id": "2026-12-17-en-1",
+      "lang": "en",
+      "source": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c4735c986ec03a6f",
+      "flag": "🇬🇧",
+      "date": "2026-12-17",
+      "adaptedFrom": "BBC News",
+      "title": "Scientists Say 2026 Is the Hottest Year Ever Recorded in the UK",
+      "summary": "The UK's official weather service, the Met Office, announced on 17 December that 2026 is on track to become the hottest year in British history — for the second year running. Records show the average temperature this year is heading towards 10.24°C, beating the previous record set in 2025. Scientists say the main reason is greenhouse gas emissions from burning fossil fuels. England has been especially warm, with heatwaves in May and August, the hottest June ever, and the driest July ever seen in England and Wales. Experts warn that all ten of the UK's warmest years have happened since 2006, showing how rapidly the climate is changing.",
+      "questions": {
+        "lv1": [
+          "What organisation announced that 2026 is the UK's warmest year on record? （哪個機構宣布2026年是英國有記錄以來最熱的一年？）",
+          "What is the projected average temperature for the UK in 2026? （科學家預測2026年英國全年的平均氣溫是多少？）"
+        ],
+        "lv2": [
+          "Why do scientists think 2026 has been so much warmer than usual in the UK? （科學家認為為什麼2026年英國的氣溫比平時高出那麼多？）",
+          "Why is it significant that all ten of the UK's warmest years have happened since 2006? （為什麼英國最暖的十個年份全部在2006年之後出現是一件值得關注的事？）"
+        ],
+        "lv3": [
+          "Some people argue that individuals should change their daily habits to fight climate change, while others say only governments and big companies can make a real difference. Which view do you agree with more, and why? （有人認為個人應改變日常習慣來應對氣候變化，另一些人則認為只有政府和大企業才能發揮真正作用。你更認同哪個觀點？為什麼？）",
+          "If the UK keeps breaking temperature records every year, what changes might we see in daily life, farming, and wildlife over the next 20 years? Who would be most affected? （如果英國每年持續打破氣溫紀錄，未來20年的日常生活、農業和野生動物會出現什麼變化？哪些人會受到最大影響？）"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-17-en-2",
+      "lang": "en",
+      "source": "Eco-Business",
+      "sourceUrl": "https://www.eco-business.com/news/overheated-world-asias-worst-extreme-weather-events-of-2026/",
+      "flag": "🌏",
+      "date": "2026-12-17",
+      "adaptedFrom": "Eco-Business",
+      "title": "Asia's Year of Extremes: Wildfires, Floods, and Wildlife at Risk in 2026",
+      "summary": "A report published on 17 December highlights how Asia suffered some of its worst weather disasters in 2026. In Indonesia's West Kalimantan, massive wildfires destroyed forests, leaving wild animals like orangutans without food or water. Rescue teams saved at least 43 orangutans from fire-damaged areas, many suffering from burns and starvation. Scientists found that human-caused climate change raised temperatures during Indonesia's fire season by 1.6°C, making the blazes far worse. Separately, the Himalayas experienced deadly flash floods after recording their lowest snowfall in 24 years. Experts say these events are a warning that extreme weather is becoming more frequent and severe across Asia.",
+      "questions": {
+        "lv1": [
+          "How many orangutans were rescued from fire-affected areas in Indonesia in 2026? （2026年印尼有多少隻紅毛猩猩從受火災影響的地區獲救？）",
+          "What unusual weather event happened in the Himalayan mountains in 2026? （2026年喜馬拉雅山脈發生了什麼異常天氣事件？）"
+        ],
+        "lv2": [
+          "How did climate change make the wildfires in Indonesia worse in 2026? （氣候變化如何令2026年印尼的山火情況更加嚴重？）",
+          "Why is it a problem for animals like orangutans when forests catch fire? （當森林發生火災時，為什麼對紅毛猩猩等動物來說是一個嚴重問題？）"
+        ],
+        "lv3": [
+          "Some countries in Asia rely on clearing forests for farming and economic development. How should governments balance the need to protect forests and wildlife with the needs of people who depend on the land for their livelihoods? （亞洲一些國家依靠開墾森林來發展農業和經濟。政府應如何在保護森林和野生動物，以及滿足靠土地維生的人的需要之間取得平衡？）",
+          "As extreme weather events become more common in Asia, do you think wealthier countries have a responsibility to help poorer countries cope with the damage? Give reasons for your answer. （隨著亞洲極端天氣事件越來越頻繁，你認為富裕國家是否有責任協助較貧窮的國家應對災害損失？請說明你的理由。）"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-17-zh-1",
+      "lang": "zh",
+      "source": "明報",
+      "sourceUrl": "https://news.mingpao.com/ins/%E6%B8%AF%E8%81%9E/section/20261216/s00001",
+      "flag": "🇭🇰",
+      "date": "2026-12-17",
+      "adaptedFrom": "明報",
+      "title": "入境處擴大「e-道」使用範圍　7歲以上香港居民可自助過關",
+      "summary": "香港入境事務處由2026年12月17日起，將「e-道」自助出入境檢查服務擴展至年齡介乎7至10歲、身高達1.1米或以上，並持有有效香港身分證或簽證身份書的香港居民。過去此服務只適用於年紀較大的市民，今次擴展讓更多小朋友可以自行使用「e-道」過關，毋須每次依賴成人協助辦理手續，有助加快出入境人流，令通關更方便快捷。當局提醒家長，使用「e-道」的兒童仍須由成人陪同前往，以確保安全。",
+      "questions": {
+        "lv1": [
+          "由12月17日起，幾歲或以上的香港居民可以使用「e-道」過關？",
+          "使用「e-道」的兒童須符合哪些身高要求？"
+        ],
+        "lv2": [
+          "為什麼擴大「e-道」服務範圍有助加快出入境通關速度？",
+          "為什麼當局規定使用「e-道」的兒童仍須由成人陪同？"
+        ],
+        "lv3": [
+          "有意見認為讓年幼兒童自行使用自助過關系統有潛在風險，亦有意見認為此舉能培養小朋友的自理能力。你認為哪個角度更值得重視？請提出理由。",
+          "隨著科技進步，愈來愈多公共服務改用自助模式。這種趨勢對不同年齡層的市民有何好處與壞處？"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-17-zh-2",
+      "lang": "zh",
+      "source": "大公報",
+      "sourceUrl": "https://www.tkww.hk/epaper/tkp/section/20261217/2133270266707578880.html",
+      "flag": "🇭🇰",
+      "date": "2026-12-17",
+      "adaptedFrom": "大公報",
+      "title": "啟德智慧綠色運輸系統落實採用中車智軌　預計2031年通車",
+      "summary": "香港政府宣布，啟德「智慧綠色集體運輸系統」將由新鴻基地產與載通國際旗下的綠色智軌集團承辦，造價約33億港元。該系統採用中國中車集團研發的智能軌道快運技術，全線共設六個站，市民預計票價為6元。由於工程採用特別的組裝建造方式，政府表示可減少對附近居民的影響。系統預計最快於2031年正式通車，屆時將為啟德發展區居民提供更便捷的公共交通選擇，並連接附近的啟德醫院等重要設施。",
+      "questions": {
+        "lv1": [
+          "啟德智慧綠色集體運輸系統計劃哪一年通車？",
+          "乘客預計需要付多少錢乘搭這個新交通系統？"
+        ],
+        "lv2": [
+          "為什麼政府選擇採用組裝建造方式來興建啟德智慧綠色運輸系統？",
+          "啟德智慧綠色運輸系統建成後，對啟德發展區的居民有什麼好處？"
+        ],
+        "lv3": [
+          "有意見認為香港應優先使用本地或國際品牌的交通系統技術，而非中國內地品牌。你認為政府在選擇基建技術時應考慮哪些因素？",
+          "香港發展新型智慧交通系統，對環境保護和可持續發展有什麼潛在貢獻？又可能帶來什麼挑戰？"
+        ]
+      }
+    }
+  ]
+}
