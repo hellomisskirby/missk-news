@@ -1,105 +1,105 @@
 {
-  "generated": "2026-12-17T10:57:56.655809+08:00",
-  "date": "2026-12-17",
+  "generated": "2026-12-18T09:55:21.254244+08:00",
+  "date": "2026-12-18",
   "count": 4,
   "articles": [
     {
-      "id": "2026-12-17-en-1",
+      "id": "2026-12-18-en-1",
       "lang": "en",
-      "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c4735c986ec03a6f",
-      "flag": "🇬🇧",
-      "date": "2026-12-17",
-      "adaptedFrom": "BBC News",
-      "title": "Scientists Say 2026 Is the Hottest Year Ever Recorded in the UK",
-      "summary": "The UK's official weather service, the Met Office, announced on 17 December that 2026 is on track to become the hottest year in British history — for the second year running. Records show the average temperature this year is heading towards 10.24°C, beating the previous record set in 2025. Scientists say the main reason is greenhouse gas emissions from burning fossil fuels. England has been especially warm, with heatwaves in May and August, the hottest June ever, and the driest July ever seen in England and Wales. Experts warn that all ten of the UK's warmest years have happened since 2006, showing how rapidly the climate is changing.",
+      "source": "South China Morning Post",
+      "sourceUrl": "https://www.scmp.com/news/hong-kong/health-environment/article/3378005/hong-kong-turns-ai-speed-genetic-testing-high-risk-prospective-parents",
+      "flag": "🇭🇰",
+      "date": "2026-12-18",
+      "adaptedFrom": "South China Morning Post",
+      "title": "Hong Kong Uses AI to Help Parents Avoid Passing On Genetic Diseases",
+      "summary": "Scientists and doctors in Hong Kong are now using artificial intelligence to check the genes of couples who want to have children but may carry hidden illnesses that could be passed on to their babies. About 5 out of every 100 couples in Hong Kong carry genes that raise the risk of miscarriage or babies being born with disabilities. A programme funded by the Hong Kong Jockey Club Charities Trust began in 2023 and helped 877 couples in its first phase. The new phase aims to reach 1,250 couples. With AI, test results can be ready in just four to six weeks, making the process much faster and helping more families get the support they need.",
       "questions": {
         "lv1": [
-          "What organisation announced that 2026 is the UK's warmest year on record? （哪個機構宣布2026年是英國有記錄以來最熱的一年？）",
-          "What is the projected average temperature for the UK in 2026? （科學家預測2026年英國全年的平均氣溫是多少？）"
+          "What technology is being used to help check parents' genes in Hong Kong? (香港正在使用什麼技術來幫助檢查準父母的基因？)",
+          "Which organisation is providing the funding for this gene-testing programme? (哪個機構為這個基因檢測計劃提供資金？)"
         ],
         "lv2": [
-          "Why do scientists think 2026 has been so much warmer than usual in the UK? （科學家認為為什麼2026年英國的氣溫比平時高出那麼多？）",
-          "Why is it significant that all ten of the UK's warmest years have happened since 2006? （為什麼英國最暖的十個年份全部在2006年之後出現是一件值得關注的事？）"
+          "Why is it important to find out about hidden genetic disorders before a baby is born? (為什麼在嬰兒出生前找出隱性遺傳疾病如此重要？)",
+          "How does using AI make genetic testing faster and more helpful for families? (人工智能如何令基因測試變得更快速，對家庭更有幫助？)"
         ],
         "lv3": [
-          "Some people argue that individuals should change their daily habits to fight climate change, while others say only governments and big companies can make a real difference. Which view do you agree with more, and why? （有人認為個人應改變日常習慣來應對氣候變化，另一些人則認為只有政府和大企業才能發揮真正作用。你更認同哪個觀點？為什麼？）",
-          "If the UK keeps breaking temperature records every year, what changes might we see in daily life, farming, and wildlife over the next 20 years? Who would be most affected? （如果英國每年持續打破氣溫紀錄，未來20年的日常生活、農業和野生動物會出現什麼變化？哪些人會受到最大影響？）"
+          "Should genetic testing before having children be made available to all couples for free, or should it only be offered to those at higher risk? What are the benefits and concerns of each approach? (基因檢測應向所有準父母免費提供，還是只針對高風險人士？兩種做法各有什麼好處和隱憂？)",
+          "If AI can predict the health of future children, do parents have a responsibility to act on that information? Could this lead to ethical problems? (如果人工智能能夠預測未來子女的健康狀況，父母是否有責任根據這些資訊作出決定？這會否引發倫理問題？)"
         ]
       }
     },
     {
-      "id": "2026-12-17-en-2",
+      "id": "2026-12-18-en-2",
       "lang": "en",
-      "source": "Eco-Business",
-      "sourceUrl": "https://www.eco-business.com/news/overheated-world-asias-worst-extreme-weather-events-of-2026/",
-      "flag": "🌏",
-      "date": "2026-12-17",
-      "adaptedFrom": "Eco-Business",
-      "title": "Asia's Year of Extremes: Wildfires, Floods, and Wildlife at Risk in 2026",
-      "summary": "A report published on 17 December highlights how Asia suffered some of its worst weather disasters in 2026. In Indonesia's West Kalimantan, massive wildfires destroyed forests, leaving wild animals like orangutans without food or water. Rescue teams saved at least 43 orangutans from fire-damaged areas, many suffering from burns and starvation. Scientists found that human-caused climate change raised temperatures during Indonesia's fire season by 1.6°C, making the blazes far worse. Separately, the Himalayas experienced deadly flash floods after recording their lowest snowfall in 24 years. Experts say these events are a warning that extreme weather is becoming more frequent and severe across Asia.",
+      "source": "The Standard",
+      "sourceUrl": "https://www.thestandard.com.hk/news/article/351718/Morning-Recap-December-18-2026",
+      "flag": "🇭🇰",
+      "date": "2026-12-18",
+      "adaptedFrom": "The Standard",
+      "title": "Hong Kong Faces a Growing Mountain of Old Electric Car Batteries",
+      "summary": "As more electric vehicles hit Hong Kong roads, the city faces a big challenge: what to do with their old batteries. Experts say the amount of retired EV batteries in Hong Kong could jump from around 1,300 tonnes this year to 6,700 tonnes by 2030. The government is planning a new scheme where suppliers — not car owners — will pay a fee to ensure old batteries are properly recycled. Hong Kong's first large-scale EV battery recycling centre opened earlier this year at EcoPark in Tuen Mun. The scheme is expected to create over 120 new jobs and add tens of millions of dollars to the local economy, while also supporting green cooperation across the Greater Bay Area.",
       "questions": {
         "lv1": [
-          "How many orangutans were rescued from fire-affected areas in Indonesia in 2026? （2026年印尼有多少隻紅毛猩猩從受火災影響的地區獲救？）",
-          "What unusual weather event happened in the Himalayan mountains in 2026? （2026年喜馬拉雅山脈發生了什麼異常天氣事件？）"
+          "Where is Hong Kong's first large-scale electric vehicle battery recycling centre located? (香港首個大型電動車電池回收中心位於哪裏？)",
+          "How many tonnes of old EV batteries does Hong Kong expect to have by the year 2030? (香港預計到2030年會有多少公噸廢舊電動車電池？)"
         ],
         "lv2": [
-          "How did climate change make the wildfires in Indonesia worse in 2026? （氣候變化如何令2026年印尼的山火情況更加嚴重？）",
-          "Why is it a problem for animals like orangutans when forests catch fire? （當森林發生火災時，為什麼對紅毛猩猩等動物來說是一個嚴重問題？）"
+          "Why is it important to recycle electric vehicle batteries rather than simply throwing them away? (為什麼回收電動車電池很重要，而不是直接丟棄？)",
+          "Why do you think the government decided that suppliers should pay the recycling fee instead of car owners? (你認為政府為何決定由供應商而非車主繳付回收費用？)"
         ],
         "lv3": [
-          "Some countries in Asia rely on clearing forests for farming and economic development. How should governments balance the need to protect forests and wildlife with the needs of people who depend on the land for their livelihoods? （亞洲一些國家依靠開墾森林來發展農業和經濟。政府應如何在保護森林和野生動物，以及滿足靠土地維生的人的需要之間取得平衡？）",
-          "As extreme weather events become more common in Asia, do you think wealthier countries have a responsibility to help poorer countries cope with the damage? Give reasons for your answer. （隨著亞洲極端天氣事件越來越頻繁，你認為富裕國家是否有責任協助較貧窮的國家應對災害損失？請說明你的理由。）"
+          "Some people think recycling fees will make electric vehicles more expensive and slow down the switch from petrol cars. Others say a recycling scheme is essential for the environment. Who do you agree with, and why? (有人認為回收費用會令電動車更昂貴，減慢市民棄用燃油車的速度；也有人認為回收計劃對環境至關重要。你認同哪一方？為什麼？)",
+          "Hong Kong hopes to cooperate with the Greater Bay Area to process old EV batteries. What are the advantages and risks of relying on cross-border cooperation for environmental problems? (香港希望與大灣區合作處理廢舊電池。在應對環境問題時，依賴跨境合作有哪些優點和風險？)"
         ]
       }
     },
     {
-      "id": "2026-12-17-zh-1",
+      "id": "2026-12-18-zh-1",
       "lang": "zh",
       "source": "明報",
-      "sourceUrl": "https://news.mingpao.com/ins/%E6%B8%AF%E8%81%9E/section/20261216/s00001",
+      "sourceUrl": "https://news.mingpao.com/pns/%E6%B8%AF%E8%81%9E/section/20261218/s00002",
       "flag": "🇭🇰",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "adaptedFrom": "明報",
-      "title": "入境處擴大「e-道」使用範圍　7歲以上香港居民可自助過關",
-      "summary": "香港入境事務處由2026年12月17日起，將「e-道」自助出入境檢查服務擴展至年齡介乎7至10歲、身高達1.1米或以上，並持有有效香港身分證或簽證身份書的香港居民。過去此服務只適用於年紀較大的市民，今次擴展讓更多小朋友可以自行使用「e-道」過關，毋須每次依賴成人協助辦理手續，有助加快出入境人流，令通關更方便快捷。當局提醒家長，使用「e-道」的兒童仍須由成人陪同前往，以確保安全。",
+      "title": "香港八所大學知識轉移收益達183億　理大排名第一",
+      "summary": "香港八所資助大學今年透過知識轉移活動，合共錄得約183億元的收益，較去年增加約兩成半，全部院校均見升幅。當中理工大學排名首位，浸會大學增幅最大，升幅高達2.7倍。知識轉移是指大學將研究成果轉化為實際應用，例如與企業合作、申請專利或成立初創公司，讓社會受惠於學術研究。這項成就反映香港高等教育界在推動創新及科技發展方面取得顯著進步。",
       "questions": {
         "lv1": [
-          "由12月17日起，幾歲或以上的香港居民可以使用「e-道」過關？",
-          "使用「e-道」的兒童須符合哪些身高要求？"
+          "今年香港八所大學知識轉移活動的總收益是多少？",
+          "哪所大學的知識轉移收益升幅最大？"
         ],
         "lv2": [
-          "為什麼擴大「e-道」服務範圍有助加快出入境通關速度？",
-          "為什麼當局規定使用「e-道」的兒童仍須由成人陪同？"
+          "「知識轉移」是什麼意思？大學如何透過這種方式對社會作出貢獻？",
+          "為什麼大學的研究成果與商業或社會應用相結合十分重要？"
         ],
         "lv3": [
-          "有意見認為讓年幼兒童自行使用自助過關系統有潛在風險，亦有意見認為此舉能培養小朋友的自理能力。你認為哪個角度更值得重視？請提出理由。",
-          "隨著科技進步，愈來愈多公共服務改用自助模式。這種趨勢對不同年齡層的市民有何好處與壞處？"
+          "有人認為大學應專注於純粹學術研究，不應過度商業化；也有人認為大學有責任把知識轉化為實際用途。你認同哪一個觀點？請提出理據。",
+          "若香港大學的知識轉移收益持續增長，對本港的科技創新及經濟發展有何正面或負面的影響？"
         ]
       }
     },
     {
-      "id": "2026-12-17-zh-2",
+      "id": "2026-12-18-zh-2",
       "lang": "zh",
-      "source": "大公報",
-      "sourceUrl": "https://www.tkww.hk/epaper/tkp/section/20261217/2133270266707578880.html",
+      "source": "文匯報",
+      "sourceUrl": "https://www.tkww.hk/epaper/wwp/section/20261218/2133617788495990784.html",
       "flag": "🇭🇰",
-      "date": "2026-12-17",
-      "adaptedFrom": "大公報",
-      "title": "啟德智慧綠色運輸系統落實採用中車智軌　預計2031年通車",
-      "summary": "香港政府宣布，啟德「智慧綠色集體運輸系統」將由新鴻基地產與載通國際旗下的綠色智軌集團承辦，造價約33億港元。該系統採用中國中車集團研發的智能軌道快運技術，全線共設六個站，市民預計票價為6元。由於工程採用特別的組裝建造方式，政府表示可減少對附近居民的影響。系統預計最快於2031年正式通車，屆時將為啟德發展區居民提供更便捷的公共交通選擇，並連接附近的啟德醫院等重要設施。",
+      "date": "2026-12-18",
+      "adaptedFrom": "文匯報",
+      "title": "港府建議禁止新聞節目用AI偽造事件　並推AI培訓助市民升級技能",
+      "summary": "香港政府就電視業務守則展開公眾諮詢，建議嚴禁新聞節目使用生成式人工智能製作虛假或偽造的真實事件內容，以保障新聞的可信度，三大免費電視台均表示歡迎。與此同時，僱員再培訓局宣布將於明年四月升格，並率先推出針對人工智能技術的培訓課程，協助在職人士提升技能，以應對人工智能普及帶來的職場轉變。",
       "questions": {
         "lv1": [
-          "啟德智慧綠色集體運輸系統計劃哪一年通車？",
-          "乘客預計需要付多少錢乘搭這個新交通系統？"
+          "政府建議禁止新聞節目使用什麼技術來偽造事件內容？",
+          "僱員再培訓局計劃在何時推出AI培訓課程？"
         ],
         "lv2": [
-          "為什麼政府選擇採用組裝建造方式來興建啟德智慧綠色運輸系統？",
-          "啟德智慧綠色運輸系統建成後，對啟德發展區的居民有什麼好處？"
+          "為什麼政府要禁止新聞節目使用AI製造假內容？這對社會有什麼影響？",
+          "AI培訓課程如何幫助在職人士面對人工智能帶來的職場挑戰？"
         ],
         "lv3": [
-          "有意見認為香港應優先使用本地或國際品牌的交通系統技術，而非中國內地品牌。你認為政府在選擇基建技術時應考慮哪些因素？",
-          "香港發展新型智慧交通系統，對環境保護和可持續發展有什麼潛在貢獻？又可能帶來什麼挑戰？"
+          "有人認為嚴格限制新聞節目使用AI是防止假新聞的必要措施；也有人認為過度規管會妨礙媒體創新。你認為應如何平衡兩者？",
+          "隨著AI技術越來越普及，政府、媒體和個人各自應承擔什麼責任，才能確保資訊的真實性並維持社會信任？"
         ]
       }
     }

@@ -1,0 +1,107 @@
+{
+  "generated": "2026-12-18T09:55:21.254244+08:00",
+  "date": "2026-12-18",
+  "count": 4,
+  "articles": [
+    {
+      "id": "2026-12-18-en-1",
+      "lang": "en",
+      "source": "South China Morning Post",
+      "sourceUrl": "https://www.scmp.com/news/hong-kong/health-environment/article/3378005/hong-kong-turns-ai-speed-genetic-testing-high-risk-prospective-parents",
+      "flag": "🇭🇰",
+      "date": "2026-12-18",
+      "adaptedFrom": "South China Morning Post",
+      "title": "Hong Kong Uses AI to Help Parents Avoid Passing On Genetic Diseases",
+      "summary": "Scientists and doctors in Hong Kong are now using artificial intelligence to check the genes of couples who want to have children but may carry hidden illnesses that could be passed on to their babies. About 5 out of every 100 couples in Hong Kong carry genes that raise the risk of miscarriage or babies being born with disabilities. A programme funded by the Hong Kong Jockey Club Charities Trust began in 2023 and helped 877 couples in its first phase. The new phase aims to reach 1,250 couples. With AI, test results can be ready in just four to six weeks, making the process much faster and helping more families get the support they need.",
+      "questions": {
+        "lv1": [
+          "What technology is being used to help check parents' genes in Hong Kong? (香港正在使用什麼技術來幫助檢查準父母的基因？)",
+          "Which organisation is providing the funding for this gene-testing programme? (哪個機構為這個基因檢測計劃提供資金？)"
+        ],
+        "lv2": [
+          "Why is it important to find out about hidden genetic disorders before a baby is born? (為什麼在嬰兒出生前找出隱性遺傳疾病如此重要？)",
+          "How does using AI make genetic testing faster and more helpful for families? (人工智能如何令基因測試變得更快速，對家庭更有幫助？)"
+        ],
+        "lv3": [
+          "Should genetic testing before having children be made available to all couples for free, or should it only be offered to those at higher risk? What are the benefits and concerns of each approach? (基因檢測應向所有準父母免費提供，還是只針對高風險人士？兩種做法各有什麼好處和隱憂？)",
+          "If AI can predict the health of future children, do parents have a responsibility to act on that information? Could this lead to ethical problems? (如果人工智能能夠預測未來子女的健康狀況，父母是否有責任根據這些資訊作出決定？這會否引發倫理問題？)"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-18-en-2",
+      "lang": "en",
+      "source": "The Standard",
+      "sourceUrl": "https://www.thestandard.com.hk/news/article/351718/Morning-Recap-December-18-2026",
+      "flag": "🇭🇰",
+      "date": "2026-12-18",
+      "adaptedFrom": "The Standard",
+      "title": "Hong Kong Faces a Growing Mountain of Old Electric Car Batteries",
+      "summary": "As more electric vehicles hit Hong Kong roads, the city faces a big challenge: what to do with their old batteries. Experts say the amount of retired EV batteries in Hong Kong could jump from around 1,300 tonnes this year to 6,700 tonnes by 2030. The government is planning a new scheme where suppliers — not car owners — will pay a fee to ensure old batteries are properly recycled. Hong Kong's first large-scale EV battery recycling centre opened earlier this year at EcoPark in Tuen Mun. The scheme is expected to create over 120 new jobs and add tens of millions of dollars to the local economy, while also supporting green cooperation across the Greater Bay Area.",
+      "questions": {
+        "lv1": [
+          "Where is Hong Kong's first large-scale electric vehicle battery recycling centre located? (香港首個大型電動車電池回收中心位於哪裏？)",
+          "How many tonnes of old EV batteries does Hong Kong expect to have by the year 2030? (香港預計到2030年會有多少公噸廢舊電動車電池？)"
+        ],
+        "lv2": [
+          "Why is it important to recycle electric vehicle batteries rather than simply throwing them away? (為什麼回收電動車電池很重要，而不是直接丟棄？)",
+          "Why do you think the government decided that suppliers should pay the recycling fee instead of car owners? (你認為政府為何決定由供應商而非車主繳付回收費用？)"
+        ],
+        "lv3": [
+          "Some people think recycling fees will make electric vehicles more expensive and slow down the switch from petrol cars. Others say a recycling scheme is essential for the environment. Who do you agree with, and why? (有人認為回收費用會令電動車更昂貴，減慢市民棄用燃油車的速度；也有人認為回收計劃對環境至關重要。你認同哪一方？為什麼？)",
+          "Hong Kong hopes to cooperate with the Greater Bay Area to process old EV batteries. What are the advantages and risks of relying on cross-border cooperation for environmental problems? (香港希望與大灣區合作處理廢舊電池。在應對環境問題時，依賴跨境合作有哪些優點和風險？)"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-18-zh-1",
+      "lang": "zh",
+      "source": "明報",
+      "sourceUrl": "https://news.mingpao.com/pns/%E6%B8%AF%E8%81%9E/section/20261218/s00002",
+      "flag": "🇭🇰",
+      "date": "2026-12-18",
+      "adaptedFrom": "明報",
+      "title": "香港八所大學知識轉移收益達183億　理大排名第一",
+      "summary": "香港八所資助大學今年透過知識轉移活動，合共錄得約183億元的收益，較去年增加約兩成半，全部院校均見升幅。當中理工大學排名首位，浸會大學增幅最大，升幅高達2.7倍。知識轉移是指大學將研究成果轉化為實際應用，例如與企業合作、申請專利或成立初創公司，讓社會受惠於學術研究。這項成就反映香港高等教育界在推動創新及科技發展方面取得顯著進步。",
+      "questions": {
+        "lv1": [
+          "今年香港八所大學知識轉移活動的總收益是多少？",
+          "哪所大學的知識轉移收益升幅最大？"
+        ],
+        "lv2": [
+          "「知識轉移」是什麼意思？大學如何透過這種方式對社會作出貢獻？",
+          "為什麼大學的研究成果與商業或社會應用相結合十分重要？"
+        ],
+        "lv3": [
+          "有人認為大學應專注於純粹學術研究，不應過度商業化；也有人認為大學有責任把知識轉化為實際用途。你認同哪一個觀點？請提出理據。",
+          "若香港大學的知識轉移收益持續增長，對本港的科技創新及經濟發展有何正面或負面的影響？"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-18-zh-2",
+      "lang": "zh",
+      "source": "文匯報",
+      "sourceUrl": "https://www.tkww.hk/epaper/wwp/section/20261218/2133617788495990784.html",
+      "flag": "🇭🇰",
+      "date": "2026-12-18",
+      "adaptedFrom": "文匯報",
+      "title": "港府建議禁止新聞節目用AI偽造事件　並推AI培訓助市民升級技能",
+      "summary": "香港政府就電視業務守則展開公眾諮詢，建議嚴禁新聞節目使用生成式人工智能製作虛假或偽造的真實事件內容，以保障新聞的可信度，三大免費電視台均表示歡迎。與此同時，僱員再培訓局宣布將於明年四月升格，並率先推出針對人工智能技術的培訓課程，協助在職人士提升技能，以應對人工智能普及帶來的職場轉變。",
+      "questions": {
+        "lv1": [
+          "政府建議禁止新聞節目使用什麼技術來偽造事件內容？",
+          "僱員再培訓局計劃在何時推出AI培訓課程？"
+        ],
+        "lv2": [
+          "為什麼政府要禁止新聞節目使用AI製造假內容？這對社會有什麼影響？",
+          "AI培訓課程如何幫助在職人士面對人工智能帶來的職場挑戰？"
+        ],
+        "lv3": [
+          "有人認為嚴格限制新聞節目使用AI是防止假新聞的必要措施；也有人認為過度規管會妨礙媒體創新。你認為應如何平衡兩者？",
+          "隨著AI技術越來越普及，政府、媒體和個人各自應承擔什麼責任，才能確保資訊的真實性並維持社會信任？"
+        ]
+      }
+    }
+  ]
+}
