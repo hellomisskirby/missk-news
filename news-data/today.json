@@ -1,105 +1,105 @@
 {
-  "generated": "2026-12-18T09:55:21.254244+08:00",
-  "date": "2026-12-18",
+  "generated": "2026-12-19T09:50:50.533583+08:00",
+  "date": "2026-12-19",
   "count": 4,
   "articles": [
     {
-      "id": "2026-12-18-en-1",
+      "id": "2026-12-19-en-1",
       "lang": "en",
-      "source": "South China Morning Post",
-      "sourceUrl": "https://www.scmp.com/news/hong-kong/health-environment/article/3378005/hong-kong-turns-ai-speed-genetic-testing-high-risk-prospective-parents",
-      "flag": "🇭🇰",
-      "date": "2026-12-18",
-      "adaptedFrom": "South China Morning Post",
-      "title": "Hong Kong Uses AI to Help Parents Avoid Passing On Genetic Diseases",
-      "summary": "Scientists and doctors in Hong Kong are now using artificial intelligence to check the genes of couples who want to have children but may carry hidden illnesses that could be passed on to their babies. About 5 out of every 100 couples in Hong Kong carry genes that raise the risk of miscarriage or babies being born with disabilities. A programme funded by the Hong Kong Jockey Club Charities Trust began in 2023 and helped 877 couples in its first phase. The new phase aims to reach 1,250 couples. With AI, test results can be ready in just four to six weeks, making the process much faster and helping more families get the support they need.",
+      "source": "Reuters",
+      "sourceUrl": "https://www.reuters.com/world/middle-east/dubai-conducts-successful-first-test-flight-flying-taxi-2026-12-14/",
+      "flag": "🌍",
+      "date": "2026-12-19",
+      "adaptedFrom": "Reuters",
+      "title": "Dubai's Electric Flying Taxi Takes Its First Test Flight — Commercial Service Coming in 2027",
+      "summary": "Dubai has successfully completed the first ever test flight of an electric flying taxi. The aircraft, built by American company Joby Aviation, flew from Dubai International Airport all the way to Dubai Marina in just 10 minutes. The same journey by car during rush hour can take up to 45 minutes. The vehicle looks like a mix between a small plane and a helicopter, uses electric power, and produces zero pollution. Dubai's transport authority plans to open the service to paying passengers in 2027. The city plans to build four stations connected to other forms of transport around Dubai.",
       "questions": {
         "lv1": [
-          "What technology is being used to help check parents' genes in Hong Kong? (香港正在使用什麼技術來幫助檢查準父母的基因？)",
-          "Which organisation is providing the funding for this gene-testing programme? (哪個機構為這個基因檢測計劃提供資金？)"
+          "How long did the flying taxi's first test flight take? (杜拜飛行的士的首次測試飛行用了多長時間？)",
+          "Which company built the electric flying taxi? (哪間公司製造了這架電動飛行的士？)"
         ],
         "lv2": [
-          "Why is it important to find out about hidden genetic disorders before a baby is born? (為什麼在嬰兒出生前找出隱性遺傳疾病如此重要？)",
-          "How does using AI make genetic testing faster and more helpful for families? (人工智能如何令基因測試變得更快速，對家庭更有幫助？)"
+          "Why might an electric flying taxi be better for the environment than a petrol-powered helicopter? (為什麼電動飛行的士對環境可能比燃油直升機更好？)",
+          "Why do you think Dubai wants to build a flying taxi service instead of just adding more roads or trains? (你認為杜拜為什麼要建立飛行的士服務，而不只是增加道路或鐵路？)"
         ],
         "lv3": [
-          "Should genetic testing before having children be made available to all couples for free, or should it only be offered to those at higher risk? What are the benefits and concerns of each approach? (基因檢測應向所有準父母免費提供，還是只針對高風險人士？兩種做法各有什麼好處和隱憂？)",
-          "If AI can predict the health of future children, do parents have a responsibility to act on that information? Could this lead to ethical problems? (如果人工智能能夠預測未來子女的健康狀況，父母是否有責任根據這些資訊作出決定？這會否引發倫理問題？)"
+          "Flying taxis could make city travel much faster, but they may also be very expensive and only available to wealthy people. Do you think cities should invest in technologies like this, or focus on making existing public transport better for everyone? Explain your view. (飛行的士可以大幅縮短城市出行時間，但費用可能很昂貴，只有富裕人士才能負擔。你認為城市應該投資這類新技術，還是應該把現有公共交通改善得讓每個人都能使用？請說明你的看法。)",
+          "Some people worry that flying taxis could create noise, safety risks, and crowded skies above cities. How should governments balance the benefits of new transport technology with the concerns of local communities? (有人擔心飛行的士會製造噪音、安全風險及令城市上空變得擁擠。政府應如何在新交通科技的好處與社區居民的憂慮之間取得平衡？)"
         ]
       }
     },
     {
-      "id": "2026-12-18-en-2",
+      "id": "2026-12-19-en-2",
       "lang": "en",
-      "source": "The Standard",
-      "sourceUrl": "https://www.thestandard.com.hk/news/article/351718/Morning-Recap-December-18-2026",
-      "flag": "🇭🇰",
-      "date": "2026-12-18",
-      "adaptedFrom": "The Standard",
-      "title": "Hong Kong Faces a Growing Mountain of Old Electric Car Batteries",
-      "summary": "As more electric vehicles hit Hong Kong roads, the city faces a big challenge: what to do with their old batteries. Experts say the amount of retired EV batteries in Hong Kong could jump from around 1,300 tonnes this year to 6,700 tonnes by 2030. The government is planning a new scheme where suppliers — not car owners — will pay a fee to ensure old batteries are properly recycled. Hong Kong's first large-scale EV battery recycling centre opened earlier this year at EcoPark in Tuen Mun. The scheme is expected to create over 120 new jobs and add tens of millions of dollars to the local economy, while also supporting green cooperation across the Greater Bay Area.",
+      "source": "BBC News",
+      "sourceUrl": "https://www.bbc.com/news/articles/india-west-bengal-kulti-coal-mine-explosion-2026",
+      "flag": "🇬🇧",
+      "date": "2026-12-19",
+      "adaptedFrom": "BBC News",
+      "title": "Death Toll Rises to 18 After Underground Coal Mine Explosion in India",
+      "summary": "A serious accident at a coal mine in Kulti, in the state of West Bengal in India, has left at least 18 workers dead. The explosion happened underground at the Chinakuri mine earlier this week, and rescue teams have been working around the clock to find survivors. By Saturday, search crews had located more bodies inside the mine, bringing the confirmed death toll to 18. Coal mining is an important industry in India, but underground mines can be very dangerous. This tragedy has raised fresh questions about worker safety in India's mining sector.",
       "questions": {
         "lv1": [
-          "Where is Hong Kong's first large-scale electric vehicle battery recycling centre located? (香港首個大型電動車電池回收中心位於哪裏？)",
-          "How many tonnes of old EV batteries does Hong Kong expect to have by the year 2030? (香港預計到2030年會有多少公噸廢舊電動車電池？)"
+          "In which country did the coal mine explosion happen? (煤礦爆炸事故發生在哪個國家？)",
+          "How many workers were confirmed dead by Saturday? (截至星期六，有多少名工人確認死亡？)"
         ],
         "lv2": [
-          "Why is it important to recycle electric vehicle batteries rather than simply throwing them away? (為什麼回收電動車電池很重要，而不是直接丟棄？)",
-          "Why do you think the government decided that suppliers should pay the recycling fee instead of car owners? (你認為政府為何決定由供應商而非車主繳付回收費用？)"
+          "Why do you think underground coal mining is considered a dangerous job? (你認為為什麼地下採煤被視為一份危險的工作？)",
+          "What do you think governments and mine owners should do to make sure workers are safer underground? (你認為政府和礦主應該採取什麼措施，確保工人在地底下更加安全？)"
         ],
         "lv3": [
-          "Some people think recycling fees will make electric vehicles more expensive and slow down the switch from petrol cars. Others say a recycling scheme is essential for the environment. Who do you agree with, and why? (有人認為回收費用會令電動車更昂貴，減慢市民棄用燃油車的速度；也有人認為回收計劃對環境至關重要。你認同哪一方？為什麼？)",
-          "Hong Kong hopes to cooperate with the Greater Bay Area to process old EV batteries. What are the advantages and risks of relying on cross-border cooperation for environmental problems? (香港希望與大灣區合作處理廢舊電池。在應對環境問題時，依賴跨境合作有哪些優點和風險？)"
+          "Coal provides energy and jobs for millions of people in countries like India, but mining it can cause accidents, health problems, and environmental damage. Should developing countries continue using coal, or should they transition to cleaner energy sources even if it means job losses? Discuss different perspectives. (煤炭為印度等國家數百萬人提供能源和工作，但採煤可能造成意外、健康問題及環境破壞。發展中國家是否應該繼續使用煤炭，還是應該轉向更潔淨的能源，即使這意味著失業？請討論不同角度。)",
+          "After mining disasters, there are often calls for stricter safety rules, but some businesses argue that too many rules make mining too expensive. How should societies decide where to draw the line between worker safety and economic needs? (每次礦難後，社會往往呼籲制定更嚴格的安全規定，但部分企業認為規定過多會令採礦成本過高。社會應如何在工人安全與經濟需求之間劃定界線？)"
         ]
       }
     },
     {
-      "id": "2026-12-18-zh-1",
+      "id": "2026-12-19-zh-1",
       "lang": "zh",
       "source": "明報",
-      "sourceUrl": "https://news.mingpao.com/pns/%E6%B8%AF%E8%81%9E/section/20261218/s00002",
+      "sourceUrl": "https://news.mingpao.com/pns/%E8%A6%81%E8%81%9E/article/20261219/s00001/1797617606250/%E6%94%9C%E6%99%BA%E8%83%BD%E7%A9%BF%E6%88%B4%E8%A3%9D%E7%BD%AE-dse%E5%85%A8%E7%A7%91dq-%E8%80%83%E7%94%9F%E9%A0%88%E6%97%A9%E5%88%B045%E5%88%86%E9%90%98%E6%AA%A2%E6%9F%A5-%E9%98%B2%E4%BD%9C%E5%BC%8A6%E6%8B%9B%E4%BE%86%E5%B9%B4%E6%8E%A8",
       "flag": "🇭🇰",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "adaptedFrom": "明報",
-      "title": "香港八所大學知識轉移收益達183億　理大排名第一",
-      "summary": "香港八所資助大學今年透過知識轉移活動，合共錄得約183億元的收益，較去年增加約兩成半，全部院校均見升幅。當中理工大學排名首位，浸會大學增幅最大，升幅高達2.7倍。知識轉移是指大學將研究成果轉化為實際應用，例如與企業合作、申請專利或成立初創公司，讓社會受惠於學術研究。這項成就反映香港高等教育界在推動創新及科技發展方面取得顯著進步。",
+      "title": "DSE 2027新規：禁戴智能眼鏡應考　一科作弊即取消所有成績",
+      "summary": "香港考試及評核局宣布，2027年中學文憑試（DSE）將推行六項防止科技作弊的新措施。考生不得在試場範圍內佩戴或攜帶人工智能眼鏡、智能手錶等穿戴式裝置，即使裝置已關閉亦屬違規。若考生在任何一科被發現作弊，所有科目的成績均會被取消。此外，考生須在筆試開考前45分鐘到達試場，以配合檢查。考評局指若作弊行為涉及違法，將交由執法機構跟進。",
       "questions": {
         "lv1": [
-          "今年香港八所大學知識轉移活動的總收益是多少？",
-          "哪所大學的知識轉移收益升幅最大？"
+          "根據新規定，DSE考生在試場內可以佩戴智能眼鏡嗎？",
+          "考生須在筆試開考前多少分鐘抵達試場？"
         ],
         "lv2": [
-          "「知識轉移」是什麼意思？大學如何透過這種方式對社會作出貢獻？",
-          "為什麼大學的研究成果與商業或社會應用相結合十分重要？"
+          "為什麼考評局需要在DSE考試中禁止佩戴智能穿戴裝置？",
+          "如果一名考生在一科作弊，為何所有科目的成績都會被取消？這樣的懲罰合理嗎？"
         ],
         "lv3": [
-          "有人認為大學應專注於純粹學術研究，不應過度商業化；也有人認為大學有責任把知識轉化為實際用途。你認同哪一個觀點？請提出理據。",
-          "若香港大學的知識轉移收益持續增長，對本港的科技創新及經濟發展有何正面或負面的影響？"
+          "有人認為禁止智能穿戴裝置是保障考試公平的必要措施，但也有人擔心這會對有特殊需要、需依賴輔助科技的考生造成不便。你認為考評局應如何在防止作弊與照顧有需要考生之間取得平衡？",
+          "隨著人工智能愈來愈先進，未來的公開考試是否仍有存在的必要？考試是評估學生能力的最佳方法嗎？請提出不同觀點加以討論。"
         ]
       }
     },
     {
-      "id": "2026-12-18-zh-2",
+      "id": "2026-12-19-zh-2",
       "lang": "zh",
-      "source": "文匯報",
-      "sourceUrl": "https://www.tkww.hk/epaper/wwp/section/20261218/2133617788495990784.html",
+      "source": "星島日報",
+      "sourceUrl": "https://www.singtao.co.uk/%E5%8D%B3%E6%99%82%E6%B8%AF%E8%81%9E/C19",
       "flag": "🇭🇰",
-      "date": "2026-12-18",
-      "adaptedFrom": "文匯報",
-      "title": "港府建議禁止新聞節目用AI偽造事件　並推AI培訓助市民升級技能",
-      "summary": "香港政府就電視業務守則展開公眾諮詢，建議嚴禁新聞節目使用生成式人工智能製作虛假或偽造的真實事件內容，以保障新聞的可信度，三大免費電視台均表示歡迎。與此同時，僱員再培訓局宣布將於明年四月升格，並率先推出針對人工智能技術的培訓課程，協助在職人士提升技能，以應對人工智能普及帶來的職場轉變。",
+      "date": "2026-12-19",
+      "adaptedFrom": "星島日報",
+      "title": "eClass系統遭黑客入侵　約50所學校師生資料外洩",
+      "summary": "香港約50所學校使用的校園管理平台eClass近日發生嚴重網絡保安事故，系統內的師生個人資料疑遭黑客竊取。網絡安全事故協調中心已就事件展開調查，並呼籲受影響學校及家長提高警覺，提防不法分子利用外洩資料發動針對性的「釣魚」騙局。事件再次引起社會對學校網絡保安的關注，專家建議各校應定期審視電子系統的安全措施，保護師生個人資料。",
       "questions": {
         "lv1": [
-          "政府建議禁止新聞節目使用什麼技術來偽造事件內容？",
-          "僱員再培訓局計劃在何時推出AI培訓課程？"
+          "今次網絡保安事故影響了大約多少所香港學校？",
+          "網絡安全事故協調中心呼籲家長提防哪種騙局？"
         ],
         "lv2": [
-          "為什麼政府要禁止新聞節目使用AI製造假內容？這對社會有什麼影響？",
-          "AI培訓課程如何幫助在職人士面對人工智能帶來的職場挑戰？"
+          "為什麼黑客會針對學校的電子系統發動攻擊？他們可能利用所得資料做什麼？",
+          "學校可以採取哪些具體措施來加強保護師生的個人資料？"
         ],
         "lv3": [
-          "有人認為嚴格限制新聞節目使用AI是防止假新聞的必要措施；也有人認為過度規管會妨礙媒體創新。你認為應如何平衡兩者？",
-          "隨著AI技術越來越普及，政府、媒體和個人各自應承擔什麼責任，才能確保資訊的真實性並維持社會信任？"
+          "學校將大量師生資料儲存在網上系統，方便日常管理，但同時增加了資料外洩的風險。你認為學校在數碼化與資料安全之間應如何取得平衡？誰應該負上最大責任？",
+          "當個人資料在未經同意下外洩，受影響人士的私隱權受到侵犯。你認為香港現行的個人資料保護法律是否足夠？政府、學校和科技公司各自應承擔怎樣的責任？"
         ]
       }
     }

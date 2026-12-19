@@ -1,0 +1,107 @@
+{
+  "generated": "2026-12-19T09:50:50.533583+08:00",
+  "date": "2026-12-19",
+  "count": 4,
+  "articles": [
+    {
+      "id": "2026-12-19-en-1",
+      "lang": "en",
+      "source": "Reuters",
+      "sourceUrl": "https://www.reuters.com/world/middle-east/dubai-conducts-successful-first-test-flight-flying-taxi-2026-12-14/",
+      "flag": "🌍",
+      "date": "2026-12-19",
+      "adaptedFrom": "Reuters",
+      "title": "Dubai's Electric Flying Taxi Takes Its First Test Flight — Commercial Service Coming in 2027",
+      "summary": "Dubai has successfully completed the first ever test flight of an electric flying taxi. The aircraft, built by American company Joby Aviation, flew from Dubai International Airport all the way to Dubai Marina in just 10 minutes. The same journey by car during rush hour can take up to 45 minutes. The vehicle looks like a mix between a small plane and a helicopter, uses electric power, and produces zero pollution. Dubai's transport authority plans to open the service to paying passengers in 2027. The city plans to build four stations connected to other forms of transport around Dubai.",
+      "questions": {
+        "lv1": [
+          "How long did the flying taxi's first test flight take? (杜拜飛行的士的首次測試飛行用了多長時間？)",
+          "Which company built the electric flying taxi? (哪間公司製造了這架電動飛行的士？)"
+        ],
+        "lv2": [
+          "Why might an electric flying taxi be better for the environment than a petrol-powered helicopter? (為什麼電動飛行的士對環境可能比燃油直升機更好？)",
+          "Why do you think Dubai wants to build a flying taxi service instead of just adding more roads or trains? (你認為杜拜為什麼要建立飛行的士服務，而不只是增加道路或鐵路？)"
+        ],
+        "lv3": [
+          "Flying taxis could make city travel much faster, but they may also be very expensive and only available to wealthy people. Do you think cities should invest in technologies like this, or focus on making existing public transport better for everyone? Explain your view. (飛行的士可以大幅縮短城市出行時間，但費用可能很昂貴，只有富裕人士才能負擔。你認為城市應該投資這類新技術，還是應該把現有公共交通改善得讓每個人都能使用？請說明你的看法。)",
+          "Some people worry that flying taxis could create noise, safety risks, and crowded skies above cities. How should governments balance the benefits of new transport technology with the concerns of local communities? (有人擔心飛行的士會製造噪音、安全風險及令城市上空變得擁擠。政府應如何在新交通科技的好處與社區居民的憂慮之間取得平衡？)"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-19-en-2",
+      "lang": "en",
+      "source": "BBC News",
+      "sourceUrl": "https://www.bbc.com/news/articles/india-west-bengal-kulti-coal-mine-explosion-2026",
+      "flag": "🇬🇧",
+      "date": "2026-12-19",
+      "adaptedFrom": "BBC News",
+      "title": "Death Toll Rises to 18 After Underground Coal Mine Explosion in India",
+      "summary": "A serious accident at a coal mine in Kulti, in the state of West Bengal in India, has left at least 18 workers dead. The explosion happened underground at the Chinakuri mine earlier this week, and rescue teams have been working around the clock to find survivors. By Saturday, search crews had located more bodies inside the mine, bringing the confirmed death toll to 18. Coal mining is an important industry in India, but underground mines can be very dangerous. This tragedy has raised fresh questions about worker safety in India's mining sector.",
+      "questions": {
+        "lv1": [
+          "In which country did the coal mine explosion happen? (煤礦爆炸事故發生在哪個國家？)",
+          "How many workers were confirmed dead by Saturday? (截至星期六，有多少名工人確認死亡？)"
+        ],
+        "lv2": [
+          "Why do you think underground coal mining is considered a dangerous job? (你認為為什麼地下採煤被視為一份危險的工作？)",
+          "What do you think governments and mine owners should do to make sure workers are safer underground? (你認為政府和礦主應該採取什麼措施，確保工人在地底下更加安全？)"
+        ],
+        "lv3": [
+          "Coal provides energy and jobs for millions of people in countries like India, but mining it can cause accidents, health problems, and environmental damage. Should developing countries continue using coal, or should they transition to cleaner energy sources even if it means job losses? Discuss different perspectives. (煤炭為印度等國家數百萬人提供能源和工作，但採煤可能造成意外、健康問題及環境破壞。發展中國家是否應該繼續使用煤炭，還是應該轉向更潔淨的能源，即使這意味著失業？請討論不同角度。)",
+          "After mining disasters, there are often calls for stricter safety rules, but some businesses argue that too many rules make mining too expensive. How should societies decide where to draw the line between worker safety and economic needs? (每次礦難後，社會往往呼籲制定更嚴格的安全規定，但部分企業認為規定過多會令採礦成本過高。社會應如何在工人安全與經濟需求之間劃定界線？)"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-19-zh-1",
+      "lang": "zh",
+      "source": "明報",
+      "sourceUrl": "https://news.mingpao.com/pns/%E8%A6%81%E8%81%9E/article/20261219/s00001/1797617606250/%E6%94%9C%E6%99%BA%E8%83%BD%E7%A9%BF%E6%88%B4%E8%A3%9D%E7%BD%AE-dse%E5%85%A8%E7%A7%91dq-%E8%80%83%E7%94%9F%E9%A0%88%E6%97%A9%E5%88%B045%E5%88%86%E9%90%98%E6%AA%A2%E6%9F%A5-%E9%98%B2%E4%BD%9C%E5%BC%8A6%E6%8B%9B%E4%BE%86%E5%B9%B4%E6%8E%A8",
+      "flag": "🇭🇰",
+      "date": "2026-12-19",
+      "adaptedFrom": "明報",
+      "title": "DSE 2027新規：禁戴智能眼鏡應考　一科作弊即取消所有成績",
+      "summary": "香港考試及評核局宣布，2027年中學文憑試（DSE）將推行六項防止科技作弊的新措施。考生不得在試場範圍內佩戴或攜帶人工智能眼鏡、智能手錶等穿戴式裝置，即使裝置已關閉亦屬違規。若考生在任何一科被發現作弊，所有科目的成績均會被取消。此外，考生須在筆試開考前45分鐘到達試場，以配合檢查。考評局指若作弊行為涉及違法，將交由執法機構跟進。",
+      "questions": {
+        "lv1": [
+          "根據新規定，DSE考生在試場內可以佩戴智能眼鏡嗎？",
+          "考生須在筆試開考前多少分鐘抵達試場？"
+        ],
+        "lv2": [
+          "為什麼考評局需要在DSE考試中禁止佩戴智能穿戴裝置？",
+          "如果一名考生在一科作弊，為何所有科目的成績都會被取消？這樣的懲罰合理嗎？"
+        ],
+        "lv3": [
+          "有人認為禁止智能穿戴裝置是保障考試公平的必要措施，但也有人擔心這會對有特殊需要、需依賴輔助科技的考生造成不便。你認為考評局應如何在防止作弊與照顧有需要考生之間取得平衡？",
+          "隨著人工智能愈來愈先進，未來的公開考試是否仍有存在的必要？考試是評估學生能力的最佳方法嗎？請提出不同觀點加以討論。"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-19-zh-2",
+      "lang": "zh",
+      "source": "星島日報",
+      "sourceUrl": "https://www.singtao.co.uk/%E5%8D%B3%E6%99%82%E6%B8%AF%E8%81%9E/C19",
+      "flag": "🇭🇰",
+      "date": "2026-12-19",
+      "adaptedFrom": "星島日報",
+      "title": "eClass系統遭黑客入侵　約50所學校師生資料外洩",
+      "summary": "香港約50所學校使用的校園管理平台eClass近日發生嚴重網絡保安事故，系統內的師生個人資料疑遭黑客竊取。網絡安全事故協調中心已就事件展開調查，並呼籲受影響學校及家長提高警覺，提防不法分子利用外洩資料發動針對性的「釣魚」騙局。事件再次引起社會對學校網絡保安的關注，專家建議各校應定期審視電子系統的安全措施，保護師生個人資料。",
+      "questions": {
+        "lv1": [
+          "今次網絡保安事故影響了大約多少所香港學校？",
+          "網絡安全事故協調中心呼籲家長提防哪種騙局？"
+        ],
+        "lv2": [
+          "為什麼黑客會針對學校的電子系統發動攻擊？他們可能利用所得資料做什麼？",
+          "學校可以採取哪些具體措施來加強保護師生的個人資料？"
+        ],
+        "lv3": [
+          "學校將大量師生資料儲存在網上系統，方便日常管理，但同時增加了資料外洩的風險。你認為學校在數碼化與資料安全之間應如何取得平衡？誰應該負上最大責任？",
+          "當個人資料在未經同意下外洩，受影響人士的私隱權受到侵犯。你認為香港現行的個人資料保護法律是否足夠？政府、學校和科技公司各自應承擔怎樣的責任？"
+        ]
+      }
+    }
+  ]
+}
