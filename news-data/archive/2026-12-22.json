@@ -1,0 +1,107 @@
+{
+  "generated": "2026-12-22T11:40:04.275867+08:00",
+  "date": "2026-12-22",
+  "count": 4,
+  "articles": [
+    {
+      "id": "2026-12-22-en-1",
+      "lang": "en",
+      "source": "Reuters",
+      "sourceUrl": "https://www.thestandard.com.hk/news/article/352016/Morning-Recap-December-22-2026",
+      "flag": "🇺🇸",
+      "date": "2026-12-22",
+      "adaptedFrom": "Reuters / The Standard",
+      "title": "US Lawmakers Pass New Law to Limit China's Access to Advanced Computer Chips",
+      "summary": "The United States Senate has approved a new law aimed at controlling the export of advanced technology, especially computer chips, to China. Lawmakers voted after growing concerns that sensitive American technology could fall into the wrong hands. The move comes amid controversy surrounding a major chip company and its chief executive. The bill will now move through further steps before it can become official law. Many people believe this decision will have a big impact on the technology industry around the world, as computer chips power everything from smartphones to artificial intelligence systems.",
+      "questions": {
+        "lv1": [
+          "What did the US Senate vote to control in this new law? (美國參議院投票通過的新法律，是要管制什麼？)",
+          "Why are US lawmakers worried about sending certain technology to China? (美國議員為什麼擔心把某些科技輸往中國？)"
+        ],
+        "lv2": [
+          "Why do you think computer chips are considered so important that countries make laws about them? (你認為為什麼電腦晶片如此重要，令各國要為此立法？)",
+          "How might this new US law affect people and companies in other countries, including Hong Kong? (這項美國新法律可能對包括香港在內的其他國家的人和公司有什麼影響？)"
+        ],
+        "lv3": [
+          "Some people say restricting technology exports protects national security, while others say it slows down global progress. Which view do you agree with more, and why? (有人認為限制科技出口能保護國家安全，也有人認為這會拖慢全球進步。你較同意哪個觀點？為什麼？)",
+          "Should one country be allowed to control which other countries can access advanced technology? What are the risks if they can, or if they cannot? (一個國家是否應該有權決定哪些國家能夠取得先進科技？無論可以或不可以，各有什麼風險？)"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-22-en-2",
+      "lang": "en",
+      "source": "Reuters",
+      "sourceUrl": "https://urgent.news/t/science/2026-12",
+      "flag": "🌍",
+      "date": "2026-12-22",
+      "adaptedFrom": "Reuters / Urgent.news Science",
+      "title": "China's Carbon Dioxide Pollution Drops Unexpectedly — Here's Why",
+      "summary": "Scientists have found that China produced less carbon dioxide — the main gas that causes climate change — during the third quarter of 2026. This was a surprise because China is one of the world's biggest producers of such pollution. A key reason was that factories turning coal into chemicals faced difficulties, partly due to high coal prices and government policies. When these factories slowed down, they burned less coal, which meant less harmful gas was released into the air. Experts say this unexpected drop is an encouraging sign, though they stress there is still a long way to go to tackle global warming.",
+      "questions": {
+        "lv1": [
+          "What gas did China produce less of during the third quarter of 2026? (中國在2026年第三季度減少排放了什麼氣體？)",
+          "What is one reason why China's pollution went down? (中國污染減少的其中一個原因是什麼？)"
+        ],
+        "lv2": [
+          "Why is it important for large countries like China to reduce their carbon dioxide emissions? (為什麼中國等大國減少二氧化碳排放量如此重要？)",
+          "How can government policies help reduce pollution from factories? Can you think of an example? (政府政策如何幫助減少工廠污染？你能想到一個例子嗎？)"
+        ],
+        "lv3": [
+          "This pollution drop happened partly by accident — not because of a planned environmental policy. Does it still count as progress? Should governments take credit for unplanned improvements? (這次污染減少部分是意外發生的，並非計劃中的環保政策所致。這仍算是進步嗎？政府應否為非計劃中的改善居功？)",
+          "Some people argue that economic development and protecting the environment cannot happen at the same time. Do you agree? Use this news story as evidence in your answer. (有人認為經濟發展與保護環境不能同時兼顧。你同意嗎？請以這則新聞作為論據。)"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-22-zh-1",
+      "lang": "zh",
+      "source": "明報",
+      "sourceUrl": "https://news.mingpao.com/pns/%E4%B8%AD%E5%9C%8B/section/20261222/s00013",
+      "flag": "🇨🇳",
+      "date": "2026-12-22",
+      "adaptedFrom": "明報",
+      "title": "上海整頓網約車：無牌司機首日即被查 市民寒冬叫車難",
+      "summary": "上海市於12月20日起正式執行網約車新規，要求所有網約車司機必須持有「從業資格證」才可接單。新規實施首日，當局已在多個地區設立臨時檢查點，至中午共查處27宗違規個案。有司機因未取得相關證件而遭罰款及停牌。適逢寒潮天氣，市民轉用傳統的士，致多處站頭大排長龍。有市民反映網約車數量大減，叫車困難，加上部分平台趁機加價，令民間怨聲載道。當局表示，所謂「清退8萬輛」的說法屬誇大。",
+      "questions": {
+        "lv1": [
+          "上海新規定要求網約車司機必須持有什麼證件？",
+          "新規實施首日，當局共查處了多少宗違規個案？"
+        ],
+        "lv2": [
+          "為什麼政府要規定網約車司機持有從業資格證？這對市民有什麼好處？",
+          "寒冬期間網約車減少，對市民的日常生活有什麼影響？"
+        ],
+        "lv3": [
+          "有人認為嚴格規管網約車能保障乘客安全，但也有人認為這會令市民出行更不方便。你認為應該如何在兩者之間取得平衡？",
+          "科技改變了人們的出行方式，例如網約車取代了部分傳統的士服務。你認為政府在規管新科技服務時，應該優先考慮哪些因素？"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-22-zh-2",
+      "lang": "zh",
+      "source": "星島日報",
+      "sourceUrl": "https://www.stheadline.com/",
+      "flag": "🇭🇰",
+      "date": "2026-12-22",
+      "adaptedFrom": "星島日報",
+      "title": "金管局促銀行全面審查網絡安全 成立「後量子」專家小組應對新威脅",
+      "summary": "香港金融管理局（金管局）近日因連串網絡攻擊及數據洩露事件，已向全港銀行發出指示，要求即時重新審視及加強各自的網絡安全系統。金管局同時宣布成立「後量子密碼學專家小組」，專責研究如何應對未來量子電腦帶來的加密技術威脅。量子電腦運算能力極強，有機會破解現時銀行所使用的保安系統，業界形容此舉為未雨綢繆的重要部署。",
+      "questions": {
+        "lv1": [
+          "金管局為什麼要求銀行重新審查網絡安全？",
+          "金管局新成立的專家小組，主要負責研究什麼問題？"
+        ],
+        "lv2": [
+          "為什麼量子電腦的出現，會對銀行現有的保安系統構成威脅？",
+          "如果銀行的網絡安全系統遭到破壞，對普通市民的日常生活會有什麼影響？"
+        ],
+        "lv3": [
+          "隨著科技不斷進步，網絡安全威脅也與日俱增。你認為政府、銀行和市民各自應承擔怎樣的責任來保護個人資料？",
+          "有人認為量子電腦是科技大躍進，也有人認為它對現有資訊安全構成嚴重威脅。你認為社會應該如何在推動科技發展與保障資訊安全之間取得平衡？"
+        ]
+      }
+    }
+  ]
+}

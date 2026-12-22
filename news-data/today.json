@@ -1,105 +1,105 @@
 {
-  "generated": "2026-12-21T09:47:02.689024+08:00",
-  "date": "2026-12-21",
+  "generated": "2026-12-22T11:40:04.275867+08:00",
+  "date": "2026-12-22",
   "count": 4,
   "articles": [
     {
-      "id": "2026-12-21-en-1",
+      "id": "2026-12-22-en-1",
       "lang": "en",
       "source": "Reuters",
-      "sourceUrl": "https://stocknow.ai/en/breaking-news/idrz1ewc5h6eywun55sn9vxg/daily-asia-pac-opening-news-21st-december-2026",
-      "flag": "🇬🇧",
-      "date": "2026-12-21",
-      "adaptedFrom": "Reuters",
-      "title": "China Calls for Global Rules to Keep Artificial Intelligence Safe",
-      "summary": "China's top diplomat, Foreign Minister Wang Yi, delivered a speech at a major international artificial intelligence conference held in Shanghai. He urged countries around the world not to let AI develop without proper rules and safeguards. Wang Yi proposed ideas for global teamwork on AI, including making the technology safer and sharing it more fairly with countries that do not yet have easy access to it. His remarks came as world leaders increasingly worry that the rapid growth of AI could create serious risks if no one is in charge of managing it responsibly.",
+      "sourceUrl": "https://www.thestandard.com.hk/news/article/352016/Morning-Recap-December-22-2026",
+      "flag": "🇺🇸",
+      "date": "2026-12-22",
+      "adaptedFrom": "Reuters / The Standard",
+      "title": "US Lawmakers Pass New Law to Limit China's Access to Advanced Computer Chips",
+      "summary": "The United States Senate has approved a new law aimed at controlling the export of advanced technology, especially computer chips, to China. Lawmakers voted after growing concerns that sensitive American technology could fall into the wrong hands. The move comes amid controversy surrounding a major chip company and its chief executive. The bill will now move through further steps before it can become official law. Many people believe this decision will have a big impact on the technology industry around the world, as computer chips power everything from smartphones to artificial intelligence systems.",
       "questions": {
         "lv1": [
-          "What did China's Foreign Minister Wang Yi say about artificial intelligence at the Shanghai conference? (中國外交部長王毅在上海的人工智能會議上說了什麼？)",
-          "In which city was the international AI conference held? (這個國際人工智能會議在哪個城市舉行？)"
+          "What did the US Senate vote to control in this new law? (美國參議院投票通過的新法律，是要管制什麼？)",
+          "Why are US lawmakers worried about sending certain technology to China? (美國議員為什麼擔心把某些科技輸往中國？)"
         ],
         "lv2": [
-          "Why do you think world leaders are worried about artificial intelligence developing too quickly without rules? (你認為各國領袖為何擔心人工智能在沒有規則下發展過快？)",
-          "How might sharing AI technology more fairly with other countries help people around the world? (更公平地與其他國家分享人工智能技術，對世界各地的人有何幫助？)"
+          "Why do you think computer chips are considered so important that countries make laws about them? (你認為為什麼電腦晶片如此重要，令各國要為此立法？)",
+          "How might this new US law affect people and companies in other countries, including Hong Kong? (這項美國新法律可能對包括香港在內的其他國家的人和公司有什麼影響？)"
         ],
         "lv3": [
-          "Should one international organisation be given the power to make rules for AI that all countries must follow? What are the benefits and risks of such an idea? (應否由一個國際組織制定所有國家都必須遵守的人工智能規則？這個想法有哪些好處和風險？)",
-          "Some countries worry that rules around AI could slow down their own technology progress. How should nations balance safety and innovation when it comes to AI? (部分國家擔心人工智能規則會拖慢本國的科技發展。各國在人工智能方面應如何平衡安全與創新？)"
+          "Some people say restricting technology exports protects national security, while others say it slows down global progress. Which view do you agree with more, and why? (有人認為限制科技出口能保護國家安全，也有人認為這會拖慢全球進步。你較同意哪個觀點？為什麼？)",
+          "Should one country be allowed to control which other countries can access advanced technology? What are the risks if they can, or if they cannot? (一個國家是否應該有權決定哪些國家能夠取得先進科技？無論可以或不可以，各有什麼風險？)"
         ]
       }
     },
     {
-      "id": "2026-12-21-en-2",
+      "id": "2026-12-22-en-2",
       "lang": "en",
       "source": "Reuters",
-      "sourceUrl": "https://www.newsbreak.com/news/5069409921375-doubt-abounds-in-asia-s-once-hot-ai-trade-as-governments-step-in",
-      "flag": "🇬🇧",
-      "date": "2026-12-21",
-      "adaptedFrom": "Reuters",
-      "title": "Asian Governments Step In as Doubts Grow Over AI Chip Companies",
-      "summary": "For much of 2026, technology companies making computer chips for artificial intelligence were among the most valuable businesses in Asia. Countries like South Korea and Taiwan saw their chip exports reach record levels, boosting their economies. However, in recent months, investors began to worry about whether these companies could keep growing, causing their share prices to drop sharply. The sudden falls made governments across Asia feel uncomfortable, so several stepped in to try to steady the situation. Experts say the steps taken may help reduce wild swings in prices, but are unlikely to bring about a full recovery on their own.",
+      "sourceUrl": "https://urgent.news/t/science/2026-12",
+      "flag": "🌍",
+      "date": "2026-12-22",
+      "adaptedFrom": "Reuters / Urgent.news Science",
+      "title": "China's Carbon Dioxide Pollution Drops Unexpectedly — Here's Why",
+      "summary": "Scientists have found that China produced less carbon dioxide — the main gas that causes climate change — during the third quarter of 2026. This was a surprise because China is one of the world's biggest producers of such pollution. A key reason was that factories turning coal into chemicals faced difficulties, partly due to high coal prices and government policies. When these factories slowed down, they burned less coal, which meant less harmful gas was released into the air. Experts say this unexpected drop is an encouraging sign, though they stress there is still a long way to go to tackle global warming.",
       "questions": {
         "lv1": [
-          "Which two Asian countries are known for making computer chips for AI? (哪兩個亞洲國家以製造人工智能電腦晶片聞名？)",
-          "What happened to the share prices of Asian chip companies in recent months? (近幾個月來，亞洲晶片公司的股價發生了什麼事？)"
+          "What gas did China produce less of during the third quarter of 2026? (中國在2026年第三季度減少排放了什麼氣體？)",
+          "What is one reason why China's pollution went down? (中國污染減少的其中一個原因是什麼？)"
         ],
         "lv2": [
-          "Why do you think governments became worried when chip company share prices fell sharply? (你認為政府為何在晶片公司股價急跌時感到擔憂？)",
-          "How does the success of chip companies in Taiwan and South Korea affect the everyday lives of people in those countries? (台灣和南韓的晶片公司的成功，如何影響當地人的日常生活？)"
+          "Why is it important for large countries like China to reduce their carbon dioxide emissions? (為什麼中國等大國減少二氧化碳排放量如此重要？)",
+          "How can government policies help reduce pollution from factories? Can you think of an example? (政府政策如何幫助減少工廠污染？你能想到一個例子嗎？)"
         ],
         "lv3": [
-          "Should governments use public money to support private technology companies when their share prices fall? What are the arguments for and against this? (當私人科技公司股價下跌時，政府是否應動用公款支持？支持和反對的理由各是什麼？)",
-          "Asia's economic growth has become closely tied to the AI industry. Is it wise for a country to depend so heavily on one industry? What lessons can we learn from history? (亞洲的經濟增長與人工智能行業緊密相連。一個國家如此依賴單一行業是否明智？我們能從歷史中學到什麼教訓？)"
+          "This pollution drop happened partly by accident — not because of a planned environmental policy. Does it still count as progress? Should governments take credit for unplanned improvements? (這次污染減少部分是意外發生的，並非計劃中的環保政策所致。這仍算是進步嗎？政府應否為非計劃中的改善居功？)",
+          "Some people argue that economic development and protecting the environment cannot happen at the same time. Do you agree? Use this news story as evidence in your answer. (有人認為經濟發展與保護環境不能同時兼顧。你同意嗎？請以這則新聞作為論據。)"
         ]
       }
     },
     {
-      "id": "2026-12-21-zh-1",
+      "id": "2026-12-22-zh-1",
       "lang": "zh",
       "source": "明報",
-      "sourceUrl": "https://news.mingpao.com/pns/%E6%95%99%E8%82%B2/section/20261221/s00011",
-      "flag": "🇭🇰",
-      "date": "2026-12-21",
+      "sourceUrl": "https://news.mingpao.com/pns/%E4%B8%AD%E5%9C%8B/section/20261222/s00013",
+      "flag": "🇨🇳",
+      "date": "2026-12-22",
       "adaptedFrom": "明報",
-      "title": "港大研發手機拍照技術 可幫助檢測幼兒牙菌斑",
-      "summary": "香港大學正在研發一套新型檢測系統，讓家長只需用手機為幼兒拍攝牙齒照片，系統便能自動分析相片，判斷牙齒上是否存有牙菌斑。牙菌斑是導致蛀牙的主要原因之一，幼兒若未能及早發現及處理，容易影響牙齒健康。研究人員希望這項技術能協助家長在家中進行初步檢查，減少幼兒需要親身前往牙科診所的次數，令牙齒護理更方便普及。",
+      "title": "上海整頓網約車：無牌司機首日即被查 市民寒冬叫車難",
+      "summary": "上海市於12月20日起正式執行網約車新規，要求所有網約車司機必須持有「從業資格證」才可接單。新規實施首日，當局已在多個地區設立臨時檢查點，至中午共查處27宗違規個案。有司機因未取得相關證件而遭罰款及停牌。適逢寒潮天氣，市民轉用傳統的士，致多處站頭大排長龍。有市民反映網約車數量大減，叫車困難，加上部分平台趁機加價，令民間怨聲載道。當局表示，所謂「清退8萬輛」的說法屬誇大。",
       "questions": {
         "lv1": [
-          "港大研發的新系統，可以透過什麼方式幫助家長檢查幼兒的牙齒健康？",
-          "牙菌斑如果不及時處理，可能會引起什麼問題？"
+          "上海新規定要求網約車司機必須持有什麼證件？",
+          "新規實施首日，當局共查處了多少宗違規個案？"
         ],
         "lv2": [
-          "為什麼利用手機拍照來檢測牙菌斑的技術，對基層家庭特別有幫助？",
-          "這種人工智能輔助的醫療技術，有可能在哪些其他健康檢查方面發揮作用？"
+          "為什麼政府要規定網約車司機持有從業資格證？這對市民有什麼好處？",
+          "寒冬期間網約車減少，對市民的日常生活有什麼影響？"
         ],
         "lv3": [
-          "利用科技代替部分醫療診斷，對醫療系統和病人各有什麼好處和潛在風險？",
-          "如果這類手機醫療檢測技術普及化，會對醫護人員的職業角色帶來什麼影響？社會應如何應對這種轉變？"
+          "有人認為嚴格規管網約車能保障乘客安全，但也有人認為這會令市民出行更不方便。你認為應該如何在兩者之間取得平衡？",
+          "科技改變了人們的出行方式，例如網約車取代了部分傳統的士服務。你認為政府在規管新科技服務時，應該優先考慮哪些因素？"
         ]
       }
     },
     {
-      "id": "2026-12-21-zh-2",
+      "id": "2026-12-22-zh-2",
       "lang": "zh",
-      "source": "明報",
-      "sourceUrl": "https://news.mingpao.com/ins/%E6%B8%AF%E8%81%9E/section/20261221/s00001",
+      "source": "星島日報",
+      "sourceUrl": "https://www.stheadline.com/",
       "flag": "🇭🇰",
-      "date": "2026-12-21",
-      "adaptedFrom": "明報",
-      "title": "冬至寒潮襲港 大帽山氣溫近零度 市區創入冬新低",
-      "summary": "今日（12月21日）是冬至，香港同時受強烈冬季季候風影響，氣溫大幅下降。天文台總部錄得入冬以來最低氣溫，市區氣溫低見約九至十度，而大帽山的氣溫更一度接近攝氏零度，當局需要封閉大帽山道，限制車輛上山。天文台亦發出霜凍警告，提醒市民新界內陸及高地部分地區可能出現結霜情況，外出時需注意保暖及風寒效應。",
+      "date": "2026-12-22",
+      "adaptedFrom": "星島日報",
+      "title": "金管局促銀行全面審查網絡安全 成立「後量子」專家小組應對新威脅",
+      "summary": "香港金融管理局（金管局）近日因連串網絡攻擊及數據洩露事件，已向全港銀行發出指示，要求即時重新審視及加強各自的網絡安全系統。金管局同時宣布成立「後量子密碼學專家小組」，專責研究如何應對未來量子電腦帶來的加密技術威脅。量子電腦運算能力極強，有機會破解現時銀行所使用的保安系統，業界形容此舉為未雨綢繆的重要部署。",
       "questions": {
         "lv1": [
-          "今日香港受到什麼天氣系統影響，導致氣溫下降？",
-          "當局為何需要封閉大帽山道？"
+          "金管局為什麼要求銀行重新審查網絡安全？",
+          "金管局新成立的專家小組，主要負責研究什麼問題？"
         ],
         "lv2": [
-          "為什麼冬至前後香港特別容易出現寒冷天氣？這與地球的運動有什麼關係？",
-          "霜凍警告對農業和戶外工作的人有什麼影響？"
+          "為什麼量子電腦的出現，會對銀行現有的保安系統構成威脅？",
+          "如果銀行的網絡安全系統遭到破壞，對普通市民的日常生活會有什麼影響？"
         ],
         "lv3": [
-          "有人認為極端寒冷天氣與全球暖化看似矛盾，其實兩者有何關聯？請從科學角度分析。",
-          "香港的基層市民（如露宿者、戶外工作者）在寒冷天氣下面臨哪些挑戰？政府和社會應如何提供支援？"
+          "隨著科技不斷進步，網絡安全威脅也與日俱增。你認為政府、銀行和市民各自應承擔怎樣的責任來保護個人資料？",
+          "有人認為量子電腦是科技大躍進，也有人認為它對現有資訊安全構成嚴重威脅。你認為社會應該如何在推動科技發展與保障資訊安全之間取得平衡？"
         ]
       }
     }
