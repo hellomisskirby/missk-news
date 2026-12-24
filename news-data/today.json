@@ -1,105 +1,105 @@
 {
-  "generated": "2026-12-23T11:02:15.547948+08:00",
-  "date": "2026-12-23",
+  "generated": "2026-12-24T11:00:49.018256+08:00",
+  "date": "2026-12-24",
   "count": 4,
   "articles": [
     {
-      "id": "2026-12-23-en-1",
+      "id": "2026-12-24-en-1",
       "lang": "en",
-      "source": "BBC News",
-      "sourceUrl": "https://www.bbc.com/news/articles/science-discoveries-2026",
+      "source": "Reuters / urgent.news",
+      "sourceUrl": "https://urgent.news/daily/2026-12-24",
       "flag": "🇬🇧",
-      "date": "2026-12-22",
-      "adaptedFrom": "BBC News",
-      "title": "Seven Amazing Science Discoveries That Made 2026 Unforgettable",
-      "summary": "This year was full of incredible scientific breakthroughs. Researchers in Turkey found what may be the world's oldest shipwreck near Kekova Island, with ancient pots still holding traces of their contents. In Indonesia, a hand outline painted on a cave wall on the island of Sulawesi was identified as the oldest known cave painting, at around 67,800 years old — over 1,000 years older than a previously known painting in Spain. Scientists also discovered a new wild cat species in Bolivia, confirmed through genetic testing and photographs. These findings help us better understand early human life, ancient trade, and the natural world around us.",
+      "date": "2026-12-24",
+      "adaptedFrom": "Reuters (via urgent.news, December 24, 2026)",
+      "title": "Pakistan's First Astronaut Returns from China's Space Station — and He Learned 1,000 Chinese Words to Get There",
+      "summary": "A Pakistani astronaut named Muhammad Zeeshan Ali has made history by becoming the very first person from outside China to visit China's Tiangong space station. He also became the first Pakistani ever to travel into outer space. To prepare for his five-day mission, Ali had to learn around 1,000 Chinese words so he could communicate safely with his crewmates. He travelled aboard the Shenzhou-24 spacecraft alongside other astronauts, including Lai Ka-ying, who was Hong Kong's first astronaut. His journey shows how China is growing its space programme by working with other countries under international partnerships.",
       "questions": {
         "lv1": [
-          "Where was the world's oldest cave painting discovered? (世界上最古老的洞穴畫是在哪裡發現的？)",
-          "What type of animal was identified as a brand new species in Bolivia? (在玻利維亞被確認為全新物種的是什麼動物？)"
+          "What is the name of the Pakistani astronaut who visited China's space station? (巴基斯坦太空人叫什麼名字？)",
+          "How many Chinese words did the astronaut need to learn before his space mission? (太空人在執行任務前需要學多少個中文詞語？)"
         ],
         "lv2": [
-          "Why is finding ancient pots inside a shipwreck useful for scientists who study history? (為什麼在沉船內發現古代陶罐對研究歷史的科學家有用？)",
-          "How did scientists confirm that the Bolivian wild cat was a new species, and why is this method important? (科學家如何確認玻利維亞野貓是新物種，為什麼這種方法很重要？)"
+          "Why do you think it was important for the astronaut to learn Chinese before going to the Tiangong space station? (你認為太空人在前往天宮太空站之前學習中文為何如此重要？)",
+          "How does having astronauts from different countries work together on a space station benefit both science and friendship between nations? (來自不同國家的太空人在太空站合作，對科學和國際友誼有什麼好處？)"
         ],
         "lv3": [
-          "The discovery of the oldest cave painting in Indonesia challenges the idea that early human creativity began in Europe. What does this tell us about how we build our understanding of history, and should we always be open to changing what we believe? (在印尼發現最古老的洞穴畫，挑戰了人類創造力起源於歐洲的觀念。這告訴我們什麼關於建構歷史認識的道理，我們是否應該時刻準備好改變既有想法？)",
-          "Some people argue that spending money on archaeological and scientific discoveries is wasteful when there are urgent problems like poverty and climate change. Do you agree or disagree, and why? (有人認為，在有貧窮和氣候變化等迫切問題的情況下，花錢在考古和科學發現上是浪費的。你同意還是不同意，為什麼？)"
+          "China's space programme is expanding by inviting foreign astronauts to its station. Do you think this is a sign of genuine international cooperation, or is it mainly a way for China to show its growing power? Give reasons for your view. (中國太空計劃正通過邀請外國太空人參與來擴展。你認為這是真正的國際合作，還是主要是為了展示中國的崛起實力？請說明你的觀點。)",
+          "Should smaller or less wealthy countries focus on joining other nations' space programmes, or should they invest in building their own? What are the advantages and disadvantages of each approach? (較小或較不富裕的國家應專注於加入其他國家的太空計劃，還是投資建立自己的計劃？兩種方法各有什麼優缺點？)"
         ]
       }
     },
     {
-      "id": "2026-12-23-en-2",
+      "id": "2026-12-24-en-2",
       "lang": "en",
-      "source": "Reuters",
-      "sourceUrl": "https://www.reuters.com/technology/us-congress-passes-ai-chip-export-control-bill-china-2026-12-22/",
+      "source": "Reuters / stocknow.ai",
+      "sourceUrl": "https://stocknow.ai/en/breaking-news/b14e00a8qeg5iob49yyjt7kx/daily-asia-pac-opening-news-24th-december-2026",
       "flag": "🇬🇧",
-      "date": "2026-12-23",
-      "adaptedFrom": "Reuters",
-      "title": "US Congress Passes New Law to Limit Advanced AI Chips Reaching China",
-      "summary": "The United States Congress has passed a new law that places tighter controls on the export of advanced artificial intelligence chips to China. The bill was approved by the House of Representatives and is now waiting for President Trump to sign it into law. The move has caused concern among major technology companies, with shares in several big chip makers falling. China's government has strongly criticised the decision, calling the restrictions extreme and warning that it may respond with counter-measures. Meanwhile, tech giant Intel has reportedly secured commitments from major Chinese companies to purchase millions of its own AI chips, potentially worth billions of dollars.",
+      "date": "2026-12-24",
+      "adaptedFrom": "Reuters (via stocknow.ai Asia-Pac Opening News, December 24, 2026)",
+      "title": "China May Limit Rare Earth Exports as the Global Chip Battle Heats Up",
+      "summary": "China is thinking about putting strict limits on how much of its rare earth materials it sells to other countries. Rare earths are special minerals used to make computer chips, electric cars, and many electronic devices. This possible decision comes as a response to new laws in the United States that restrict which chips can be sold to China. If China goes ahead with these limits, it could affect chip factories all over the world, including in countries that are not directly involved in the dispute. Experts say this shows how important rare earth resources have become in the competition between countries over technology.",
       "questions": {
         "lv1": [
-          "What kind of technology does the new US law try to stop China from getting? (美國新法律試圖阻止中國獲得什麼類型的技術？)",
-          "What must happen before the new chip export law officially comes into effect? (新的晶片出口法律正式生效前，還需要發生什麼事？)"
+          "What are rare earths used to make? (稀土用來製造什麼？)",
+          "Which two countries are involved in the dispute about chips and rare earth minerals? (哪兩個國家捲入了晶片和稀土礦物的爭議？)"
         ],
         "lv2": [
-          "Why might the United States want to limit China's access to advanced AI chips? (美國為什麼想限制中國獲取先進人工智能晶片？)",
-          "How could this new law affect technology companies around the world, including those in Hong Kong and Asia? (這項新法律可能如何影響世界各地的科技公司，包括香港和亞洲的公司？)"
+          "Why might China's decision to limit rare earth exports affect countries that are not part of the disagreement between China and the United States? (為什麼中國限制稀土出口的決定可能會影響與中美爭議無關的國家？)",
+          "Why do you think countries want to control the supply of important materials like rare earths? What power does this give them? (你認為為什麼各國想要控制稀土等重要材料的供應？這給了它們什麼力量？)"
         ],
         "lv3": [
-          "Some countries say restricting technology exports is necessary for national security, while others argue it unfairly slows down global progress. Which view do you find more convincing, and why? (一些國家認為限制技術出口是國家安全所必需的，而另一些國家則認為這不公平地阻礙了全球進步。你覺得哪種觀點更有說服力，為什麼？)",
-          "If a country can be blocked from accessing key technologies by another country, what does this mean for the idea of a fair and equal world? Should there be international rules about technology sharing? (如果一個國家可以被另一個國家阻止獲取關鍵技術，這對公平平等世界的理念意味著什麼？是否應該有關於技術共享的國際規則？)"
+          "Some people say that using natural resources as a weapon in trade disputes is unfair, while others say it is simply a country protecting its own interests. Which view do you agree with more, and why? (有人認為在貿易爭議中把天然資源作為武器是不公平的，也有人認為這只是一個國家保護自身利益的正常做法。你更同意哪個觀點？請說明原因。)",
+          "The competition over computer chips and technology between the US and China is growing. How might this 'tech war' affect students and young people's lives in Hong Kong and around Asia in the future? (美中之間在電腦晶片和科技方面的競爭正在加劇。這場「科技戰爭」未來可能如何影響香港及亞洲各地學生和年輕人的生活？)"
         ]
       }
     },
     {
-      "id": "2026-12-23-zh-1",
+      "id": "2026-12-24-zh-1",
       "lang": "zh",
       "source": "明報",
-      "sourceUrl": "https://news.mingpao.com/pns/%E6%95%99%E8%82%B2/section/20261223/s00011",
+      "sourceUrl": "https://news.mingpao.com/ins/%E7%86%B1%E9%BB%9E/article/20261224/s00024/1798072360444/%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0-%E6%97%A5%E9%96%93%E6%BA%AB%E6%9A%96%E6%9C%80%E9%AB%9824-c-%E5%91%A8%E6%9C%AB%E6%97%A9%E6%99%9A%E5%AF%92%E5%86%B7%E5%B8%82%E5%8D%80%E6%9C%80%E4%BD%8E%E7%B4%8410-c",
       "flag": "🇭🇰",
-      "date": "2026-12-23",
-      "adaptedFrom": "明報",
-      "title": "理大攜手香港會計師公會　助學生提早認識會計職業發展",
-      "summary": "香港理工大學早前與香港會計師公會簽署合作備忘錄，雙方決定共同合作，結合理大會計及金融學院的學術資源，以及公會的專業網絡，幫助學生更好地認識會計行業的職涯發展機會。理大校長滕錦光與香港會計師公會會長李舜兒共同出席簽署儀式。此次合作旨在讓同學在校期間已能接觸業界資訊，為將來投身專業領域做好準備，也反映本港高等院校與專業團體積極攜手，共同培育未來人才。",
+      "date": "2026-12-24",
+      "adaptedFrom": "明報（2026年12月24日）",
+      "title": "寒冷天氣警告生效！聖誕假期氣溫急降　市區最低約10°C",
+      "summary": "香港天文台於今日（12月24日，平安夜）發出寒冷天氣警告。天文台預測，今日日間大致天晴及溫暖，最高氣溫約24°C，早晚則部分多雲。然而，聖誕節（25日）起北風將會增強，氣溫顯著下降，市區早晚最低氣溫降至約10°C左右，而新界部分地區及高地則更加嚴寒。天文台提醒市民外出時需注意保暖，以防受寒。下周一（28日）早上仍然寒冷。",
       "questions": {
         "lv1": [
-          "理工大學與哪個機構簽署了合作備忘錄？",
-          "這次合作的主要目的是幫助誰？"
+          "今日（平安夜）香港最高氣溫預測是多少度？",
+          "聖誕節之後，香港會吹什麼方向的風？"
         ],
         "lv2": [
-          "為什麼大學與專業公會合作，對學生的未來發展會有幫助？",
-          "如果你是一名大學生，你認為提早認識行業資訊有什麼好處和壞處？"
+          "為什麼天文台要在寒冷天氣來臨前發出警告？這對市民有什麼幫助？",
+          "當氣溫急降時，哪些人最容易受到影響？我們可以如何協助他們？"
         ],
         "lv3": [
-          "有人認為大學教育應該專注於學術知識，而非過早與業界掛鉤。你認同嗎？這種合作模式是否適合香港的教育制度？",
-          "香港面對人才外流的挑戰，大學與專業機構的合作能否有效留住本地人才？還需要哪些其他措施？"
+          "每逢冬季，香港都會出現寒冷天氣。你認為政府、學校和社區各自應該承擔什麼責任，以保護受寒冷影響的弱勢群體？",
+          "有人認為香港的冬天不算寒冷，不需要太多特別措施；但也有人認為即使只是10°C，對長者或無家者來說已非常危險。你認同哪個觀點？請說明原因。"
         ]
       }
     },
     {
-      "id": "2026-12-23-zh-2",
+      "id": "2026-12-24-zh-2",
       "lang": "zh",
       "source": "星島日報",
-      "sourceUrl": "https://www.stheadline.com/hongkong-news/article/government-claw-machine-licensing-bill-2026-12-23",
+      "sourceUrl": "https://www.singtao.co.uk/",
       "flag": "🇭🇰",
-      "date": "2026-12-23",
-      "adaptedFrom": "星島日報",
-      "title": "港府擬立法規管夾公仔機　設18個月寬限期最快2028年全面執法",
-      "summary": "香港民政及青年事務局建議修訂法例，將夾公仔機及其他有獎遊戲機重新納入發牌管制。相關修例草案預計下月提交立法會進行首讀，並設有約18個月的適應期，讓業界有足夠時間申請牌照及作出調整。負責官員表示，全面執法最快要到2028年才會落實。近年本港夾公仔機店大幅增加，同時引發各類消費投訴，政府決定主動出手規管，以保障消費者權益及維持市場秩序。",
+      "date": "2026-12-24",
+      "adaptedFrom": "星島日報（2026年12月24日）",
+      "title": "通訊局建議放寬電視規管　助本港電視業應對網絡媒體挑戰",
+      "summary": "隨著YouTube、串流平台等網絡媒體日漸普及，香港傳統電視廣播業面臨巨大競爭壓力。香港通訊事務管理局因此提出檢討現行《電視節目及廣告標準的業務守則》，建議更新規管框架，放寬部分限制，讓電視台在數碼時代擁有更大靈活性，以吸引觀眾及推動業界創新。當局希望此舉能協助本地電視業在快速變化的媒體環境中保持競爭力及長遠發展。",
       "questions": {
         "lv1": [
-          "香港政府打算對哪種遊戲機實施新的規管措施？",
-          "新法例預計最快在哪一年開始全面執法？"
+          "通訊事務管理局建議放寬什麼方面的規管？",
+          "傳統電視面對哪種類型的媒體競爭？"
         ],
         "lv2": [
-          "政府為什麼要設立18個月的寬限期，而不是立即執行新法例？",
-          "消費者投訴增加與政府決定立法規管夾公仔機有什麼關係？"
+          "為什麼網絡媒體的出現會令傳統電視廣播業感到壓力？兩者有什麼主要分別？",
+          "放寬電視規管對觀眾（即我們這些看電視的人）有什麼好處或壞處？"
         ],
         "lv3": [
-          "有人認為政府規管夾公仔機是保護消費者的必要措施，但也有人認為這會妨礙自由市場和小商戶的生意。你認為政府介入的界線應該在哪裡？",
-          "香港政府對不同娛樂活動的規管標準是否一致？以夾公仔機為例，討論規管娛樂行業時應考慮哪些因素。"
+          "有人認為放寬電視規管能推動創意和競爭；但也有人擔心，較少的規管會導致節目質素下降，或出現不適合兒童的內容。你認為應該如何在兩者之間取得平衡？",
+          "在資訊爆炸的時代，傳統電視是否仍然有其存在的價值和獨特角色？抑或它終將被網絡媒體完全取代？請從不同角度分析。"
         ]
       }
     }
