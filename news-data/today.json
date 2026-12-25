@@ -1,105 +1,105 @@
 {
-  "generated": "2026-12-24T11:00:49.018256+08:00",
-  "date": "2026-12-24",
+  "generated": "2026-12-25T10:53:01.381576+08:00",
+  "date": "2026-12-25",
   "count": 4,
   "articles": [
     {
-      "id": "2026-12-24-en-1",
+      "id": "2026-12-25-en-1",
       "lang": "en",
-      "source": "Reuters / urgent.news",
-      "sourceUrl": "https://urgent.news/daily/2026-12-24",
-      "flag": "🇬🇧",
-      "date": "2026-12-24",
-      "adaptedFrom": "Reuters (via urgent.news, December 24, 2026)",
-      "title": "Pakistan's First Astronaut Returns from China's Space Station — and He Learned 1,000 Chinese Words to Get There",
-      "summary": "A Pakistani astronaut named Muhammad Zeeshan Ali has made history by becoming the very first person from outside China to visit China's Tiangong space station. He also became the first Pakistani ever to travel into outer space. To prepare for his five-day mission, Ali had to learn around 1,000 Chinese words so he could communicate safely with his crewmates. He travelled aboard the Shenzhou-24 spacecraft alongside other astronauts, including Lai Ka-ying, who was Hong Kong's first astronaut. His journey shows how China is growing its space programme by working with other countries under international partnerships.",
+      "source": "Reuters",
+      "sourceUrl": "https://www.thestar.com.my/tech/tech-news/2026/12/24/singapore-healthcare-group-targeted-in-suspected-ai-hack-over-1-million-residents039-data-potentially-breached",
+      "flag": "🇸🇬",
+      "date": "2026-12-25",
+      "adaptedFrom": "Reuters",
+      "title": "AI-Powered Cyberattack May Have Leaked Over One Million Singapore Patients' Personal Data",
+      "summary": "A major cybersecurity incident has hit Singapore's public healthcare group NHG Health, which serves hospitals and clinics in central and northern Singapore. Hackers using AI tools may have gained access to the personal information of around 1.1 million residents, including names, identity card numbers, contact details, and codes for chronic illnesses. Medical records and financial information were kept safe in separate computer systems. The unauthorised access happened three times between August and September but was only discovered on 22 December. Singapore's Health Minister apologised and warned that even a single person using a powerful AI tool can break through security barriers that take many teams months to build.",
       "questions": {
         "lv1": [
-          "What is the name of the Pakistani astronaut who visited China's space station? (巴基斯坦太空人叫什麼名字？)",
-          "How many Chinese words did the astronaut need to learn before his space mission? (太空人在執行任務前需要學多少個中文詞語？)"
+          "What kind of personal information might have been stolen in the Singapore cyberattack? (新加坡的黑客攻擊中，哪些個人資料可能被盜取？)",
+          "Which Singapore organisation was targeted by the cyberattack? (新加坡哪個機構遭受了黑客攻擊？)"
         ],
         "lv2": [
-          "Why do you think it was important for the astronaut to learn Chinese before going to the Tiangong space station? (你認為太空人在前往天宮太空站之前學習中文為何如此重要？)",
-          "How does having astronauts from different countries work together on a space station benefit both science and friendship between nations? (來自不同國家的太空人在太空站合作，對科學和國際友誼有什麼好處？)"
+          "Why is it worrying that hackers used AI tools to carry out this cyberattack? (黑客使用人工智能工具進行攻擊，為什麼這令人擔憂？)",
+          "Why do you think the medical records were not stolen, even though other personal data may have been accessed? (為什麼醫療記錄沒有被盜，但其他個人資料可能已被取得？)"
         ],
         "lv3": [
-          "China's space programme is expanding by inviting foreign astronauts to its station. Do you think this is a sign of genuine international cooperation, or is it mainly a way for China to show its growing power? Give reasons for your view. (中國太空計劃正通過邀請外國太空人參與來擴展。你認為這是真正的國際合作，還是主要是為了展示中國的崛起實力？請說明你的觀點。)",
-          "Should smaller or less wealthy countries focus on joining other nations' space programmes, or should they invest in building their own? What are the advantages and disadvantages of each approach? (較小或較不富裕的國家應專注於加入其他國家的太空計劃，還是投資建立自己的計劃？兩種方法各有什麼優缺點？)"
+          "The Health Minister said there needs to be 'a new balance between digitalisation and cybersecurity.' Do you agree that going digital always comes with risks that outweigh the benefits? Give reasons for your view. (衛生部長表示，數碼化與網絡安全之間需要找到新的平衡。你是否同意數碼化的風險永遠大於好處？請說明理由。)",
+          "Should governments be allowed to store large amounts of citizens' personal data in digital systems, given the growing risk of AI-powered cyberattacks? Who should be responsible when a breach occurs? (面對人工智能網絡攻擊的威脅不斷上升，政府是否應該被允許在數碼系統中儲存大量市民個人資料？一旦資料外洩，誰應該負責？)"
         ]
       }
     },
     {
-      "id": "2026-12-24-en-2",
+      "id": "2026-12-25-en-2",
       "lang": "en",
-      "source": "Reuters / stocknow.ai",
-      "sourceUrl": "https://stocknow.ai/en/breaking-news/b14e00a8qeg5iob49yyjt7kx/daily-asia-pac-opening-news-24th-december-2026",
-      "flag": "🇬🇧",
-      "date": "2026-12-24",
-      "adaptedFrom": "Reuters (via stocknow.ai Asia-Pac Opening News, December 24, 2026)",
-      "title": "China May Limit Rare Earth Exports as the Global Chip Battle Heats Up",
-      "summary": "China is thinking about putting strict limits on how much of its rare earth materials it sells to other countries. Rare earths are special minerals used to make computer chips, electric cars, and many electronic devices. This possible decision comes as a response to new laws in the United States that restrict which chips can be sold to China. If China goes ahead with these limits, it could affect chip factories all over the world, including in countries that are not directly involved in the dispute. Experts say this shows how important rare earth resources have become in the competition between countries over technology.",
+      "source": "Yahoo News / BBC News",
+      "sourceUrl": "https://sg.news.yahoo.com/last-supermoon-2026-lights-christmas-013500611.html",
+      "flag": "🌍",
+      "date": "2026-12-25",
+      "adaptedFrom": "Yahoo News (citing BBC News)",
+      "title": "2026's Final Supermoon Dazzles Christmas Eve Skies Across Asia and Beyond",
+      "summary": "On the night of Christmas Eve, sky-watchers across Asia and the world were treated to a spectacular supermoon — the last full moon of 2026. December's full moon is traditionally called the 'Cold Moon' because it signals the arrival of winter. This supermoon was the closest the Moon has come to Earth since January 2018, making it appear about 8% wider and 16% brighter than a regular full moon. A supermoon happens when a full moon occurs at the point where the Moon is nearest to Earth in its orbit. The extra gravitational pull can also cause slightly higher ocean tides. Astronomers described the view as dramatic even without a telescope.",
       "questions": {
         "lv1": [
-          "What are rare earths used to make? (稀土用來製造什麼？)",
-          "Which two countries are involved in the dispute about chips and rare earth minerals? (哪兩個國家捲入了晶片和稀土礦物的爭議？)"
+          "What is the special name given to December's full moon, and why does it have that name? (十二月的滿月有什麼特別的名稱，為什麼有這個名稱？)",
+          "How is a supermoon different from a regular full moon? (超級月亮與普通滿月有什麼不同？)"
         ],
         "lv2": [
-          "Why might China's decision to limit rare earth exports affect countries that are not part of the disagreement between China and the United States? (為什麼中國限制稀土出口的決定可能會影響與中美爭議無關的國家？)",
-          "Why do you think countries want to control the supply of important materials like rare earths? What power does this give them? (你認為為什麼各國想要控制稀土等重要材料的供應？這給了它們什麼力量？)"
+          "Why does a supermoon appear larger and brighter than a normal full moon? (為什麼超級月亮看起來比普通滿月更大、更亮？)",
+          "Why might a supermoon cause higher ocean tides than usual? (為什麼超級月亮可能導致海洋潮汐比平時更高？)"
         ],
         "lv3": [
-          "Some people say that using natural resources as a weapon in trade disputes is unfair, while others say it is simply a country protecting its own interests. Which view do you agree with more, and why? (有人認為在貿易爭議中把天然資源作為武器是不公平的，也有人認為這只是一個國家保護自身利益的正常做法。你更同意哪個觀點？請說明原因。)",
-          "The competition over computer chips and technology between the US and China is growing. How might this 'tech war' affect students and young people's lives in Hong Kong and around Asia in the future? (美中之間在電腦晶片和科技方面的競爭正在加劇。這場「科技戰爭」未來可能如何影響香港及亞洲各地學生和年輕人的生活？)"
+          "Some scientists argue that the differences between a supermoon and a regular full moon are too small to notice and that the term 'supermoon' is just media hype. Do you think it still matters to report on events like this? Why or why not? (部分科學家認為，超級月亮與普通滿月的分別太細微，根本難以察覺，「超級月亮」只是媒體炒作。你認為報道這類事件是否仍有意義？為什麼？)",
+          "Astronomy can inspire curiosity and wonder in young people. Should schools spend more time teaching students about space science, even if it is not directly linked to job skills? Discuss different viewpoints. (天文學能激發年輕人的好奇心和驚嘆感。學校應否花更多時間教導學生認識太空科學，即使這與就業技能沒有直接關係？請討論不同觀點。)"
         ]
       }
     },
     {
-      "id": "2026-12-24-zh-1",
+      "id": "2026-12-25-zh-1",
       "lang": "zh",
-      "source": "明報",
-      "sourceUrl": "https://news.mingpao.com/ins/%E7%86%B1%E9%BB%9E/article/20261224/s00024/1798072360444/%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0-%E6%97%A5%E9%96%93%E6%BA%AB%E6%9A%96%E6%9C%80%E9%AB%9824-c-%E5%91%A8%E6%9C%AB%E6%97%A9%E6%99%9A%E5%AF%92%E5%86%B7%E5%B8%82%E5%8D%80%E6%9C%80%E4%BD%8E%E7%B4%8410-c",
+      "source": "香港電台 / 明報",
+      "sourceUrl": "https://news.mingpao.com/pns/%E7%B6%93%E6%BF%9F/section/20261225/s00004",
       "flag": "🇭🇰",
-      "date": "2026-12-24",
-      "adaptedFrom": "明報（2026年12月24日）",
-      "title": "寒冷天氣警告生效！聖誕假期氣溫急降　市區最低約10°C",
-      "summary": "香港天文台於今日（12月24日，平安夜）發出寒冷天氣警告。天文台預測，今日日間大致天晴及溫暖，最高氣溫約24°C，早晚則部分多雲。然而，聖誕節（25日）起北風將會增強，氣溫顯著下降，市區早晚最低氣溫降至約10°C左右，而新界部分地區及高地則更加嚴寒。天文台提醒市民外出時需注意保暖，以防受寒。下周一（28日）早上仍然寒冷。",
+      "date": "2026-12-25",
+      "adaptedFrom": "明報 / 香港電台",
+      "title": "城大專業進修學院停收新生　教育局密切跟進確保合規",
+      "summary": "香港城市大學專業進修學院自2024至25學年起，已全面停止接受新生報讀。教育局表示，正密切留意事件的最新進展，確保學院的做法符合相關法例要求，並會繼續跟進，保障在學學生的權益及學習不受影響。城大專業進修學院過去為本港市民提供多元化的持續進修課程，服務廣泛。事件引起本港教育界關注，社會各界亦就持續教育機構的監管及學員保障問題展開討論。",
       "questions": {
         "lv1": [
-          "今日（平安夜）香港最高氣溫預測是多少度？",
-          "聖誕節之後，香港會吹什麼方向的風？"
+          "城市大學專業進修學院由哪個學年開始停止招收新生？",
+          "教育局在事件中的角色是什麼？"
         ],
         "lv2": [
-          "為什麼天文台要在寒冷天氣來臨前發出警告？這對市民有什麼幫助？",
-          "當氣溫急降時，哪些人最容易受到影響？我們可以如何協助他們？"
+          "為什麼教育局需要密切留意專業進修學院的情況，而不是不管？",
+          "停收新生對正在就讀的學生有什麼影響？學院和政府應如何保障他們的利益？"
         ],
         "lv3": [
-          "每逢冬季，香港都會出現寒冷天氣。你認為政府、學校和社區各自應該承擔什麼責任，以保護受寒冷影響的弱勢群體？",
-          "有人認為香港的冬天不算寒冷，不需要太多特別措施；但也有人認為即使只是10°C，對長者或無家者來說已非常危險。你認同哪個觀點？請說明原因。"
+          "持續進修教育對香港社會有何重要性？如果更多持續教育機構停辦，對香港市民的終身學習會有什麼影響？",
+          "政府對私立或自負盈虧的教育機構應該有多大的監管權力？過度監管與保障不足之間，應如何取得平衡？"
         ]
       }
     },
     {
-      "id": "2026-12-24-zh-2",
+      "id": "2026-12-25-zh-2",
       "lang": "zh",
       "source": "星島日報",
-      "sourceUrl": "https://www.singtao.co.uk/",
+      "sourceUrl": "https://www.singtaousa.com/news/china-news/",
       "flag": "🇭🇰",
-      "date": "2026-12-24",
-      "adaptedFrom": "星島日報（2026年12月24日）",
-      "title": "通訊局建議放寬電視規管　助本港電視業應對網絡媒體挑戰",
-      "summary": "隨著YouTube、串流平台等網絡媒體日漸普及，香港傳統電視廣播業面臨巨大競爭壓力。香港通訊事務管理局因此提出檢討現行《電視節目及廣告標準的業務守則》，建議更新規管框架，放寬部分限制，讓電視台在數碼時代擁有更大靈活性，以吸引觀眾及推動業界創新。當局希望此舉能協助本地電視業在快速變化的媒體環境中保持競爭力及長遠發展。",
+      "date": "2026-12-25",
+      "adaptedFrom": "星島日報",
+      "title": "強烈冬季季候風席捲香港　大帽山今晨氣溫跌至1.4度創入冬新低",
+      "summary": "一股強烈冬季季候風正影響香港，為全港帶來今個冬季以來最寒冷的天氣。香港天文台今日清晨在大帽山錄得最低氣溫攝氏1.4度，市區氣溫亦下跌至約10度，新界部分地區更感嚴寒。天文台已發出強烈季候風信號，提醒市民注意風寒效應，外出時要做好保暖措施。有市民趁清晨登上大帽山，親身體驗寒冬氣息。天文台預料本港北風持續增強，周日市區最低氣溫或進一步下跌至約9度。",
       "questions": {
         "lv1": [
-          "通訊事務管理局建議放寬什麼方面的規管？",
-          "傳統電視面對哪種類型的媒體競爭？"
+          "今日天文台在大帽山錄得的最低氣溫是多少攝氏度？",
+          "天文台發出了什麼天氣信號來提醒市民注意寒冷天氣？"
         ],
         "lv2": [
-          "為什麼網絡媒體的出現會令傳統電視廣播業感到壓力？兩者有什麼主要分別？",
-          "放寬電視規管對觀眾（即我們這些看電視的人）有什麼好處或壞處？"
+          "為什麼大帽山的氣溫通常比市區低很多？這與地理因素有什麼關係？",
+          "寒冷天氣對不同年齡層的人有什麼不同影響？我們應該怎樣保護長者和小朋友？"
         ],
         "lv3": [
-          "有人認為放寬電視規管能推動創意和競爭；但也有人擔心，較少的規管會導致節目質素下降，或出現不適合兒童的內容。你認為應該如何在兩者之間取得平衡？",
-          "在資訊爆炸的時代，傳統電視是否仍然有其存在的價值和獨特角色？抑或它終將被網絡媒體完全取代？請從不同角度分析。"
+          "香港近年的冬季氣候變化愈來愈明顯。你認為這是否與全球暖化有關？為什麼極端天氣（包括酷熱和嚴寒）可能同時出現？",
+          "有人認為，學校在寒冷天氣下應提前停課以保障學生安全；但亦有人認為，香港的冬天並不嚴寒，停課並不必要。你支持哪個立場？請說明理由。"
         ]
       }
     }

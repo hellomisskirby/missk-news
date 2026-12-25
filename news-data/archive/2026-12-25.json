@@ -1,0 +1,107 @@
+{
+  "generated": "2026-12-25T10:53:01.381576+08:00",
+  "date": "2026-12-25",
+  "count": 4,
+  "articles": [
+    {
+      "id": "2026-12-25-en-1",
+      "lang": "en",
+      "source": "Reuters",
+      "sourceUrl": "https://www.thestar.com.my/tech/tech-news/2026/12/24/singapore-healthcare-group-targeted-in-suspected-ai-hack-over-1-million-residents039-data-potentially-breached",
+      "flag": "🇸🇬",
+      "date": "2026-12-25",
+      "adaptedFrom": "Reuters",
+      "title": "AI-Powered Cyberattack May Have Leaked Over One Million Singapore Patients' Personal Data",
+      "summary": "A major cybersecurity incident has hit Singapore's public healthcare group NHG Health, which serves hospitals and clinics in central and northern Singapore. Hackers using AI tools may have gained access to the personal information of around 1.1 million residents, including names, identity card numbers, contact details, and codes for chronic illnesses. Medical records and financial information were kept safe in separate computer systems. The unauthorised access happened three times between August and September but was only discovered on 22 December. Singapore's Health Minister apologised and warned that even a single person using a powerful AI tool can break through security barriers that take many teams months to build.",
+      "questions": {
+        "lv1": [
+          "What kind of personal information might have been stolen in the Singapore cyberattack? (新加坡的黑客攻擊中，哪些個人資料可能被盜取？)",
+          "Which Singapore organisation was targeted by the cyberattack? (新加坡哪個機構遭受了黑客攻擊？)"
+        ],
+        "lv2": [
+          "Why is it worrying that hackers used AI tools to carry out this cyberattack? (黑客使用人工智能工具進行攻擊，為什麼這令人擔憂？)",
+          "Why do you think the medical records were not stolen, even though other personal data may have been accessed? (為什麼醫療記錄沒有被盜，但其他個人資料可能已被取得？)"
+        ],
+        "lv3": [
+          "The Health Minister said there needs to be 'a new balance between digitalisation and cybersecurity.' Do you agree that going digital always comes with risks that outweigh the benefits? Give reasons for your view. (衛生部長表示，數碼化與網絡安全之間需要找到新的平衡。你是否同意數碼化的風險永遠大於好處？請說明理由。)",
+          "Should governments be allowed to store large amounts of citizens' personal data in digital systems, given the growing risk of AI-powered cyberattacks? Who should be responsible when a breach occurs? (面對人工智能網絡攻擊的威脅不斷上升，政府是否應該被允許在數碼系統中儲存大量市民個人資料？一旦資料外洩，誰應該負責？)"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-25-en-2",
+      "lang": "en",
+      "source": "Yahoo News / BBC News",
+      "sourceUrl": "https://sg.news.yahoo.com/last-supermoon-2026-lights-christmas-013500611.html",
+      "flag": "🌍",
+      "date": "2026-12-25",
+      "adaptedFrom": "Yahoo News (citing BBC News)",
+      "title": "2026's Final Supermoon Dazzles Christmas Eve Skies Across Asia and Beyond",
+      "summary": "On the night of Christmas Eve, sky-watchers across Asia and the world were treated to a spectacular supermoon — the last full moon of 2026. December's full moon is traditionally called the 'Cold Moon' because it signals the arrival of winter. This supermoon was the closest the Moon has come to Earth since January 2018, making it appear about 8% wider and 16% brighter than a regular full moon. A supermoon happens when a full moon occurs at the point where the Moon is nearest to Earth in its orbit. The extra gravitational pull can also cause slightly higher ocean tides. Astronomers described the view as dramatic even without a telescope.",
+      "questions": {
+        "lv1": [
+          "What is the special name given to December's full moon, and why does it have that name? (十二月的滿月有什麼特別的名稱，為什麼有這個名稱？)",
+          "How is a supermoon different from a regular full moon? (超級月亮與普通滿月有什麼不同？)"
+        ],
+        "lv2": [
+          "Why does a supermoon appear larger and brighter than a normal full moon? (為什麼超級月亮看起來比普通滿月更大、更亮？)",
+          "Why might a supermoon cause higher ocean tides than usual? (為什麼超級月亮可能導致海洋潮汐比平時更高？)"
+        ],
+        "lv3": [
+          "Some scientists argue that the differences between a supermoon and a regular full moon are too small to notice and that the term 'supermoon' is just media hype. Do you think it still matters to report on events like this? Why or why not? (部分科學家認為，超級月亮與普通滿月的分別太細微，根本難以察覺，「超級月亮」只是媒體炒作。你認為報道這類事件是否仍有意義？為什麼？)",
+          "Astronomy can inspire curiosity and wonder in young people. Should schools spend more time teaching students about space science, even if it is not directly linked to job skills? Discuss different viewpoints. (天文學能激發年輕人的好奇心和驚嘆感。學校應否花更多時間教導學生認識太空科學，即使這與就業技能沒有直接關係？請討論不同觀點。)"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-25-zh-1",
+      "lang": "zh",
+      "source": "香港電台 / 明報",
+      "sourceUrl": "https://news.mingpao.com/pns/%E7%B6%93%E6%BF%9F/section/20261225/s00004",
+      "flag": "🇭🇰",
+      "date": "2026-12-25",
+      "adaptedFrom": "明報 / 香港電台",
+      "title": "城大專業進修學院停收新生　教育局密切跟進確保合規",
+      "summary": "香港城市大學專業進修學院自2024至25學年起，已全面停止接受新生報讀。教育局表示，正密切留意事件的最新進展，確保學院的做法符合相關法例要求，並會繼續跟進，保障在學學生的權益及學習不受影響。城大專業進修學院過去為本港市民提供多元化的持續進修課程，服務廣泛。事件引起本港教育界關注，社會各界亦就持續教育機構的監管及學員保障問題展開討論。",
+      "questions": {
+        "lv1": [
+          "城市大學專業進修學院由哪個學年開始停止招收新生？",
+          "教育局在事件中的角色是什麼？"
+        ],
+        "lv2": [
+          "為什麼教育局需要密切留意專業進修學院的情況，而不是不管？",
+          "停收新生對正在就讀的學生有什麼影響？學院和政府應如何保障他們的利益？"
+        ],
+        "lv3": [
+          "持續進修教育對香港社會有何重要性？如果更多持續教育機構停辦，對香港市民的終身學習會有什麼影響？",
+          "政府對私立或自負盈虧的教育機構應該有多大的監管權力？過度監管與保障不足之間，應如何取得平衡？"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-25-zh-2",
+      "lang": "zh",
+      "source": "星島日報",
+      "sourceUrl": "https://www.singtaousa.com/news/china-news/",
+      "flag": "🇭🇰",
+      "date": "2026-12-25",
+      "adaptedFrom": "星島日報",
+      "title": "強烈冬季季候風席捲香港　大帽山今晨氣溫跌至1.4度創入冬新低",
+      "summary": "一股強烈冬季季候風正影響香港，為全港帶來今個冬季以來最寒冷的天氣。香港天文台今日清晨在大帽山錄得最低氣溫攝氏1.4度，市區氣溫亦下跌至約10度，新界部分地區更感嚴寒。天文台已發出強烈季候風信號，提醒市民注意風寒效應，外出時要做好保暖措施。有市民趁清晨登上大帽山，親身體驗寒冬氣息。天文台預料本港北風持續增強，周日市區最低氣溫或進一步下跌至約9度。",
+      "questions": {
+        "lv1": [
+          "今日天文台在大帽山錄得的最低氣溫是多少攝氏度？",
+          "天文台發出了什麼天氣信號來提醒市民注意寒冷天氣？"
+        ],
+        "lv2": [
+          "為什麼大帽山的氣溫通常比市區低很多？這與地理因素有什麼關係？",
+          "寒冷天氣對不同年齡層的人有什麼不同影響？我們應該怎樣保護長者和小朋友？"
+        ],
+        "lv3": [
+          "香港近年的冬季氣候變化愈來愈明顯。你認為這是否與全球暖化有關？為什麼極端天氣（包括酷熱和嚴寒）可能同時出現？",
+          "有人認為，學校在寒冷天氣下應提前停課以保障學生安全；但亦有人認為，香港的冬天並不嚴寒，停課並不必要。你支持哪個立場？請說明理由。"
+        ]
+      }
+    }
+  ]
+}
