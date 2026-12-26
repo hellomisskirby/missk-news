@@ -1,105 +1,105 @@
 {
-  "generated": "2026-12-25T10:53:01.381576+08:00",
-  "date": "2026-12-25",
+  "generated": "2026-12-26T10:43:56.439027+08:00",
+  "date": "2026-12-26",
   "count": 4,
   "articles": [
     {
-      "id": "2026-12-25-en-1",
+      "id": "2026-12-26-en-1",
       "lang": "en",
-      "source": "Reuters",
-      "sourceUrl": "https://www.thestar.com.my/tech/tech-news/2026/12/24/singapore-healthcare-group-targeted-in-suspected-ai-hack-over-1-million-residents039-data-potentially-breached",
-      "flag": "🇸🇬",
-      "date": "2026-12-25",
-      "adaptedFrom": "Reuters",
-      "title": "AI-Powered Cyberattack May Have Leaked Over One Million Singapore Patients' Personal Data",
-      "summary": "A major cybersecurity incident has hit Singapore's public healthcare group NHG Health, which serves hospitals and clinics in central and northern Singapore. Hackers using AI tools may have gained access to the personal information of around 1.1 million residents, including names, identity card numbers, contact details, and codes for chronic illnesses. Medical records and financial information were kept safe in separate computer systems. The unauthorised access happened three times between August and September but was only discovered on 22 December. Singapore's Health Minister apologised and warned that even a single person using a powerful AI tool can break through security barriers that take many teams months to build.",
+      "source": "South China Morning Post",
+      "sourceUrl": "https://www.scmp.com/news/china/science",
+      "flag": "🇭🇰",
+      "date": "2026-12-26",
+      "adaptedFrom": "South China Morning Post",
+      "title": "Chinese Scientists Achieve World First by Combining Over 10,000 Laser Beams",
+      "summary": "A team of researchers at a Chinese military university has made a remarkable scientific breakthrough by successfully joining together more than 10,000 laser beams into one single, powerful beam — something no one has ever done before. This achievement removes a major obstacle in building extremely powerful laser systems. Scientists around the world have been working on combining laser beams because doing so could allow them to create far stronger beams than any single laser can produce. Such powerful systems may one day be used in cutting-edge research, energy production, and advanced technology. The achievement puts China at the forefront of this important scientific field.",
       "questions": {
         "lv1": [
-          "What kind of personal information might have been stolen in the Singapore cyberattack? (新加坡的黑客攻擊中，哪些個人資料可能被盜取？)",
-          "Which Singapore organisation was targeted by the cyberattack? (新加坡哪個機構遭受了黑客攻擊？)"
+          "What did the Chinese scientists manage to do with laser beams? (中國科學家用激光做了什麼？)",
+          "How many laser beams did the scientists combine together? (科學家把多少條激光束合而為一？)"
         ],
         "lv2": [
-          "Why is it worrying that hackers used AI tools to carry out this cyberattack? (黑客使用人工智能工具進行攻擊，為什麼這令人擔憂？)",
-          "Why do you think the medical records were not stolen, even though other personal data may have been accessed? (為什麼醫療記錄沒有被盜，但其他個人資料可能已被取得？)"
+          "Why is it useful to combine many laser beams into one? Can you think of any ways this powerful laser might be used in the future? (為什麼把許多激光束合成一條會有用？你認為這種強大的激光將來可能用在哪些地方？)",
+          "Why do you think it is difficult to combine more than 10,000 laser beams? What challenges might scientists face? (你認為把超過一萬條激光束合成一條為何困難？科學家可能面臨哪些挑戰？)"
         ],
         "lv3": [
-          "The Health Minister said there needs to be 'a new balance between digitalisation and cybersecurity.' Do you agree that going digital always comes with risks that outweigh the benefits? Give reasons for your view. (衛生部長表示，數碼化與網絡安全之間需要找到新的平衡。你是否同意數碼化的風險永遠大於好處？請說明理由。)",
-          "Should governments be allowed to store large amounts of citizens' personal data in digital systems, given the growing risk of AI-powered cyberattacks? Who should be responsible when a breach occurs? (面對人工智能網絡攻擊的威脅不斷上升，政府是否應該被允許在數碼系統中儲存大量市民個人資料？一旦資料外洩，誰應該負責？)"
+          "Some powerful laser technologies are developed by military universities. Do you think scientific discoveries made by military researchers should be shared freely with the public? Give reasons for your view. (部分強大的激光技術由軍事大學研發。你認為軍事研究人員的科學發現應該向公眾公開分享嗎？請說明你的理由。)",
+          "China's advances in laser technology have put rivals in the US and Europe on notice. Do you think scientific competition between countries is healthy or harmful for the world? Explain your thinking. (中國在激光技術方面的進步令美歐對手感到警惕。你認為國家之間的科學競爭對世界是有益還是有害？請解釋你的想法。)"
         ]
       }
     },
     {
-      "id": "2026-12-25-en-2",
+      "id": "2026-12-26-en-2",
       "lang": "en",
-      "source": "Yahoo News / BBC News",
-      "sourceUrl": "https://sg.news.yahoo.com/last-supermoon-2026-lights-christmas-013500611.html",
-      "flag": "🌍",
-      "date": "2026-12-25",
-      "adaptedFrom": "Yahoo News (citing BBC News)",
-      "title": "2026's Final Supermoon Dazzles Christmas Eve Skies Across Asia and Beyond",
-      "summary": "On the night of Christmas Eve, sky-watchers across Asia and the world were treated to a spectacular supermoon — the last full moon of 2026. December's full moon is traditionally called the 'Cold Moon' because it signals the arrival of winter. This supermoon was the closest the Moon has come to Earth since January 2018, making it appear about 8% wider and 16% brighter than a regular full moon. A supermoon happens when a full moon occurs at the point where the Moon is nearest to Earth in its orbit. The extra gravitational pull can also cause slightly higher ocean tides. Astronomers described the view as dramatic even without a telescope.",
+      "source": "South China Morning Post",
+      "sourceUrl": "https://www.scmp.com/topics/collections/science",
+      "flag": "🇭🇰",
+      "date": "2026-12-26",
+      "adaptedFrom": "South China Morning Post",
+      "title": "China Launches Nationwide AI Education Drive in Primary and Secondary Schools",
+      "summary": "China's Ministry of Education has announced a large-scale plan to teach students about artificial intelligence (AI) in schools across the country. The goal is to improve AI literacy among primary and secondary school pupils so they are better prepared for what officials call the 'intelligent era' — a future where AI plays a central role in everyday life and work. The government wants students to understand not just how to use AI tools, but also how AI systems function and what their impact on society might be. This national campaign is one of the biggest education policy moves China has made in the technology field.",
       "questions": {
         "lv1": [
-          "What is the special name given to December's full moon, and why does it have that name? (十二月的滿月有什麼特別的名稱，為什麼有這個名稱？)",
-          "How is a supermoon different from a regular full moon? (超級月亮與普通滿月有什麼不同？)"
+          "What subject is China planning to teach more of in its schools? (中國計劃在學校多教什麼科目？)",
+          "Which government department announced the AI education plan? (哪個政府部門宣布了人工智能教育計劃？)"
         ],
         "lv2": [
-          "Why does a supermoon appear larger and brighter than a normal full moon? (為什麼超級月亮看起來比普通滿月更大、更亮？)",
-          "Why might a supermoon cause higher ocean tides than usual? (為什麼超級月亮可能導致海洋潮汐比平時更高？)"
+          "Why do you think the Chinese government wants students to learn about AI from a young age? (你認為中國政府為何希望學生從小學習人工智能？)",
+          "What is the difference between knowing how to use an AI tool and truly understanding how AI works? Why does that difference matter? (懂得使用人工智能工具和真正了解人工智能的運作原理有什麼分別？這種分別為何重要？)"
         ],
         "lv3": [
-          "Some scientists argue that the differences between a supermoon and a regular full moon are too small to notice and that the term 'supermoon' is just media hype. Do you think it still matters to report on events like this? Why or why not? (部分科學家認為，超級月亮與普通滿月的分別太細微，根本難以察覺，「超級月亮」只是媒體炒作。你認為報道這類事件是否仍有意義？為什麼？)",
-          "Astronomy can inspire curiosity and wonder in young people. Should schools spend more time teaching students about space science, even if it is not directly linked to job skills? Discuss different viewpoints. (天文學能激發年輕人的好奇心和驚嘆感。學校應否花更多時間教導學生認識太空科學，即使這與就業技能沒有直接關係？請討論不同觀點。)"
+          "Should AI be a compulsory subject in Hong Kong schools too? What benefits and risks might come from making AI education a school requirement? (香港學校是否也應該把人工智能列為必修科目？把人工智能教育列為必修有什麼好處和風險？)",
+          "Some people worry that teaching children to rely on AI tools may reduce their ability to think independently. Do you agree? How should schools balance AI learning with traditional skills? (有人擔心教孩子依賴人工智能工具可能會削弱他們獨立思考的能力。你同意嗎？學校應如何在人工智能學習和傳統技能之間取得平衡？)"
         ]
       }
     },
     {
-      "id": "2026-12-25-zh-1",
+      "id": "2026-12-26-zh-1",
       "lang": "zh",
-      "source": "香港電台 / 明報",
-      "sourceUrl": "https://news.mingpao.com/pns/%E7%B6%93%E6%BF%9F/section/20261225/s00004",
+      "source": "明報",
+      "sourceUrl": "https://news.mingpao.com/pns/%E6%B8%AF%E8%81%9E/section/20261226/s00002",
       "flag": "🇭🇰",
-      "date": "2026-12-25",
-      "adaptedFrom": "明報 / 香港電台",
-      "title": "城大專業進修學院停收新生　教育局密切跟進確保合規",
-      "summary": "香港城市大學專業進修學院自2024至25學年起，已全面停止接受新生報讀。教育局表示，正密切留意事件的最新進展，確保學院的做法符合相關法例要求，並會繼續跟進，保障在學學生的權益及學習不受影響。城大專業進修學院過去為本港市民提供多元化的持續進修課程，服務廣泛。事件引起本港教育界關注，社會各界亦就持續教育機構的監管及學員保障問題展開討論。",
+      "date": "2026-12-26",
+      "adaptedFrom": "明報",
+      "title": "兩餸飯店聘聽障人士及長者掌廚 推動社會共融兼助弱勢就業",
+      "summary": "香港一間名為「有飯開」的兩餸飯店，特意聘請聽障人士及長者擔任員工，希望為弱勢社群提供穩定工作機會，同時實踐社會共融理念。店內有副店長身為弱聽人士，白天在店工作，晚上更投身保齡球運動訓練，展現積極向上的精神。餐廳亦選用本地食材，一方面協助本地農業拓展銷路，另一方面為有需要的社群提供免費晚餐。這種社會企業模式，讓不同背景的人攜手合作，彼此支持。",
       "questions": {
         "lv1": [
-          "城市大學專業進修學院由哪個學年開始停止招收新生？",
-          "教育局在事件中的角色是什麼？"
+          "「有飯開」兩餸飯店聘請了哪些人擔任員工？",
+          "這間餐廳為有需要的人提供了什麼幫助？"
         ],
         "lv2": [
-          "為什麼教育局需要密切留意專業進修學院的情況，而不是不管？",
-          "停收新生對正在就讀的學生有什麼影響？學院和政府應如何保障他們的利益？"
+          "為什麼聘請聽障人士和長者工作，對社會有正面的影響？",
+          "這間餐廳選用本地食材，對香港農業有什麼好處？"
         ],
         "lv3": [
-          "持續進修教育對香港社會有何重要性？如果更多持續教育機構停辦，對香港市民的終身學習會有什麼影響？",
-          "政府對私立或自負盈虧的教育機構應該有多大的監管權力？過度監管與保障不足之間，應如何取得平衡？"
+          "你認為社會企業（即以商業方式達到社會目標的機構）能否有效解決就業不平等的問題？它們有哪些優點和限制？",
+          "香港社會對聽障人士的就業支援是否足夠？政府和企業各自應承擔什麼責任？"
         ]
       }
     },
     {
-      "id": "2026-12-25-zh-2",
+      "id": "2026-12-26-zh-2",
       "lang": "zh",
-      "source": "星島日報",
-      "sourceUrl": "https://www.singtaousa.com/news/china-news/",
+      "source": "明報",
+      "sourceUrl": "https://news.mingpao.com/ins/%E7%86%B1%E9%BB%9E/section/20261226/s00024",
       "flag": "🇭🇰",
-      "date": "2026-12-25",
-      "adaptedFrom": "星島日報",
-      "title": "強烈冬季季候風席捲香港　大帽山今晨氣溫跌至1.4度創入冬新低",
-      "summary": "一股強烈冬季季候風正影響香港，為全港帶來今個冬季以來最寒冷的天氣。香港天文台今日清晨在大帽山錄得最低氣溫攝氏1.4度，市區氣溫亦下跌至約10度，新界部分地區更感嚴寒。天文台已發出強烈季候風信號，提醒市民注意風寒效應，外出時要做好保暖措施。有市民趁清晨登上大帽山，親身體驗寒冬氣息。天文台預料本港北風持續增強，周日市區最低氣溫或進一步下跌至約9度。",
+      "date": "2026-12-26",
+      "adaptedFrom": "明報",
+      "title": "寒冷天氣警告生效　香港周日市區氣溫料跌至9°C",
+      "summary": "香港天文台於2026年12月26日發出寒冷天氣警告及強烈季候風信號。天文台預測，周六（26日）市區最低氣溫約11°C，而周日（27日）更料跌至約9°C，新界及高地地區情況尤為嚴寒。天文台指，一道冷鋒已橫過廣東沿岸，導致氣溫持續下降。市民應注意保暖，外出時多穿衣物，長者及幼童更需特別小心。政府及社福機構亦呼籲市民關顧身邊有需要的鄰居，以應對嚴寒天氣帶來的健康風險。",
       "questions": {
         "lv1": [
-          "今日天文台在大帽山錄得的最低氣溫是多少攝氏度？",
-          "天文台發出了什麼天氣信號來提醒市民注意寒冷天氣？"
+          "香港天文台預測周日的市區最低氣溫是多少度？",
+          "天文台發出了哪兩個與天氣有關的警告或信號？"
         ],
         "lv2": [
-          "為什麼大帽山的氣溫通常比市區低很多？這與地理因素有什麼關係？",
-          "寒冷天氣對不同年齡層的人有什麼不同影響？我們應該怎樣保護長者和小朋友？"
+          "寒冷天氣對長者和幼童有什麼特別的健康風險？我們應該如何幫助他們？",
+          "冷鋒是什麼？它為什麼會導致氣溫急劇下降？"
         ],
         "lv3": [
-          "香港近年的冬季氣候變化愈來愈明顯。你認為這是否與全球暖化有關？為什麼極端天氣（包括酷熱和嚴寒）可能同時出現？",
-          "有人認為，學校在寒冷天氣下應提前停課以保障學生安全；但亦有人認為，香港的冬天並不嚴寒，停課並不必要。你支持哪個立場？請說明理由。"
+          "近年香港冬季氣溫的變化，與全球氣候變化有沒有關係？你認為極端天氣事件會在未來變得更頻繁嗎？",
+          "在嚴寒天氣下，社會上哪些群體最容易受到影響？政府應採取哪些措施保護他們，而這些責任是否只屬於政府？"
         ]
       }
     }
