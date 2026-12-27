@@ -1,105 +1,105 @@
 {
-  "generated": "2026-12-26T10:43:56.439027+08:00",
-  "date": "2026-12-26",
+  "generated": "2026-12-27T10:11:00.449594+08:00",
+  "date": "2026-12-27",
   "count": 4,
   "articles": [
     {
-      "id": "2026-12-26-en-1",
+      "id": "2026-12-27-en-1",
       "lang": "en",
-      "source": "South China Morning Post",
-      "sourceUrl": "https://www.scmp.com/news/china/science",
-      "flag": "🇭🇰",
-      "date": "2026-12-26",
-      "adaptedFrom": "South China Morning Post",
-      "title": "Chinese Scientists Achieve World First by Combining Over 10,000 Laser Beams",
-      "summary": "A team of researchers at a Chinese military university has made a remarkable scientific breakthrough by successfully joining together more than 10,000 laser beams into one single, powerful beam — something no one has ever done before. This achievement removes a major obstacle in building extremely powerful laser systems. Scientists around the world have been working on combining laser beams because doing so could allow them to create far stronger beams than any single laser can produce. Such powerful systems may one day be used in cutting-edge research, energy production, and advanced technology. The achievement puts China at the forefront of this important scientific field.",
+      "source": "Reuters",
+      "sourceUrl": "https://www.reuters.com/world/asia-pacific/south-korea-begin-work-nuclear-powered-submarine-seeks-us-fuel-2026-12-26/",
+      "flag": "🇬🇧",
+      "date": "2026-12-27",
+      "adaptedFrom": "Reuters",
+      "title": "South Korea Announces Plans to Build Its Own Nuclear-Powered Submarine",
+      "summary": "South Korea's President Lee Jae Myung announced on December 26 that the country will soon start building its very first nuclear-powered submarine using its own technology. This is a big step for South Korea, as nuclear submarines can travel much farther and stay underwater for longer than regular ones. The country is also in talks with the United States to get the nuclear fuel needed to power the vessel. Nuclear submarines are important for a country's national defence, and South Korea's move shows it wants to become more self-reliant in protecting itself. The announcement has drawn international attention across Asia.",
       "questions": {
         "lv1": [
-          "What did the Chinese scientists manage to do with laser beams? (中國科學家用激光做了什麼？)",
-          "How many laser beams did the scientists combine together? (科學家把多少條激光束合而為一？)"
+          "What type of submarine is South Korea planning to build? (南韓計劃建造哪種類型的潛艇？)",
+          "Who made the announcement about South Korea's submarine plans? (誰宣布了南韓的潛艇計劃？)"
         ],
         "lv2": [
-          "Why is it useful to combine many laser beams into one? Can you think of any ways this powerful laser might be used in the future? (為什麼把許多激光束合成一條會有用？你認為這種強大的激光將來可能用在哪些地方？)",
-          "Why do you think it is difficult to combine more than 10,000 laser beams? What challenges might scientists face? (你認為把超過一萬條激光束合成一條為何困難？科學家可能面臨哪些挑戰？)"
+          "Why might a nuclear-powered submarine be more useful for a country's defence than a regular submarine? (為什麼核動力潛艇對一個國家的防衛可能比普通潛艇更有用？)",
+          "Why does South Korea need to talk to the United States before it can get the nuclear fuel for its submarine? (南韓為什麼需要先與美國商討，才能獲得潛艇所需的核燃料？)"
         ],
         "lv3": [
-          "Some powerful laser technologies are developed by military universities. Do you think scientific discoveries made by military researchers should be shared freely with the public? Give reasons for your view. (部分強大的激光技術由軍事大學研發。你認為軍事研究人員的科學發現應該向公眾公開分享嗎？請說明你的理由。)",
-          "China's advances in laser technology have put rivals in the US and Europe on notice. Do you think scientific competition between countries is healthy or harmful for the world? Explain your thinking. (中國在激光技術方面的進步令美歐對手感到警惕。你認為國家之間的科學競爭對世界是有益還是有害？請解釋你的想法。)"
+          "Some people believe countries should be allowed to develop nuclear-powered military technology freely, while others think this should be strictly controlled internationally. Which view do you agree with more, and why? (有人認為各國應可自由發展核動力軍事技術，另一些人則認為應受國際嚴格管控。你較認同哪種觀點？為什麼？)",
+          "If more countries in Asia start building nuclear-powered submarines, how might this change the balance of power and sense of safety in the region? (如果亞洲更多國家開始建造核動力潛艇，這可能如何改變區內的權力格局與安全感？)"
         ]
       }
     },
     {
-      "id": "2026-12-26-en-2",
+      "id": "2026-12-27-en-2",
       "lang": "en",
-      "source": "South China Morning Post",
-      "sourceUrl": "https://www.scmp.com/topics/collections/science",
-      "flag": "🇭🇰",
-      "date": "2026-12-26",
-      "adaptedFrom": "South China Morning Post",
-      "title": "China Launches Nationwide AI Education Drive in Primary and Secondary Schools",
-      "summary": "China's Ministry of Education has announced a large-scale plan to teach students about artificial intelligence (AI) in schools across the country. The goal is to improve AI literacy among primary and secondary school pupils so they are better prepared for what officials call the 'intelligent era' — a future where AI plays a central role in everyday life and work. The government wants students to understand not just how to use AI tools, but also how AI systems function and what their impact on society might be. This national campaign is one of the biggest education policy moves China has made in the technology field.",
+      "source": "Reuters / Khaleej Times",
+      "sourceUrl": "https://www.reuters.com/technology/dubai-completes-first-electric-flying-taxi-test-flight-airport-marina-2026-12-27/",
+      "flag": "🇬🇧",
+      "date": "2026-12-27",
+      "adaptedFrom": "Reuters / Khaleej Times",
+      "title": "Dubai's Electric Flying Taxi Completes Historic First Test Flight",
+      "summary": "Dubai has reached an exciting milestone in transport history. On December 27, the city's crown prince announced that an electric flying taxi had successfully completed its first ever test flight, travelling from Dubai International Airport all the way to Dubai Marina. Electric flying taxis use electricity instead of petrol, so they produce far less air pollution than regular aircraft. They could one day replace some car journeys in busy cities, reducing traffic on the ground and cutting carbon emissions. This test flight is seen as a major step forward for the future of urban transport around the world, including in Asia.",
       "questions": {
         "lv1": [
-          "What subject is China planning to teach more of in its schools? (中國計劃在學校多教什麼科目？)",
-          "Which government department announced the AI education plan? (哪個政府部門宣布了人工智能教育計劃？)"
+          "Where did Dubai's electric flying taxi fly from and to on its first test? (杜拜電動飛行的士首次測試是從哪裏飛到哪裏的？)",
+          "What type of energy does an electric flying taxi use instead of petrol? (電動飛行的士用什麼能源代替燃油？)"
         ],
         "lv2": [
-          "Why do you think the Chinese government wants students to learn about AI from a young age? (你認為中國政府為何希望學生從小學習人工智能？)",
-          "What is the difference between knowing how to use an AI tool and truly understanding how AI works? Why does that difference matter? (懂得使用人工智能工具和真正了解人工智能的運作原理有什麼分別？這種分別為何重要？)"
+          "How could electric flying taxis help reduce pollution in a big city like Dubai or Hong Kong? (電動飛行的士如何幫助減少像杜拜或香港這樣大城市的空氣污染？)",
+          "What challenges do you think engineers still need to solve before flying taxis can carry everyday passengers safely? (你認為工程師在飛行的士能安全載客之前，還需要解決哪些挑戰？)"
         ],
         "lv3": [
-          "Should AI be a compulsory subject in Hong Kong schools too? What benefits and risks might come from making AI education a school requirement? (香港學校是否也應該把人工智能列為必修科目？把人工智能教育列為必修有什麼好處和風險？)",
-          "Some people worry that teaching children to rely on AI tools may reduce their ability to think independently. Do you agree? How should schools balance AI learning with traditional skills? (有人擔心教孩子依賴人工智能工具可能會削弱他們獨立思考的能力。你同意嗎？學校應如何在人工智能學習和傳統技能之間取得平衡？)"
+          "Electric flying taxis could transform city transport, but they also raise concerns about noise, safety, and who can afford to use them. Do you think the benefits outweigh the risks? Explain your reasoning. (電動飛行的士或可改變城市交通，但同時引發噪音、安全及使用費用等問題。你認為其好處是否大於風險？請解釋你的理由。)",
+          "Should governments invest public money in flying taxi technology, or would that money be better spent on improving buses and trains that everyone can use? (政府是否應將公共資金投資於飛行的士技術，還是將這些資金用於改善人人可用的巴士和鐵路服務？)"
         ]
       }
     },
     {
-      "id": "2026-12-26-zh-1",
+      "id": "2026-12-27-zh-1",
       "lang": "zh",
       "source": "明報",
-      "sourceUrl": "https://news.mingpao.com/pns/%E6%B8%AF%E8%81%9E/section/20261226/s00002",
+      "sourceUrl": "https://news.mingpao.com/ins/%E7%86%B1%E9%BB%9E/section/20261227/s00024",
       "flag": "🇭🇰",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "adaptedFrom": "明報",
-      "title": "兩餸飯店聘聽障人士及長者掌廚 推動社會共融兼助弱勢就業",
-      "summary": "香港一間名為「有飯開」的兩餸飯店，特意聘請聽障人士及長者擔任員工，希望為弱勢社群提供穩定工作機會，同時實踐社會共融理念。店內有副店長身為弱聽人士，白天在店工作，晚上更投身保齡球運動訓練，展現積極向上的精神。餐廳亦選用本地食材，一方面協助本地農業拓展銷路，另一方面為有需要的社群提供免費晚餐。這種社會企業模式，讓不同背景的人攜手合作，彼此支持。",
+      "title": "AI急速發展引全球關注　英王聖誕文告：科技不能蓋過人性光輝",
+      "summary": "人工智能（AI）近年發展一日千里，成為全球討論焦點。英國國王查理斯三世在聖誕文告中提醒大眾，科技進步固然重要，但不應掩蓋人與人之間的情感與人性價值。與此同時，科技界領袖馬斯克預言，數碼超級智能最快於2027年將在各方面超越人類；OpenAI創辦人奧爾特曼則呼籲政府加強監管，確保AI技術在受控情況下發展。專家警告，若AI發展失控，可能對社會帶來深遠影響。",
       "questions": {
         "lv1": [
-          "「有飯開」兩餸飯店聘請了哪些人擔任員工？",
-          "這間餐廳為有需要的人提供了什麼幫助？"
+          "英國國王在聖誕文告中提醒人們要注意什麼？",
+          "馬斯克預測數碼超級智能何時會超越人類？"
         ],
         "lv2": [
-          "為什麼聘請聽障人士和長者工作，對社會有正面的影響？",
-          "這間餐廳選用本地食材，對香港農業有什麼好處？"
+          "為什麼有些科技界領袖認為政府應該監管AI的發展？",
+          "AI快速發展對普通人的日常生活可能帶來哪些改變？"
         ],
         "lv3": [
-          "你認為社會企業（即以商業方式達到社會目標的機構）能否有效解決就業不平等的問題？它們有哪些優點和限制？",
-          "香港社會對聽障人士的就業支援是否足夠？政府和企業各自應承擔什麼責任？"
+          "有人認為AI的發展應盡量自由，不受限制，才能推動創新；也有人認為必須嚴格監管，保障社會安全。你認同哪種立場？為什麼？",
+          "如果有一天AI的智慧真的全面超越人類，人類在社會上還有什麼獨特的價值和角色？"
         ]
       }
     },
     {
-      "id": "2026-12-26-zh-2",
+      "id": "2026-12-27-zh-2",
       "lang": "zh",
-      "source": "明報",
-      "sourceUrl": "https://news.mingpao.com/ins/%E7%86%B1%E9%BB%9E/section/20261226/s00024",
+      "source": "星島日報",
+      "sourceUrl": "https://stepaper.stheadline.com/",
       "flag": "🇭🇰",
-      "date": "2026-12-26",
-      "adaptedFrom": "明報",
-      "title": "寒冷天氣警告生效　香港周日市區氣溫料跌至9°C",
-      "summary": "香港天文台於2026年12月26日發出寒冷天氣警告及強烈季候風信號。天文台預測，周六（26日）市區最低氣溫約11°C，而周日（27日）更料跌至約9°C，新界及高地地區情況尤為嚴寒。天文台指，一道冷鋒已橫過廣東沿岸，導致氣溫持續下降。市民應注意保暖，外出時多穿衣物，長者及幼童更需特別小心。政府及社福機構亦呼籲市民關顧身邊有需要的鄰居，以應對嚴寒天氣帶來的健康風險。",
+      "date": "2026-12-27",
+      "adaptedFrom": "星島日報",
+      "title": "破邊洲「甩底」新罰則生效　聖誕首日逾550人被禁預約半年",
+      "summary": "西貢東壩的熱門景點破邊洲由聖誕節起正式實施第二階段預約制，並新增懲罰機制。凡預約後無故缺席（俗稱「甩底」）的人士，將被禁止在六個月內再次預約。漁護署指出，聖誕節首日已有約550人因甩底而遭禁止申請，佔當日預約人數約31%，但比率較以往已有所下降。當局希望藉此措施保護珍貴的自然環境，同時讓更多有誠意的市民有機會參觀。",
       "questions": {
         "lv1": [
-          "香港天文台預測周日的市區最低氣溫是多少度？",
-          "天文台發出了哪兩個與天氣有關的警告或信號？"
+          "破邊洲的預約甩底新罰則是什麼？",
+          "聖誕節首日有多少人因甩底被禁止預約？"
         ],
         "lv2": [
-          "寒冷天氣對長者和幼童有什麼特別的健康風險？我們應該如何幫助他們？",
-          "冷鋒是什麼？它為什麼會導致氣溫急劇下降？"
+          "為什麼政府要為自然景點設立預約制度，並加入懲罰機制？",
+          "如果沒有這些限制措施，大量遊客湧入會對自然環境造成什麼影響？"
         ],
         "lv3": [
-          "近年香港冬季氣溫的變化，與全球氣候變化有沒有關係？你認為極端天氣事件會在未來變得更頻繁嗎？",
-          "在嚴寒天氣下，社會上哪些群體最容易受到影響？政府應採取哪些措施保護他們，而這些責任是否只屬於政府？"
+          "有人認為收費進場比預約制更公平有效；也有人認為預約制能更好保護環境。你贊成哪種做法？為什麼？",
+          "政府在保護自然景點與讓市民自由欣賞大自然之間，應如何取得平衡？請提出你的建議。"
         ]
       }
     }

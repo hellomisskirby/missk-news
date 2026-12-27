@@ -1,0 +1,107 @@
+{
+  "generated": "2026-12-27T10:11:00.449594+08:00",
+  "date": "2026-12-27",
+  "count": 4,
+  "articles": [
+    {
+      "id": "2026-12-27-en-1",
+      "lang": "en",
+      "source": "Reuters",
+      "sourceUrl": "https://www.reuters.com/world/asia-pacific/south-korea-begin-work-nuclear-powered-submarine-seeks-us-fuel-2026-12-26/",
+      "flag": "🇬🇧",
+      "date": "2026-12-27",
+      "adaptedFrom": "Reuters",
+      "title": "South Korea Announces Plans to Build Its Own Nuclear-Powered Submarine",
+      "summary": "South Korea's President Lee Jae Myung announced on December 26 that the country will soon start building its very first nuclear-powered submarine using its own technology. This is a big step for South Korea, as nuclear submarines can travel much farther and stay underwater for longer than regular ones. The country is also in talks with the United States to get the nuclear fuel needed to power the vessel. Nuclear submarines are important for a country's national defence, and South Korea's move shows it wants to become more self-reliant in protecting itself. The announcement has drawn international attention across Asia.",
+      "questions": {
+        "lv1": [
+          "What type of submarine is South Korea planning to build? (南韓計劃建造哪種類型的潛艇？)",
+          "Who made the announcement about South Korea's submarine plans? (誰宣布了南韓的潛艇計劃？)"
+        ],
+        "lv2": [
+          "Why might a nuclear-powered submarine be more useful for a country's defence than a regular submarine? (為什麼核動力潛艇對一個國家的防衛可能比普通潛艇更有用？)",
+          "Why does South Korea need to talk to the United States before it can get the nuclear fuel for its submarine? (南韓為什麼需要先與美國商討，才能獲得潛艇所需的核燃料？)"
+        ],
+        "lv3": [
+          "Some people believe countries should be allowed to develop nuclear-powered military technology freely, while others think this should be strictly controlled internationally. Which view do you agree with more, and why? (有人認為各國應可自由發展核動力軍事技術，另一些人則認為應受國際嚴格管控。你較認同哪種觀點？為什麼？)",
+          "If more countries in Asia start building nuclear-powered submarines, how might this change the balance of power and sense of safety in the region? (如果亞洲更多國家開始建造核動力潛艇，這可能如何改變區內的權力格局與安全感？)"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-27-en-2",
+      "lang": "en",
+      "source": "Reuters / Khaleej Times",
+      "sourceUrl": "https://www.reuters.com/technology/dubai-completes-first-electric-flying-taxi-test-flight-airport-marina-2026-12-27/",
+      "flag": "🇬🇧",
+      "date": "2026-12-27",
+      "adaptedFrom": "Reuters / Khaleej Times",
+      "title": "Dubai's Electric Flying Taxi Completes Historic First Test Flight",
+      "summary": "Dubai has reached an exciting milestone in transport history. On December 27, the city's crown prince announced that an electric flying taxi had successfully completed its first ever test flight, travelling from Dubai International Airport all the way to Dubai Marina. Electric flying taxis use electricity instead of petrol, so they produce far less air pollution than regular aircraft. They could one day replace some car journeys in busy cities, reducing traffic on the ground and cutting carbon emissions. This test flight is seen as a major step forward for the future of urban transport around the world, including in Asia.",
+      "questions": {
+        "lv1": [
+          "Where did Dubai's electric flying taxi fly from and to on its first test? (杜拜電動飛行的士首次測試是從哪裏飛到哪裏的？)",
+          "What type of energy does an electric flying taxi use instead of petrol? (電動飛行的士用什麼能源代替燃油？)"
+        ],
+        "lv2": [
+          "How could electric flying taxis help reduce pollution in a big city like Dubai or Hong Kong? (電動飛行的士如何幫助減少像杜拜或香港這樣大城市的空氣污染？)",
+          "What challenges do you think engineers still need to solve before flying taxis can carry everyday passengers safely? (你認為工程師在飛行的士能安全載客之前，還需要解決哪些挑戰？)"
+        ],
+        "lv3": [
+          "Electric flying taxis could transform city transport, but they also raise concerns about noise, safety, and who can afford to use them. Do you think the benefits outweigh the risks? Explain your reasoning. (電動飛行的士或可改變城市交通，但同時引發噪音、安全及使用費用等問題。你認為其好處是否大於風險？請解釋你的理由。)",
+          "Should governments invest public money in flying taxi technology, or would that money be better spent on improving buses and trains that everyone can use? (政府是否應將公共資金投資於飛行的士技術，還是將這些資金用於改善人人可用的巴士和鐵路服務？)"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-27-zh-1",
+      "lang": "zh",
+      "source": "明報",
+      "sourceUrl": "https://news.mingpao.com/ins/%E7%86%B1%E9%BB%9E/section/20261227/s00024",
+      "flag": "🇭🇰",
+      "date": "2026-12-27",
+      "adaptedFrom": "明報",
+      "title": "AI急速發展引全球關注　英王聖誕文告：科技不能蓋過人性光輝",
+      "summary": "人工智能（AI）近年發展一日千里，成為全球討論焦點。英國國王查理斯三世在聖誕文告中提醒大眾，科技進步固然重要，但不應掩蓋人與人之間的情感與人性價值。與此同時，科技界領袖馬斯克預言，數碼超級智能最快於2027年將在各方面超越人類；OpenAI創辦人奧爾特曼則呼籲政府加強監管，確保AI技術在受控情況下發展。專家警告，若AI發展失控，可能對社會帶來深遠影響。",
+      "questions": {
+        "lv1": [
+          "英國國王在聖誕文告中提醒人們要注意什麼？",
+          "馬斯克預測數碼超級智能何時會超越人類？"
+        ],
+        "lv2": [
+          "為什麼有些科技界領袖認為政府應該監管AI的發展？",
+          "AI快速發展對普通人的日常生活可能帶來哪些改變？"
+        ],
+        "lv3": [
+          "有人認為AI的發展應盡量自由，不受限制，才能推動創新；也有人認為必須嚴格監管，保障社會安全。你認同哪種立場？為什麼？",
+          "如果有一天AI的智慧真的全面超越人類，人類在社會上還有什麼獨特的價值和角色？"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-27-zh-2",
+      "lang": "zh",
+      "source": "星島日報",
+      "sourceUrl": "https://stepaper.stheadline.com/",
+      "flag": "🇭🇰",
+      "date": "2026-12-27",
+      "adaptedFrom": "星島日報",
+      "title": "破邊洲「甩底」新罰則生效　聖誕首日逾550人被禁預約半年",
+      "summary": "西貢東壩的熱門景點破邊洲由聖誕節起正式實施第二階段預約制，並新增懲罰機制。凡預約後無故缺席（俗稱「甩底」）的人士，將被禁止在六個月內再次預約。漁護署指出，聖誕節首日已有約550人因甩底而遭禁止申請，佔當日預約人數約31%，但比率較以往已有所下降。當局希望藉此措施保護珍貴的自然環境，同時讓更多有誠意的市民有機會參觀。",
+      "questions": {
+        "lv1": [
+          "破邊洲的預約甩底新罰則是什麼？",
+          "聖誕節首日有多少人因甩底被禁止預約？"
+        ],
+        "lv2": [
+          "為什麼政府要為自然景點設立預約制度，並加入懲罰機制？",
+          "如果沒有這些限制措施，大量遊客湧入會對自然環境造成什麼影響？"
+        ],
+        "lv3": [
+          "有人認為收費進場比預約制更公平有效；也有人認為預約制能更好保護環境。你贊成哪種做法？為什麼？",
+          "政府在保護自然景點與讓市民自由欣賞大自然之間，應如何取得平衡？請提出你的建議。"
+        ]
+      }
+    }
+  ]
+}
