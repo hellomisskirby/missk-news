@@ -1,105 +1,105 @@
 {
-  "generated": "2026-12-27T10:11:00.449594+08:00",
-  "date": "2026-12-27",
+  "generated": "2026-12-28T10:36:20.282345+08:00",
+  "date": "2026-12-28",
   "count": 4,
   "articles": [
     {
-      "id": "2026-12-27-en-1",
+      "id": "2026-12-28-en-1",
+      "lang": "en",
+      "source": "South China Morning Post",
+      "sourceUrl": "https://www.scmp.com/week-asia/health-environment/article/3379189/choking-haze-deadly-floods-and-failed-talks-how-2026-pushed-asia-brink",
+      "flag": "🇭🇰",
+      "date": "2026-12-28",
+      "adaptedFrom": "South China Morning Post",
+      "title": "A Year of Floods, Haze and Missed Chances: Asia's Climate Story in 2026",
+      "summary": "The year 2026 was a difficult one for Asia's environment. Bangkok recorded its heaviest three-day rainfall ever, Tokyo experienced its longest stretch of rainy days since records began, and Indonesia's massive wildfires caused the worst smoky haze in over a decade. Scientists say these extreme weather events are signs of a worsening climate crisis. Despite these alarming warnings, world leaders failed to reach a firm agreement to cut fossil fuel use. The president of Palau, a small Pacific island nation threatened by rising seas, urged global action, saying only swift decisions can stop the damage from getting worse.",
+      "questions": {
+        "lv1": [
+          "What kind of extreme weather happened in Bangkok in 2026? (2026年，曼谷發生了什麼極端天氣？)",
+          "Which country's wildfires caused very bad haze across Asia? (哪個國家的山火令亞洲出現嚴重煙霾？)"
+        ],
+        "lv2": [
+          "Why is it a problem that world leaders could not agree on cutting fossil fuels, even after so many disasters? (為什麼世界各國領袖未能就減少使用化石燃料達成協議是一個問題？)",
+          "How might extreme rainfall and haze affect the daily lives of children living in Asia? (極端降雨和煙霾會如何影響亞洲兒童的日常生活？)"
+        ],
+        "lv3": [
+          "Some people say developing countries should not have to cut fossil fuels because they are still growing economically. Do you agree or disagree, and why? (有人認為發展中國家不應被要求減少使用化石燃料，因為它們的經濟仍在發展。你同意嗎？為什麼？)",
+          "If governments cannot agree on a global climate deal, what other approaches could communities or individuals take to protect the environment? Is individual action enough? (如果各國政府無法達成全球氣候協議，社區或個人可以採取哪些其他方法保護環境？個人行動是否足夠？)"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-28-en-2",
       "lang": "en",
       "source": "Reuters",
-      "sourceUrl": "https://www.reuters.com/world/asia-pacific/south-korea-begin-work-nuclear-powered-submarine-seeks-us-fuel-2026-12-26/",
+      "sourceUrl": "https://www.devdiscourse.com/article/international/4013446-reuters-science-news-summary",
       "flag": "🇬🇧",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "adaptedFrom": "Reuters",
-      "title": "South Korea Announces Plans to Build Its Own Nuclear-Powered Submarine",
-      "summary": "South Korea's President Lee Jae Myung announced on December 26 that the country will soon start building its very first nuclear-powered submarine using its own technology. This is a big step for South Korea, as nuclear submarines can travel much farther and stay underwater for longer than regular ones. The country is also in talks with the United States to get the nuclear fuel needed to power the vessel. Nuclear submarines are important for a country's national defence, and South Korea's move shows it wants to become more self-reliant in protecting itself. The announcement has drawn international attention across Asia.",
+      "title": "Scientists Discover the Deepest Ever Underwater Volcanic Explosion on Earth",
+      "summary": "A team of international ocean scientists has made a remarkable discovery deep beneath the Pacific Ocean. Using a remote-controlled underwater robot called Jason/Medea, the researchers explored a part of the Mariana Trench — one of the deepest valleys on the ocean floor — and found strong evidence of the most deeply located explosive volcanic eruption ever recorded on Earth. The eruption took place about 6,500 metres below the sea surface, which is roughly four miles down. The Mariana Trench is already famous for containing Challenger Deep, the lowest known point on our entire planet. This discovery helps scientists better understand how volcanoes behave in extreme underwater conditions.",
       "questions": {
         "lv1": [
-          "What type of submarine is South Korea planning to build? (南韓計劃建造哪種類型的潛艇？)",
-          "Who made the announcement about South Korea's submarine plans? (誰宣布了南韓的潛艇計劃？)"
+          "What tool did scientists use to explore the deep ocean? (科學家用什麼工具來探索深海？)",
+          "Where did scientists find signs of the deepest volcanic eruption? (科學家在哪裏發現了最深火山噴發的證據？)"
         ],
         "lv2": [
-          "Why might a nuclear-powered submarine be more useful for a country's defence than a regular submarine? (為什麼核動力潛艇對一個國家的防衛可能比普通潛艇更有用？)",
-          "Why does South Korea need to talk to the United States before it can get the nuclear fuel for its submarine? (南韓為什麼需要先與美國商討，才能獲得潛艇所需的核燃料？)"
+          "Why is it difficult for scientists to study volcanoes that are located kilometres underwater? (為什麼科學家難以研究位於深海數公里以下的火山？)",
+          "How might discovering a volcanic eruption at such extreme depth help us learn more about the Earth? (在如此極端深度發現火山噴發，可以如何幫助我們更深入了解地球？)"
         ],
         "lv3": [
-          "Some people believe countries should be allowed to develop nuclear-powered military technology freely, while others think this should be strictly controlled internationally. Which view do you agree with more, and why? (有人認為各國應可自由發展核動力軍事技術，另一些人則認為應受國際嚴格管控。你較認同哪種觀點？為什麼？)",
-          "If more countries in Asia start building nuclear-powered submarines, how might this change the balance of power and sense of safety in the region? (如果亞洲更多國家開始建造核動力潛艇，這可能如何改變區內的權力格局與安全感？)"
+          "Ocean exploration is very expensive and difficult. Should governments and scientists prioritise exploring the deep sea over exploring outer space? Give reasons for your view. (海洋探索非常昂貴且困難。政府和科學家應該優先探索深海，還是外太空？請給出你的理由。)",
+          "Many deep-sea creatures live near underwater volcanoes. If we drill or explore these areas more intensively, could this harm those ecosystems? How should scientists balance discovery with protection? (許多深海生物生活在海底火山附近。如果我們更頻繁地鑽探或探索這些區域，可能會對那些生態系統造成破壞嗎？科學家應如何在探索與保護之間取得平衡？)"
         ]
       }
     },
     {
-      "id": "2026-12-27-en-2",
-      "lang": "en",
-      "source": "Reuters / Khaleej Times",
-      "sourceUrl": "https://www.reuters.com/technology/dubai-completes-first-electric-flying-taxi-test-flight-airport-marina-2026-12-27/",
-      "flag": "🇬🇧",
-      "date": "2026-12-27",
-      "adaptedFrom": "Reuters / Khaleej Times",
-      "title": "Dubai's Electric Flying Taxi Completes Historic First Test Flight",
-      "summary": "Dubai has reached an exciting milestone in transport history. On December 27, the city's crown prince announced that an electric flying taxi had successfully completed its first ever test flight, travelling from Dubai International Airport all the way to Dubai Marina. Electric flying taxis use electricity instead of petrol, so they produce far less air pollution than regular aircraft. They could one day replace some car journeys in busy cities, reducing traffic on the ground and cutting carbon emissions. This test flight is seen as a major step forward for the future of urban transport around the world, including in Asia.",
-      "questions": {
-        "lv1": [
-          "Where did Dubai's electric flying taxi fly from and to on its first test? (杜拜電動飛行的士首次測試是從哪裏飛到哪裏的？)",
-          "What type of energy does an electric flying taxi use instead of petrol? (電動飛行的士用什麼能源代替燃油？)"
-        ],
-        "lv2": [
-          "How could electric flying taxis help reduce pollution in a big city like Dubai or Hong Kong? (電動飛行的士如何幫助減少像杜拜或香港這樣大城市的空氣污染？)",
-          "What challenges do you think engineers still need to solve before flying taxis can carry everyday passengers safely? (你認為工程師在飛行的士能安全載客之前，還需要解決哪些挑戰？)"
-        ],
-        "lv3": [
-          "Electric flying taxis could transform city transport, but they also raise concerns about noise, safety, and who can afford to use them. Do you think the benefits outweigh the risks? Explain your reasoning. (電動飛行的士或可改變城市交通，但同時引發噪音、安全及使用費用等問題。你認為其好處是否大於風險？請解釋你的理由。)",
-          "Should governments invest public money in flying taxi technology, or would that money be better spent on improving buses and trains that everyone can use? (政府是否應將公共資金投資於飛行的士技術，還是將這些資金用於改善人人可用的巴士和鐵路服務？)"
-        ]
-      }
-    },
-    {
-      "id": "2026-12-27-zh-1",
+      "id": "2026-12-28-zh-1",
       "lang": "zh",
       "source": "明報",
-      "sourceUrl": "https://news.mingpao.com/ins/%E7%86%B1%E9%BB%9E/section/20261227/s00024",
+      "sourceUrl": "http://news.mingpao.com/20130611/mra.htm",
       "flag": "🇭🇰",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "adaptedFrom": "明報",
-      "title": "AI急速發展引全球關注　英王聖誕文告：科技不能蓋過人性光輝",
-      "summary": "人工智能（AI）近年發展一日千里，成為全球討論焦點。英國國王查理斯三世在聖誕文告中提醒大眾，科技進步固然重要，但不應掩蓋人與人之間的情感與人性價值。與此同時，科技界領袖馬斯克預言，數碼超級智能最快於2027年將在各方面超越人類；OpenAI創辦人奧爾特曼則呼籲政府加強監管，確保AI技術在受控情況下發展。專家警告，若AI發展失控，可能對社會帶來深遠影響。",
+      "title": "中介偽造大學錄取通知書　港大學促院校直接到內地招生",
+      "summary": "香港有大學揭發，部分教育中介機構在社交平台上向內地學生宣傳，聲稱可協助報讀本港大學，更有中介偽造大學錄取通知書。消費者委員會指出，自2023年起至今年11月，累計接獲逾70宗相關投訴，涉款達數百萬元。香港城市大學表明，凡由中介代為提交的入學申請，一概取消資格。有學者建議各大院校親身前往內地及海外巡迴招生，以減少學生受騙的機會，保障學生利益。",
       "questions": {
         "lv1": [
-          "英國國王在聖誕文告中提醒人們要注意什麼？",
-          "馬斯克預測數碼超級智能何時會超越人類？"
+          "部分中介機構偽造了什麼文件來欺騙學生？",
+          "香港城市大學對中介代交申請的學生有什麼規定？"
         ],
         "lv2": [
-          "為什麼有些科技界領袖認為政府應該監管AI的發展？",
-          "AI快速發展對普通人的日常生活可能帶來哪些改變？"
+          "為什麼內地學生容易受到虛假教育中介的欺騙？有什麼方法可以保護自己？",
+          "消費者委員會接獲大量投訴，說明了什麼社會問題？政府或學校應如何跟進？"
         ],
         "lv3": [
-          "有人認為AI的發展應盡量自由，不受限制，才能推動創新；也有人認為必須嚴格監管，保障社會安全。你認同哪種立場？為什麼？",
-          "如果有一天AI的智慧真的全面超越人類，人類在社會上還有什麼獨特的價值和角色？"
+          "有人認為大學應全面禁止中介協助招生，但也有人認為中介能幫助偏遠地區學生獲取資訊。你認為應如何規管教育中介行業？",
+          "若一名學生付了大筆金錢給中介卻被騙，責任應由誰承擔——學生本人、中介，還是大學？請從不同角度分析。"
         ]
       }
     },
     {
-      "id": "2026-12-27-zh-2",
+      "id": "2026-12-28-zh-2",
       "lang": "zh",
       "source": "星島日報",
-      "sourceUrl": "https://stepaper.stheadline.com/",
+      "sourceUrl": "https://www.singtaousa.com/news/china-news/",
       "flag": "🇭🇰",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "adaptedFrom": "星島日報",
-      "title": "破邊洲「甩底」新罰則生效　聖誕首日逾550人被禁預約半年",
-      "summary": "西貢東壩的熱門景點破邊洲由聖誕節起正式實施第二階段預約制，並新增懲罰機制。凡預約後無故缺席（俗稱「甩底」）的人士，將被禁止在六個月內再次預約。漁護署指出，聖誕節首日已有約550人因甩底而遭禁止申請，佔當日預約人數約31%，但比率較以往已有所下降。當局希望藉此措施保護珍貴的自然環境，同時讓更多有誠意的市民有機會參觀。",
+      "title": "京滬高鐵今起開行一站直達列車　全程只需約四小時",
+      "summary": "北京至上海高速鐵路今日起首次開行一站直達列車，全程行駛時間約四小時零八分鐘，比以往的停站班次大幅縮短。這項新服務標誌著內地高鐵網絡不斷優化，為旅客帶來更便捷的出行選擇。京滬高鐵是中國最繁忙的高鐵線路之一，連接首都北京與經濟重鎮上海，全長約1,318公里。新班次的推出，預計將吸引更多旅客選擇高鐵代替飛機出行，同時有助減少交通碳排放。",
       "questions": {
         "lv1": [
-          "破邊洲的預約甩底新罰則是什麼？",
-          "聖誕節首日有多少人因甩底被禁止預約？"
+          "京滬高鐵新直達列車需要多長時間完成全程？",
+          "京滬高鐵連接哪兩個城市？"
         ],
         "lv2": [
-          "為什麼政府要為自然景點設立預約制度，並加入懲罰機制？",
-          "如果沒有這些限制措施，大量遊客湧入會對自然環境造成什麼影響？"
+          "高鐵直達服務比停站班次快很多，這對旅客和環境分別有什麼好處？",
+          "為什麼政府要不斷改善高鐵服務？這與中國的發展目標有什麼關係？"
         ],
         "lv3": [
-          "有人認為收費進場比預約制更公平有效；也有人認為預約制能更好保護環境。你贊成哪種做法？為什麼？",
-          "政府在保護自然景點與讓市民自由欣賞大自然之間，應如何取得平衡？請提出你的建議。"
+          "有意見認為，高鐵發展會令航空公司損失大量乘客，影響就業。你認為發展高鐵對整體社會是利多於弊，還是弊多於利？",
+          "高鐵雖然比飛機環保，但建設鐵路本身也會消耗大量資源和土地。你認為在評估一項交通基礎設施時，應優先考慮哪些因素？"
         ]
       }
     }
