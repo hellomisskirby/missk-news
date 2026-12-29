@@ -1,0 +1,107 @@
+{
+  "generated": "2026-12-29T12:32:09.791627+08:00",
+  "date": "2026-12-29",
+  "count": 4,
+  "articles": [
+    {
+      "id": "2026-12-29-en-1",
+      "lang": "en",
+      "source": "Mongabay",
+      "sourceUrl": "https://news.mongabay.com/2026/12/from-ex-poachers-to-fishers-local-communities-led-southeast-asias-conservation-wins-in-2026",
+      "flag": "🌏",
+      "date": "2026-12-29",
+      "adaptedFrom": "Mongabay",
+      "title": "Sea Animals Making a Comeback Thanks to Local Communities in Southeast Asia",
+      "summary": "In Southeast Asia, local fishing communities have been doing important work to protect ocean animals in 2026. In one area, groups partnered with scientists to replant seagrass — a key food for dugongs — and placed protective cages around surviving meadows. As a result, the dugong population grew from just 10 individuals in 2025 to around 33 by early 2026, including several mothers with babies. In Indonesia, communities in four provinces set up turtle hatcheries that released nearly 4,000 baby turtles and created traditional ocean protected zones. At least seven marine species have benefited, including sea turtles, dugongs, and thresher sharks.",
+      "questions": {
+        "lv1": [
+          "What sea animal's population grew from 10 to 33 in Southeast Asia in 2026? (2026年東南亞哪種海洋動物的數量從10條增加到33條？)",
+          "Name one way local communities helped protect the ocean in Indonesia. (說出一個印尼社區幫助保護海洋的方法。)"
+        ],
+        "lv2": [
+          "Why do you think replanting seagrass was important for helping dugongs survive? (你認為為什麼重新種植海草對幫助儒艮存活很重要？)",
+          "How might traditional community rules, like seasonal fishing closures, help sea animals recover better than government laws alone? (傳統社區規則，例如定期禁漁，如何比單靠政府法律更有效地幫助海洋動物復原？)"
+        ],
+        "lv3": [
+          "Some of the conservation workers in this story were once poachers. Do you think people who have harmed the environment in the past should be trusted to protect it? Why or why not? (故事中部分保育工作者曾是偷獵者。你認為過去曾破壞環境的人，應該被信任去保護環境嗎？為什麼？)",
+          "Should local communities or national governments have more decision-making power over how the ocean is protected? Consider the benefits and risks of each approach. (地方社區還是中央政府應該在海洋保護決策上擁有更大權力？請考慮兩種方式各自的好處和風險。)"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-29-en-2",
+      "lang": "en",
+      "source": "Reuters",
+      "sourceUrl": "https://technode.global/2026/12/28/china-submits-draft-ai-law-to-lawmakers-for-first-review/",
+      "flag": "🇨🇳",
+      "date": "2026-12-29",
+      "adaptedFrom": "Reuters",
+      "title": "China Takes a Big Step: Lawmakers Begin Reviewing the Country's First AI Law",
+      "summary": "China has taken an important step in controlling artificial intelligence (AI) by sending a brand-new draft AI law to its top lawmakers for a first review on 28 December 2026. This would be China's first ever comprehensive law focused entirely on AI. The law aims to set clear rules about how AI can be developed and used safely across the country. At the same time, the United States also introduced new restrictions on AI chip exports to China, meaning competition between the two countries in advanced technology is heating up fast. These events show that both governments believe AI is now powerful enough to need official rules.",
+      "questions": {
+        "lv1": [
+          "Which country sent a new AI law for lawmakers to review in December 2026? (哪個國家於2026年12月將新的人工智能法律草案提交立法機關審議？)",
+          "Why do governments want to make laws about artificial intelligence? (為什麼政府要為人工智能制定法律？)"
+        ],
+        "lv2": [
+          "Why might having a law about AI help protect ordinary people, including students like you? (制定人工智能法律為什麼可能有助於保護普通市民，包括像你這樣的學生？)",
+          "Why do you think the United States and China are both rushing to set rules about AI technology at the same time? (你認為為什麼美國和中國同時急於為人工智能技術制定規則？)"
+        ],
+        "lv3": [
+          "Should AI companies be allowed to develop new technology first and have rules made later, or should strict laws be in place before new AI is released? Discuss the advantages and disadvantages of each approach. (人工智能公司應該先開發新技術、之後才制定規則，還是應該在新人工智能發布前先制定嚴格法律？討論兩種做法的優缺點。)",
+          "If China and the US have very different AI laws, what challenges could this create for international businesses, researchers, and students who want to use AI tools? (如果中國和美國的人工智能法律差異很大，對於希望使用人工智能工具的國際企業、研究人員和學生，可能會帶來什麼挑戰？)"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-29-zh-1",
+      "lang": "zh",
+      "source": "明報",
+      "sourceUrl": "https://news.mingpao.com/pns/%E6%B8%AF%E8%81%9E/article/20261229/s00002/1798473725729/%E7%81%A3%E5%8D%80%E6%89%8B%E8%A8%98-ai%E6%94%BF%E5%8B%99-%E6%96%87-%E5%B0%9A%E6%9D%B1%E7%BE%8E",
+      "flag": "🇭🇰",
+      "date": "2026-12-29",
+      "adaptedFrom": "明報",
+      "title": "人工智能能幫政府辦事？香港學者：技術再好也需要人來決策",
+      "summary": "香港中文大學一位教授指出，特區政府雖然引入人工智能（AI）系統處理市民投訴，例如樓宇滲水問題，但AI只能整理和轉發資訊，真正解決問題仍需要前線公務員親身處理。他提出三個條件：公務員須保持獨立判斷、各部門要加強協作，以及前線人員需要真正回應市民需求。政府正研究以AI協助處理1823熱線投訴，但學者提醒，好的技術未必等於好的公共服務，制度設計同樣重要。",
+      "questions": {
+        "lv1": [
+          "這篇文章提到政府考慮用AI幫忙處理哪個投訴熱線？",
+          "教授認為，AI能否獨自解決市民的樓宇滲水問題？"
+        ],
+        "lv2": [
+          "為什麼教授認為，就算AI技術再先進，公務員也要保持獨立判斷？",
+          "政府使用AI系統處理市民投訴，對市民有什麼好處和潛在問題？"
+        ],
+        "lv3": [
+          "你認為政府在引入AI技術時，應該優先考慮效率還是問責性？請從不同角度分析。",
+          "如果政府的AI系統出現錯誤，將投訴分錯部門，應該由誰負責？人、AI還是系統設計者？"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-29-zh-2",
+      "lang": "zh",
+      "source": "星島日報",
+      "sourceUrl": "https://www.singtaousa.com/news/china-news/",
+      "flag": "🇭🇰",
+      "date": "2026-12-29",
+      "adaptedFrom": "星島日報",
+      "title": "冷鋒急襲香港！大帽山氣溫跌至1.4度 市區僅約10度",
+      "summary": "一股強冷鋒於2026年12月29日吹襲香港，令本港氣溫大幅下跌。香港天文台在大帽山錄得今年入冬以來最低氣溫攝氏1.4度，市區氣溫亦降至約10度。不少市民一大早登山，親身體驗寒冷天氣。寒冷天氣對長者和小朋友的健康影響較大，市民應注意保暖、多穿衣物，並留意天文台的天氣預報，以防禦寒潮帶來的健康風險。",
+      "questions": {
+        "lv1": [
+          "今日香港大帽山錄得的最低氣溫是多少度？",
+          "寒冷天氣對哪些人的健康影響最大？"
+        ],
+        "lv2": [
+          "為什麼冬天登山比夏天更危險？市民應該注意哪些安全事項？",
+          "香港的冬天氣溫為何有時會急速下降？什麼天氣系統會造成這種情況？"
+        ],
+        "lv3": [
+          "有人認為香港的冬天愈來愈短、愈來愈暖，這與全球暖化有關。你認同嗎？這對香港的生活和環境有什麼長遠影響？",
+          "政府和社區應如何幫助在寒冷天氣中最脆弱的市民，例如露宿者和獨居長者？請提出具體建議。"
+        ]
+      }
+    }
+  ]
+}
