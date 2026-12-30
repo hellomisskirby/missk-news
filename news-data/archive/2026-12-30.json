@@ -1,0 +1,107 @@
+{
+  "generated": "2026-12-30T11:12:35.713700+08:00",
+  "date": "2026-12-30",
+  "count": 4,
+  "articles": [
+    {
+      "id": "2026-12-30-en-1",
+      "lang": "en",
+      "source": "Reuters",
+      "sourceUrl": "https://www.reuters.com/technology/asia-shares-stumble-dollar-steady-ahead-fed-minutes-2026-12-30/",
+      "flag": "🇬🇧",
+      "date": "2026-12-30",
+      "adaptedFrom": "Reuters",
+      "title": "Wave of AI-Powered Cyberattacks Rattles Asia's Tech World",
+      "summary": "Hackers around the world have been using powerful artificial intelligence tools to attack companies and governments at an alarming speed. In Asia, more than 50 payment companies in China were hit over Christmas week, while breaches in Singapore, South Korea, Japan and Australia exposed millions of people's personal data. Experts say AI tools can help attackers find weaknesses in computer systems far faster than before — what used to take days or weeks may now take just a few hours. The wave of attacks has made governments and businesses across the Asia-Pacific region worried about how to keep digital information safe as the new year approaches.",
+      "questions": {
+        "lv1": [
+          "What kind of tool are hackers using to attack companies more quickly? (黑客用甚麼工具更快速地攻擊公司？)",
+          "Which region of the world was hit hardest by cyberattacks over Christmas week? (哪個地區在聖誕週受到最嚴重的網絡攻擊？)"
+        ],
+        "lv2": [
+          "Why do you think AI tools make cyberattacks more dangerous than older hacking methods? (你認為人工智能工具為何令網絡攻擊比以往更危險？)",
+          "How might a cyberattack on a payment company affect ordinary people's daily lives? (支付公司遭受網絡攻擊，可能如何影響普通市民的日常生活？)"
+        ],
+        "lv3": [
+          "Should governments around the world create a shared set of rules to control how AI is used in cybersecurity? What are the challenges of doing so? (世界各國政府是否應制定共同規則，管控人工智能在網絡安全中的應用？當中有哪些挑戰？)",
+          "Some argue that the same AI tools that help hackers also help defenders. Does developing more powerful AI make the world safer or more dangerous overall? (有人認為，幫助黑客的人工智能工具同樣可以幫助防衛者。開發更強大的人工智能，整體而言是令世界更安全還是更危險？)"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-30-zh-1",
+      "lang": "zh",
+      "source": "明報",
+      "sourceUrl": "https://news.mingpao.com/ins/%E5%8D%B3%E6%99%82%E6%96%B0%E8%81%9E/main",
+      "flag": "🇭🇰",
+      "date": "2026-12-30",
+      "adaptedFrom": "明報",
+      "title": "香港今起推「社區藥物名冊」　涵151種藥物　費用最低每周2元",
+      "summary": "香港政府今日（12月30日）正式推出「社區藥物名冊」，共收錄151種藥物，涵蓋慢性病患者常用的基本藥物。市民登記加入「社區藥房計劃」後，可到指定社區藥房配藥，費用最低只需每周2元，大大減輕病人的醫藥開支。當局希望藉此計劃分流公立醫院的配藥服務壓力，同時讓更多有需要的市民能以更方便、更實惠的方式獲取藥物，改善整體醫療服務質素。",
+      "questions": {
+        "lv1": [
+          "「社區藥物名冊」今天涵蓋多少種藥物？",
+          "市民使用社區藥物名冊，費用最低每周需付多少錢？"
+        ],
+        "lv2": [
+          "為什麼政府推出這項計劃有助紓緩公立醫院的壓力？",
+          "並非所有市民都知道這項新計劃。你認為政府應如何向市民宣傳，才能讓更多人受惠？"
+        ],
+        "lv3": [
+          "有意見認為，政府補貼藥費雖能幫助基層市民，但長遠或增加公共財政負擔。你認為這項計劃的利弊各是什麼？",
+          "若社區藥房的數量不足或地點不便，部分市民仍難以受惠。你認為應如何完善這項計劃，確保公平惠及各區居民？"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-30-en-2",
+      "lang": "en",
+      "source": "Reuters",
+      "sourceUrl": "https://www.reuters.com/world/asia-pacific/asia-pacific-ends-2026-high-cyber-alert-after-string-breaches-2026-12-27/",
+      "flag": "🇬🇧",
+      "date": "2026-12-30",
+      "adaptedFrom": "Reuters",
+      "title": "Singapore Hospital Data Breach Exposes Records of 1.1 Million People",
+      "summary": "A major data breach at Singapore's NHG Health and its technology partner Synapxe has put the personal information of around 1.1 million people at risk. The attack happened on 24 December, when someone gained unauthorised access to an internal computer system. Singapore's health minister said artificial intelligence may have played a role in the breach, though this has not yet been fully confirmed. The incident is part of a wider pattern of cyberattacks striking hospitals, banks and government agencies across Asia at the end of 2026, raising serious questions about how well organisations protect the sensitive data they hold.",
+      "questions": {
+        "lv1": [
+          "How many people had their personal data exposed in the Singapore hospital breach? (新加坡醫院資料外洩事件中，有多少人的個人資料受影響？)",
+          "On what date did the Singapore NHG Health data breach take place? (新加坡NHG Health的資料外洩事件發生在哪一天？)"
+        ],
+        "lv2": [
+          "Why is it especially serious when a hospital's computer system is hacked, compared to other types of organisations? (與其他機構相比，為什麼醫院電腦系統遭黑客入侵特別嚴重？)",
+          "What steps do you think hospitals should take to better protect patients' personal data? (你認為醫院應採取哪些措施，更妥善地保護病人的個人資料？)"
+        ],
+        "lv3": [
+          "After a data breach, should organisations be legally required to tell affected people immediately? What are the advantages and disadvantages of doing so? (資料外洩後，機構是否應被法律要求立即通知受影響的人士？這樣做有哪些優缺點？)",
+          "As hospitals collect more and more digital data to improve care, does this make patients more vulnerable to privacy risks? How should society balance better healthcare with data protection? (隨著醫院收集越來越多數字資料以改善護理，病人的私隱風險是否隨之增加？社會應如何在提升醫療質素與保護資料之間取得平衡？)"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-30-zh-2",
+      "lang": "zh",
+      "source": "明報",
+      "sourceUrl": "https://news.mingpao.com/pns/%E6%B8%AF%E8%81%9E/section/20261230/s00002",
+      "flag": "🇭🇰",
+      "date": "2026-12-30",
+      "adaptedFrom": "明報",
+      "title": "明德醫院伺服器遭黑客入侵　逾1,100人資料外洩　衛生署限四周交報告",
+      "summary": "香港明德國際醫院於本月27日（星期日）懷疑遭黑客入侵伺服器，導致超過1,100名病人的個人資料外洩。衛生署獲悉事件後，已要求院方在四周內提交詳細調查報告，說明事件經過及補救措施。事件引發社會關注香港私家醫院的網絡保安水平。與此同時，政府亦正研究修訂《私隱條例》，擬規定機構在察覺資料外洩後須於48小時內通報，以加強對市民個人資料的保障。",
+      "questions": {
+        "lv1": [
+          "今次明德醫院資料外洩事件，大約涉及多少名病人的資料？",
+          "衛生署要求明德醫院在多少周內提交調查報告？"
+        ],
+        "lv2": [
+          "為什麼醫療機構的病人資料外洩，比一般商業機構的資料外洩更令人擔憂？",
+          "若政府規定機構須在48小時內通報資料外洩，你認為這對機構和市民各有什麼影響？"
+        ],
+        "lv3": [
+          "有意見認為，強制通報機制雖可保障市民，但可能令機構面臨更大法律風險而傾向隱瞞。你認為應如何設計通報制度才最為合理？",
+          "香港近期多間機構相繼發生資料外洩事件。你認為這反映了什麼社會問題？政府、機構和市民各應承擔怎樣的責任？"
+        ]
+      }
+    }
+  ]
+}
