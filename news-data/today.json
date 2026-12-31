@@ -1,105 +1,105 @@
 {
-  "generated": "2026-12-30T11:12:35.713700+08:00",
-  "date": "2026-12-30",
+  "generated": "2026-12-31T11:19:56.733873+08:00",
+  "date": "2026-12-31",
   "count": 4,
   "articles": [
     {
-      "id": "2026-12-30-en-1",
+      "id": "2026-12-31-en-1",
       "lang": "en",
       "source": "Reuters",
-      "sourceUrl": "https://www.reuters.com/technology/asia-shares-stumble-dollar-steady-ahead-fed-minutes-2026-12-30/",
+      "sourceUrl": "https://www.devdiscourse.com/article/international/4027100-reuters-science-news-summary",
       "flag": "🇬🇧",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "adaptedFrom": "Reuters",
-      "title": "Wave of AI-Powered Cyberattacks Rattles Asia's Tech World",
-      "summary": "Hackers around the world have been using powerful artificial intelligence tools to attack companies and governments at an alarming speed. In Asia, more than 50 payment companies in China were hit over Christmas week, while breaches in Singapore, South Korea, Japan and Australia exposed millions of people's personal data. Experts say AI tools can help attackers find weaknesses in computer systems far faster than before — what used to take days or weeks may now take just a few hours. The wave of attacks has made governments and businesses across the Asia-Pacific region worried about how to keep digital information safe as the new year approaches.",
+      "title": "China Sets New Record with 99 Space Launches in 2026",
+      "summary": "China had its busiest year ever in space in 2026, completing a record 99 rocket launches. Around two-thirds of these were carried out by private companies, showing how fast China's commercial space industry is growing. Among the most exciting missions were the Shenzhou-23 and Shenzhou-24 flights, which brought astronauts — including Pakistani pilot Zeeshan Ali — to China's Tiangong space station. Meanwhile, US company SpaceX applied for permission to build a new satellite network called Lunarlink, which would place 605 satellites near the Moon to help future astronauts communicate from the lunar surface.",
       "questions": {
         "lv1": [
-          "What kind of tool are hackers using to attack companies more quickly? (黑客用甚麼工具更快速地攻擊公司？)",
-          "Which region of the world was hit hardest by cyberattacks over Christmas week? (哪個地區在聖誕週受到最嚴重的網絡攻擊？)"
+          "How many space launches did China complete in 2026? (中國在2026年共完成了多少次太空發射？)",
+          "What is the name of China's space station that astronauts visited? (太空人到訪的中國太空站叫什麼名字？)"
         ],
         "lv2": [
-          "Why do you think AI tools make cyberattacks more dangerous than older hacking methods? (你認為人工智能工具為何令網絡攻擊比以往更危險？)",
-          "How might a cyberattack on a payment company affect ordinary people's daily lives? (支付公司遭受網絡攻擊，可能如何影響普通市民的日常生活？)"
+          "Why is it significant that two-thirds of China's space launches were done by private companies? (為什麼中國三分之二的太空發射由私人企業完成是一件重要的事？)",
+          "What is the purpose of SpaceX's planned Lunarlink satellite network, and why might humans need it near the Moon? (SpaceX計劃建設的Lunarlink衛星網絡有什麼用途，為什麼人類在月球附近需要它？)"
         ],
         "lv3": [
-          "Should governments around the world create a shared set of rules to control how AI is used in cybersecurity? What are the challenges of doing so? (世界各國政府是否應制定共同規則，管控人工智能在網絡安全中的應用？當中有哪些挑戰？)",
-          "Some argue that the same AI tools that help hackers also help defenders. Does developing more powerful AI make the world safer or more dangerous overall? (有人認為，幫助黑客的人工智能工具同樣可以幫助防衛者。開發更強大的人工智能，整體而言是令世界更安全還是更危險？)"
+          "Both China and the United States are racing to send humans back to the Moon. Do you think space exploration is worth the huge cost and risk? Who should lead it — governments or private companies? (中美兩國正競相將人類送回月球。你認為太空探索值得付出巨大的金錢和風險嗎？應由政府還是私人企業主導？)",
+          "As more countries and companies launch rockets into space, there is growing concern about space debris and pollution. Should there be international rules to control how many launches are allowed? (隨著越來越多國家和企業發射火箭，太空垃圾和污染問題日益嚴重。應否制定國際規則，限制發射次數？)"
         ]
       }
     },
     {
-      "id": "2026-12-30-zh-1",
+      "id": "2026-12-31-en-2",
+      "lang": "en",
+      "source": "Mongabay",
+      "sourceUrl": "https://news.mongabay.com/2026/12/environmental-crises-gripped-southeast-asias-air-water-and-wildlife-in-2026",
+      "flag": "🇬🇧",
+      "date": "2026-12-31",
+      "adaptedFrom": "Mongabay",
+      "title": "Rare Animals Rediscovered in Southeast Asia as Environment Faces Tough Year",
+      "summary": "2026 was a challenging year for nature in Southeast Asia, with serious problems affecting air quality, water and wildlife. However, scientists also celebrated some hopeful discoveries. Researchers found several species never known to science before, including a new horned dragon lizard in Thailand and a new songbird in Indonesia. A parrot called the blue-fronted lorikeet was spotted on Indonesia's Buru Island for the first time in 12 years. In the Philippines, a rare pigeon — feared to be extinct — was photographed alive for the first time in 20 years. In Cambodia, six new Irrawaddy dolphin calves were born, bringing the total Mekong River population to 118.",
+      "questions": {
+        "lv1": [
+          "Name one rare animal that was rediscovered in Southeast Asia in 2026. (說出一種在2026年於東南亞被重新發現的珍稀動物。)",
+          "In which country were new Irrawaddy dolphin calves born? (新生的伊洛瓦底江海豚在哪個國家出生？)"
+        ],
+        "lv2": [
+          "Why is it exciting for scientists when a species that was feared extinct is found alive again? (當一種被認為已滅絕的物種被重新發現時，為什麼科學家會感到興奮？)",
+          "Even though rare animals were rediscovered, the article says 2026 was still a difficult year for nature in Southeast Asia. How can both good and bad news exist at the same time for the environment? (雖然有珍稀動物被重新發現，文章卻指2026年對東南亞自然環境而言仍是艱難的一年。為什麼環境方面可以同時出現好消息和壞消息？)"
+        ],
+        "lv3": [
+          "Conservation efforts helped bring back some species from the brink of extinction. Should governments spend more money on protecting wildlife, even if it means less money for schools or hospitals? (保育工作幫助部分物種免於滅絕。政府是否應該增加保育野生動物的資金，即使這意味著教育或醫療的資金會減少？)",
+          "Many new species are being discovered at the same time as other species are dying out. What does this tell us about how much we still do not know about our planet, and what responsibilities does this give humans? (許多新物種正被發現，同時其他物種卻正在消失。這告訴我們對地球的認識有多不足，人類又因此負有什麼責任？)"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-31-zh-1",
       "lang": "zh",
       "source": "明報",
       "sourceUrl": "https://news.mingpao.com/ins/%E5%8D%B3%E6%99%82%E6%96%B0%E8%81%9E/main",
       "flag": "🇭🇰",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "adaptedFrom": "明報",
-      "title": "香港今起推「社區藥物名冊」　涵151種藥物　費用最低每周2元",
-      "summary": "香港政府今日（12月30日）正式推出「社區藥物名冊」，共收錄151種藥物，涵蓋慢性病患者常用的基本藥物。市民登記加入「社區藥房計劃」後，可到指定社區藥房配藥，費用最低只需每周2元，大大減輕病人的醫藥開支。當局希望藉此計劃分流公立醫院的配藥服務壓力，同時讓更多有需要的市民能以更方便、更實惠的方式獲取藥物，改善整體醫療服務質素。",
+      "title": "北都洪水橋大學城截標　嶺大、中大、教大、都大均有申請",
+      "summary": "香港北部都會區洪水橋「大學城」發展計劃今日（31日）截止接受申請。政府共推出三幅校園用地，供大學申請興建新校舍。嶺南大學、香港中文大學、香港教育大學及都會大學均已確認提交申請，反映各院校對拓展北部都會區的興趣濃厚。北部都會區是香港重要的長遠發展藍圖，大學城的落成將有助帶動區內人口增長及產業發展，為未來的年輕一代提供更多升學選擇。",
       "questions": {
         "lv1": [
-          "「社區藥物名冊」今天涵蓋多少種藥物？",
-          "市民使用社區藥物名冊，費用最低每周需付多少錢？"
+          "今次洪水橋大學城計劃共推出多少幅校園用地供申請？",
+          "哪幾間大學確認已提交申請？"
         ],
         "lv2": [
-          "為什麼政府推出這項計劃有助紓緩公立醫院的壓力？",
-          "並非所有市民都知道這項新計劃。你認為政府應如何向市民宣傳，才能讓更多人受惠？"
+          "為什麼政府希望在北部都會區興建大學城？這對香港的發展有什麼好處？",
+          "如果更多大學在北部都會區設立校舍，對當地社區和居民有什麼影響？"
         ],
         "lv3": [
-          "有意見認為，政府補貼藥費雖能幫助基層市民，但長遠或增加公共財政負擔。你認為這項計劃的利弊各是什麼？",
-          "若社區藥房的數量不足或地點不便，部分市民仍難以受惠。你認為應如何完善這項計劃，確保公平惠及各區居民？"
+          "有意見認為大學應集中在市區方便學生，亦有意見認為在新發展區建校有助帶旺地區。你認為大學應設在哪裡？為什麼？",
+          "香港的大學數目和學額有限，若大學城落成後增加了升學機會，是否代表每個人都能平等受益？社會上哪些群體可能更受惠，哪些可能仍然面對困難？"
         ]
       }
     },
     {
-      "id": "2026-12-30-en-2",
-      "lang": "en",
-      "source": "Reuters",
-      "sourceUrl": "https://www.reuters.com/world/asia-pacific/asia-pacific-ends-2026-high-cyber-alert-after-string-breaches-2026-12-27/",
-      "flag": "🇬🇧",
-      "date": "2026-12-30",
-      "adaptedFrom": "Reuters",
-      "title": "Singapore Hospital Data Breach Exposes Records of 1.1 Million People",
-      "summary": "A major data breach at Singapore's NHG Health and its technology partner Synapxe has put the personal information of around 1.1 million people at risk. The attack happened on 24 December, when someone gained unauthorised access to an internal computer system. Singapore's health minister said artificial intelligence may have played a role in the breach, though this has not yet been fully confirmed. The incident is part of a wider pattern of cyberattacks striking hospitals, banks and government agencies across Asia at the end of 2026, raising serious questions about how well organisations protect the sensitive data they hold.",
-      "questions": {
-        "lv1": [
-          "How many people had their personal data exposed in the Singapore hospital breach? (新加坡醫院資料外洩事件中，有多少人的個人資料受影響？)",
-          "On what date did the Singapore NHG Health data breach take place? (新加坡NHG Health的資料外洩事件發生在哪一天？)"
-        ],
-        "lv2": [
-          "Why is it especially serious when a hospital's computer system is hacked, compared to other types of organisations? (與其他機構相比，為什麼醫院電腦系統遭黑客入侵特別嚴重？)",
-          "What steps do you think hospitals should take to better protect patients' personal data? (你認為醫院應採取哪些措施，更妥善地保護病人的個人資料？)"
-        ],
-        "lv3": [
-          "After a data breach, should organisations be legally required to tell affected people immediately? What are the advantages and disadvantages of doing so? (資料外洩後，機構是否應被法律要求立即通知受影響的人士？這樣做有哪些優缺點？)",
-          "As hospitals collect more and more digital data to improve care, does this make patients more vulnerable to privacy risks? How should society balance better healthcare with data protection? (隨著醫院收集越來越多數字資料以改善護理，病人的私隱風險是否隨之增加？社會應如何在提升醫療質素與保護資料之間取得平衡？)"
-        ]
-      }
-    },
-    {
-      "id": "2026-12-30-zh-2",
+      "id": "2026-12-31-zh-2",
       "lang": "zh",
-      "source": "明報",
-      "sourceUrl": "https://news.mingpao.com/pns/%E6%B8%AF%E8%81%9E/section/20261230/s00002",
+      "source": "香港電台（RTHK）",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1883477-20261231.htm",
       "flag": "🇭🇰",
-      "date": "2026-12-30",
-      "adaptedFrom": "明報",
-      "title": "明德醫院伺服器遭黑客入侵　逾1,100人資料外洩　衛生署限四周交報告",
-      "summary": "香港明德國際醫院於本月27日（星期日）懷疑遭黑客入侵伺服器，導致超過1,100名病人的個人資料外洩。衛生署獲悉事件後，已要求院方在四周內提交詳細調查報告，說明事件經過及補救措施。事件引發社會關注香港私家醫院的網絡保安水平。與此同時，政府亦正研究修訂《私隱條例》，擬規定機構在察覺資料外洩後須於48小時內通報，以加強對市民個人資料的保障。",
+      "date": "2026-12-31",
+      "adaptedFrom": "香港電台（RTHK）",
+      "title": "學者提醒：外置充電器用五年應更換　環保署籲正確回收",
+      "summary": "今日（31日）有學者接受訪問時提醒市民，外置充電器（尿袋）的正常使用壽命一般約為五年。若充電器出現異味或不尋常發熱，應立即停用，以免引起火災或安全事故。香港環境保護署亦指出，市民可將沒有發脹的充電器送往指定地點回收，避免廢棄電子產品造成環境污染。隨著手機和電子設備日益普及，充電器的數量不斷增加，正確使用和棄置電子配件已成為現代城市生活中不可忽視的環保議題。",
       "questions": {
         "lv1": [
-          "今次明德醫院資料外洩事件，大約涉及多少名病人的資料？",
-          "衛生署要求明德醫院在多少周內提交調查報告？"
+          "學者建議外置充電器大約使用多少年後應該更換？",
+          "充電器出現什麼情況時，應立即停止使用？"
         ],
         "lv2": [
-          "為什麼醫療機構的病人資料外洩，比一般商業機構的資料外洩更令人擔憂？",
-          "若政府規定機構須在48小時內通報資料外洩，你認為這對機構和市民各有什麼影響？"
+          "為什麼廢棄的充電器不能隨意丟入普通垃圾桶，而需要特別回收處理？",
+          "電子廢物增加對香港環境有什麼潛在的影響？"
         ],
         "lv3": [
-          "有意見認為，強制通報機制雖可保障市民，但可能令機構面臨更大法律風險而傾向隱瞞。你認為應如何設計通報制度才最為合理？",
-          "香港近期多間機構相繼發生資料外洩事件。你認為這反映了什麼社會問題？政府、機構和市民各應承擔怎樣的責任？"
+          "有人認為應立法強制生產商為電子產品提供更長的保用期，以減少廢棄電器數量；亦有人認為這會增加商業成本，影響市場競爭。你認為哪種做法更合理？",
+          "香港市民每年棄置大量電子廢物，你認為解決這個問題的責任應由政府、企業還是個人承擔？還是三者都有責任？各自應做什麼？"
         ]
       }
     }
