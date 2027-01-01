@@ -1,105 +1,105 @@
 {
-  "generated": "2026-12-31T11:19:56.733873+08:00",
-  "date": "2026-12-31",
+  "generated": "2027-01-01T11:29:45.807534+08:00",
+  "date": "2027-01-01",
   "count": 4,
   "articles": [
     {
-      "id": "2026-12-31-en-1",
+      "id": "2027-01-01-en-1",
       "lang": "en",
-      "source": "Reuters",
-      "sourceUrl": "https://www.devdiscourse.com/article/international/4027100-reuters-science-news-summary",
-      "flag": "🇬🇧",
-      "date": "2026-12-31",
-      "adaptedFrom": "Reuters",
-      "title": "China Sets New Record with 99 Space Launches in 2026",
-      "summary": "China had its busiest year ever in space in 2026, completing a record 99 rocket launches. Around two-thirds of these were carried out by private companies, showing how fast China's commercial space industry is growing. Among the most exciting missions were the Shenzhou-23 and Shenzhou-24 flights, which brought astronauts — including Pakistani pilot Zeeshan Ali — to China's Tiangong space station. Meanwhile, US company SpaceX applied for permission to build a new satellite network called Lunarlink, which would place 605 satellites near the Moon to help future astronauts communicate from the lunar surface.",
+      "source": "Reuters / The Japan Times",
+      "sourceUrl": "https://japantimes.co.jp/news/2027/01/01/world/russia-ukraine-new-year-truce",
+      "flag": "🌏",
+      "date": "2027-01-01",
+      "adaptedFrom": "Reuters / The Japan Times",
+      "title": "South Korea's Exports Hit 53-Year High Thanks to AI Chip Boom",
+      "summary": "South Korea ended 2026 with its strongest year of exports in over half a century, powered by massive global demand for computer chips used in artificial intelligence. Overseas shipments in December more than doubled compared to the same month a year earlier — the biggest jump since January 1974. It was also the 19th month in a row that exports grew year-on-year. Sales of chips to major trading partners surged, with shipments to the United States and China seeing especially large increases. South Korea is widely watched as a signal for global trade health, and this record result shows how powerfully the AI industry is reshaping the world economy.",
       "questions": {
         "lv1": [
-          "How many space launches did China complete in 2026? (中國在2026年共完成了多少次太空發射？)",
-          "What is the name of China's space station that astronauts visited? (太空人到訪的中國太空站叫什麼名字？)"
+          "What product helped South Korea break its export record in 2026? (是什麼產品幫助南韓在2026年打破出口紀錄？)",
+          "How many months in a row did South Korea's exports grow? (南韓的出口連續增長了多少個月？)"
         ],
         "lv2": [
-          "Why is it significant that two-thirds of China's space launches were done by private companies? (為什麼中國三分之二的太空發射由私人企業完成是一件重要的事？)",
-          "What is the purpose of SpaceX's planned Lunarlink satellite network, and why might humans need it near the Moon? (SpaceX計劃建設的Lunarlink衛星網絡有什麼用途，為什麼人類在月球附近需要它？)"
+          "Why do you think the rapid growth of artificial intelligence has led to so much more demand for computer chips? (你認為為什麼人工智能的快速發展令電腦晶片的需求大幅增加？)",
+          "Why is South Korea's export performance considered an important indicator for how global trade is doing? (為什麼南韓的出口表現被視為全球貿易狀況的重要指標？)"
         ],
         "lv3": [
-          "Both China and the United States are racing to send humans back to the Moon. Do you think space exploration is worth the huge cost and risk? Who should lead it — governments or private companies? (中美兩國正競相將人類送回月球。你認為太空探索值得付出巨大的金錢和風險嗎？應由政府還是私人企業主導？)",
-          "As more countries and companies launch rockets into space, there is growing concern about space debris and pollution. Should there be international rules to control how many launches are allowed? (隨著越來越多國家和企業發射火箭，太空垃圾和污染問題日益嚴重。應否制定國際規則，限制發射次數？)"
+          "As countries race to develop AI, some governments are trying to control who can buy advanced chips and from where. Do you think such restrictions are fair and effective? Consider the perspectives of both exporting and importing countries. (隨著各國爭相發展人工智能，部分政府嘗試管控先進晶片的買賣。你認為這樣的限制是否公平有效？請從出口國和進口國的角度分析。)",
+          "South Korea's economy benefited enormously from chip exports, but other sectors performed differently. Is it wise for a country to rely heavily on one industry for growth? What long-term risks might this create? (南韓經濟因晶片出口大幅受惠，但其他行業表現各異。一個國家過度依賴單一行業推動增長是否明智？這可能帶來什麼長遠風險？)"
         ]
       }
     },
     {
-      "id": "2026-12-31-en-2",
+      "id": "2027-01-01-en-2",
       "lang": "en",
-      "source": "Mongabay",
-      "sourceUrl": "https://news.mongabay.com/2026/12/environmental-crises-gripped-southeast-asias-air-water-and-wildlife-in-2026",
-      "flag": "🇬🇧",
-      "date": "2026-12-31",
-      "adaptedFrom": "Mongabay",
-      "title": "Rare Animals Rediscovered in Southeast Asia as Environment Faces Tough Year",
-      "summary": "2026 was a challenging year for nature in Southeast Asia, with serious problems affecting air quality, water and wildlife. However, scientists also celebrated some hopeful discoveries. Researchers found several species never known to science before, including a new horned dragon lizard in Thailand and a new songbird in Indonesia. A parrot called the blue-fronted lorikeet was spotted on Indonesia's Buru Island for the first time in 12 years. In the Philippines, a rare pigeon — feared to be extinct — was photographed alive for the first time in 20 years. In Cambodia, six new Irrawaddy dolphin calves were born, bringing the total Mekong River population to 118.",
+      "source": "Nikkei Asia",
+      "sourceUrl": "https://asia.nikkei.com/editor-s-picks/editor-in-chief-s-picks/editor-s-choice-my-predictions-for-asia-in-2027",
+      "flag": "🌏",
+      "date": "2027-01-01",
+      "adaptedFrom": "Nikkei Asia",
+      "title": "Three Big Stories That Will Shape Asia in 2027: AI, China's Milestone Year, and ASEAN at 60",
+      "summary": "Analysts say 2027 will be a turning point for Asia, shaped by three major themes. The first is the intensifying technology rivalry between the US and China — Washington is expected to tighten controls on how advanced AI chips flow through Asian supply chains. The second is China's politically important year: its military marks its 100th anniversary in August, and a major Communist Party congress is planned for October, even as the economy wrestles with falling prices and overcapacity. The third is ASEAN's 60th anniversary, with Singapore stepping up as the regional group's new chair, taking over from the Philippines.",
       "questions": {
         "lv1": [
-          "Name one rare animal that was rediscovered in Southeast Asia in 2026. (說出一種在2026年於東南亞被重新發現的珍稀動物。)",
-          "In which country were new Irrawaddy dolphin calves born? (新生的伊洛瓦底江海豚在哪個國家出生？)"
+          "How old does the ASEAN regional group turn in 2027? (東南亞國家聯盟在2027年成立多少周年？)",
+          "Which country became the new ASEAN chair at the start of 2027? (哪個國家在2027年初成為東盟新任主席國？)"
         ],
         "lv2": [
-          "Why is it exciting for scientists when a species that was feared extinct is found alive again? (當一種被認為已滅絕的物種被重新發現時，為什麼科學家會感到興奮？)",
-          "Even though rare animals were rediscovered, the article says 2026 was still a difficult year for nature in Southeast Asia. How can both good and bad news exist at the same time for the environment? (雖然有珍稀動物被重新發現，文章卻指2026年對東南亞自然環境而言仍是艱難的一年。為什麼環境方面可以同時出現好消息和壞消息？)"
+          "Why is the United States concerned about advanced AI chips reaching China through other Asian countries? (美國為何擔心先進人工智能晶片透過亞洲其他國家流入中國？)",
+          "What economic difficulties is China facing in 2027, and how might these challenges affect ordinary people's daily lives? (中國在2027年面臨哪些經濟困難？這些挑戰可能如何影響普通市民的日常生活？)"
         ],
         "lv3": [
-          "Conservation efforts helped bring back some species from the brink of extinction. Should governments spend more money on protecting wildlife, even if it means less money for schools or hospitals? (保育工作幫助部分物種免於滅絕。政府是否應該增加保育野生動物的資金，即使這意味著教育或醫療的資金會減少？)",
-          "Many new species are being discovered at the same time as other species are dying out. What does this tell us about how much we still do not know about our planet, and what responsibilities does this give humans? (許多新物種正被發現，同時其他物種卻正在消失。這告訴我們對地球的認識有多不足，人類又因此負有什麼責任？)"
+          "The US–China technology rivalry is putting pressure on smaller Asian nations to choose sides. Should these countries align with one power, or try to stay neutral? What are the benefits and risks of each approach? (美中科技競爭令較小的亞洲國家承受選邊站的壓力。這些國家應該靠攏某一大國，還是嘗試保持中立？兩種做法各有什麼利弊？)",
+          "ASEAN brings together 10 countries with very different governments and economies. Do you think such a diverse group can be truly effective in handling major regional problems? Support your view with reasoning. (東盟集合了10個政治制度和經濟狀況差異極大的國家。你認為這樣一個多元化的組織能否真正有效地處理重大地區問題？請提出理由支持你的觀點。)"
         ]
       }
     },
     {
-      "id": "2026-12-31-zh-1",
+      "id": "2027-01-01-zh-1",
       "lang": "zh",
       "source": "明報",
-      "sourceUrl": "https://news.mingpao.com/ins/%E5%8D%B3%E6%99%82%E6%96%B0%E8%81%9E/main",
+      "sourceUrl": "https://news.mingpao.com/ins/%E7%86%B1%E9%BB%9E/article/20270101/s00024/1798363601763/2027%E5%B9%B4%E9%9B%BB%E8%B2%BB-%E5%B7%B4%E5%A3%AB-%E5%A4%A9%E6%98%9F%E5%B0%8F%E8%BC%AA%E5%8A%A0%E5%83%B9-%E4%B8%80%E6%96%87%E7%9D%87%E5%8A%A0%E5%83%B9%E5%A4%9A%E5%B0%91",
       "flag": "🇭🇰",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "adaptedFrom": "明報",
-      "title": "北都洪水橋大學城截標　嶺大、中大、教大、都大均有申請",
-      "summary": "香港北部都會區洪水橋「大學城」發展計劃今日（31日）截止接受申請。政府共推出三幅校園用地，供大學申請興建新校舍。嶺南大學、香港中文大學、香港教育大學及都會大學均已確認提交申請，反映各院校對拓展北部都會區的興趣濃厚。北部都會區是香港重要的長遠發展藍圖，大學城的落成將有助帶動區內人口增長及產業發展，為未來的年輕一代提供更多升學選擇。",
+      "title": "新年起港燈電費加近八厘　巴士及天星小輪票價同步調升",
+      "summary": "踏入2027年1月1日，香港市民面對多項日常開支上漲。港燈宣布電費上調7.9%，主要由於燃料調整費大幅增加所致；中電加幅則相對較低，為1.8%。與此同時，多條巴士路線及天星小輪渡輪票價亦同步調整，令市民每日出行費用有所增加。當局表示加價已按既定機制審批。有市民反映生活壓力有所加重，希望政府關注基層家庭的負擔能力，並考慮提供更多交通資助。",
       "questions": {
         "lv1": [
-          "今次洪水橋大學城計劃共推出多少幅校園用地供申請？",
-          "哪幾間大學確認已提交申請？"
+          "港燈在2027年1月1日起調高電費的幅度是多少？",
+          "除電費外，還有哪些日常服務在新年起加價？"
         ],
         "lv2": [
-          "為什麼政府希望在北部都會區興建大學城？這對香港的發展有什麼好處？",
-          "如果更多大學在北部都會區設立校舍，對當地社區和居民有什麼影響？"
+          "電費為什麼需要定期調整？「燃料調整費」是指什麼？",
+          "電費和交通費同時上升，對低收入家庭和中產家庭各會帶來什麼不同的影響？"
         ],
         "lv3": [
-          "有意見認為大學應集中在市區方便學生，亦有意見認為在新發展區建校有助帶旺地區。你認為大學應設在哪裡？為什麼？",
-          "香港的大學數目和學額有限，若大學城落成後增加了升學機會，是否代表每個人都能平等受益？社會上哪些群體可能更受惠，哪些可能仍然面對困難？"
+          "香港電力供應由兩間私人公司負責。你認為電費應由政府直接管制，還是交由市場機制決定？請從不同持份者的角度分析利弊。",
+          "面對生活費用持續上漲，政府、公用事業公司和市民三方各應承擔什麼責任？你認為哪一方需要做得更多？"
         ]
       }
     },
     {
-      "id": "2026-12-31-zh-2",
+      "id": "2027-01-01-zh-2",
       "lang": "zh",
       "source": "香港電台（RTHK）",
-      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1883477-20261231.htm",
+      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1883646-20270101.htm",
       "flag": "🇭🇰",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "adaptedFrom": "香港電台（RTHK）",
-      "title": "學者提醒：外置充電器用五年應更換　環保署籲正確回收",
-      "summary": "今日（31日）有學者接受訪問時提醒市民，外置充電器（尿袋）的正常使用壽命一般約為五年。若充電器出現異味或不尋常發熱，應立即停用，以免引起火災或安全事故。香港環境保護署亦指出，市民可將沒有發脹的充電器送往指定地點回收，避免廢棄電子產品造成環境污染。隨著手機和電子設備日益普及，充電器的數量不斷增加，正確使用和棄置電子配件已成為現代城市生活中不可忽視的環保議題。",
+      "title": "澳門新年起實施擴大禁煙令　攜電子煙出入境最高罰款增至一萬元",
+      "summary": "澳門修訂版《控煙法》已於2027年1月1日正式生效。新法例將室外禁煙範圍擴展至中小學、幼稚園、託兒所、醫院及衛生中心出入口附近十米範圍內。此外，個人攜帶電子煙出入境的罰款大幅提升至一萬元，罰則較以往明顯加重。當局希望透過更嚴格的法規，保障市民尤其是兒童和病患者免受二手煙及電子煙危害，並鼓勵社會養成更健康的生活習慣。",
       "questions": {
         "lv1": [
-          "學者建議外置充電器大約使用多少年後應該更換？",
-          "充電器出現什麼情況時，應立即停止使用？"
+          "澳門新法例規定，學校出入口附近多少米內不可吸煙？",
+          "在澳門攜帶電子煙出入境，最高可被罰款多少元？"
         ],
         "lv2": [
-          "為什麼廢棄的充電器不能隨意丟入普通垃圾桶，而需要特別回收處理？",
-          "電子廢物增加對香港環境有什麼潛在的影響？"
+          "為什麼政府要特別在學校和醫院附近設立禁煙區？這樣做對不同人士有什麼好處？",
+          "電子煙和傳統香煙有什麼分別？為什麼電子煙同樣需要受法律規管？"
         ],
         "lv3": [
-          "有人認為應立法強制生產商為電子產品提供更長的保用期，以減少廢棄電器數量；亦有人認為這會增加商業成本，影響市場競爭。你認為哪種做法更合理？",
-          "香港市民每年棄置大量電子廢物，你認為解決這個問題的責任應由政府、企業還是個人承擔？還是三者都有責任？各自應做什麼？"
+          "有人認為禁煙法例限制了個人自由，有人則認為保障公眾健康比個人選擇更重要。你認同哪種立場？請從個人權利和社會責任兩個角度加以分析。",
+          "政府透過加重罰款來改變市民行為，這種方式是否公平和有效？除了罰款，還有什麼方法可以更好地推動市民減少吸煙？"
         ]
       }
     }
