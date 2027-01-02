@@ -1,105 +1,105 @@
 {
-  "generated": "2027-01-01T11:29:45.807534+08:00",
-  "date": "2027-01-01",
+  "generated": "2027-01-02T11:02:34.356786+08:00",
+  "date": "2027-01-02",
   "count": 4,
   "articles": [
     {
-      "id": "2027-01-01-en-1",
+      "id": "2027-01-02-en-1",
       "lang": "en",
-      "source": "Reuters / The Japan Times",
-      "sourceUrl": "https://japantimes.co.jp/news/2027/01/01/world/russia-ukraine-new-year-truce",
+      "source": "Reuters",
+      "sourceUrl": "https://theprint.in/world/north-korean-economy-supported-by-russia-and-china-ties-but-gains-are-uneven/3142367/",
       "flag": "🌏",
-      "date": "2027-01-01",
-      "adaptedFrom": "Reuters / The Japan Times",
-      "title": "South Korea's Exports Hit 53-Year High Thanks to AI Chip Boom",
-      "summary": "South Korea ended 2026 with its strongest year of exports in over half a century, powered by massive global demand for computer chips used in artificial intelligence. Overseas shipments in December more than doubled compared to the same month a year earlier — the biggest jump since January 1974. It was also the 19th month in a row that exports grew year-on-year. Sales of chips to major trading partners surged, with shipments to the United States and China seeing especially large increases. South Korea is widely watched as a signal for global trade health, and this record result shows how powerfully the AI industry is reshaping the world economy.",
+      "date": "2027-01-02",
+      "adaptedFrom": "Reuters",
+      "title": "North Korea's Economy Gets a Boost From Russia and China, But Not Everyone Benefits",
+      "summary": "North Korea's economy has been recovering in recent years, helped by selling weapons to Russia and trading with China. Leader Kim Jong Un has been visiting new buildings, factories, and even ski resorts, which seem to show things are improving. One expert believes North Korea's economy grew by about 3% in 2026, returning to the same size it was before international sanctions were put in place in 2016. However, not everyone is sharing in this growth. The country's currency has dropped in value and food prices have gone up sharply, meaning many ordinary people are struggling to get enough to eat and afford daily necessities.",
       "questions": {
         "lv1": [
-          "What product helped South Korea break its export record in 2026? (是什麼產品幫助南韓在2026年打破出口紀錄？)",
-          "How many months in a row did South Korea's exports grow? (南韓的出口連續增長了多少個月？)"
+          "What two countries have been helping North Korea's economy grow? (哪兩個國家一直在幫助北韓的經濟增長？)",
+          "Name one place that Kim Jong Un visited to show that North Korea is developing. (說出一個金正恩到訪、以顯示北韓正在發展的地方。)"
         ],
         "lv2": [
-          "Why do you think the rapid growth of artificial intelligence has led to so much more demand for computer chips? (你認為為什麼人工智能的快速發展令電腦晶片的需求大幅增加？)",
-          "Why is South Korea's export performance considered an important indicator for how global trade is doing? (為什麼南韓的出口表現被視為全球貿易狀況的重要指標？)"
+          "Why might selling weapons to another country help a country's economy, and what problems could this cause? (向其他國家出售武器為什麼可能有助於一個國家的經濟？這又可能帶來什麼問題？)",
+          "Even though North Korea's economy is growing, why are many ordinary people still struggling with daily life? (即使北韓經濟正在增長，為何許多普通市民的日常生活仍然十分艱難？)"
         ],
         "lv3": [
-          "As countries race to develop AI, some governments are trying to control who can buy advanced chips and from where. Do you think such restrictions are fair and effective? Consider the perspectives of both exporting and importing countries. (隨著各國爭相發展人工智能，部分政府嘗試管控先進晶片的買賣。你認為這樣的限制是否公平有效？請從出口國和進口國的角度分析。)",
-          "South Korea's economy benefited enormously from chip exports, but other sectors performed differently. Is it wise for a country to rely heavily on one industry for growth? What long-term risks might this create? (南韓經濟因晶片出口大幅受惠，但其他行業表現各異。一個國家過度依賴單一行業推動增長是否明智？這可能帶來什麼長遠風險？)"
+          "Is it fair that the benefits of economic growth go mainly to some people while others face rising food prices and poverty? What responsibilities do governments have towards all their citizens? (經濟增長的好處主要由少數人享有，而其他人卻面對食物價格上升及貧窮問題，這樣公平嗎？政府對所有市民有什麼責任？)",
+          "Some countries use trade and arms sales to build relationships with other nations even when those nations have poor human rights records. Should the world allow this, or should there be stricter international rules? (一些國家透過貿易和武器銷售與人權紀錄欠佳的國家建立關係。世界應否允許這種做法，還是應該設立更嚴格的國際規則？)"
         ]
       }
     },
     {
-      "id": "2027-01-01-en-2",
+      "id": "2027-01-02-en-2",
       "lang": "en",
-      "source": "Nikkei Asia",
-      "sourceUrl": "https://asia.nikkei.com/editor-s-picks/editor-in-chief-s-picks/editor-s-choice-my-predictions-for-asia-in-2027",
-      "flag": "🌏",
-      "date": "2027-01-01",
-      "adaptedFrom": "Nikkei Asia",
-      "title": "Three Big Stories That Will Shape Asia in 2027: AI, China's Milestone Year, and ASEAN at 60",
-      "summary": "Analysts say 2027 will be a turning point for Asia, shaped by three major themes. The first is the intensifying technology rivalry between the US and China — Washington is expected to tighten controls on how advanced AI chips flow through Asian supply chains. The second is China's politically important year: its military marks its 100th anniversary in August, and a major Communist Party congress is planned for October, even as the economy wrestles with falling prices and overcapacity. The third is ASEAN's 60th anniversary, with Singapore stepping up as the regional group's new chair, taking over from the Philippines.",
+      "source": "BBC News",
+      "sourceUrl": "https://10bmnews.com/bbc-inside-science-479405",
+      "flag": "🇬🇧",
+      "date": "2027-01-02",
+      "adaptedFrom": "BBC News (BBC Inside Science)",
+      "title": "Scientists Look Back at 2026's Amazing Discoveries and Get Excited About What 2027 Could Bring",
+      "summary": "Scientists celebrated an incredible year of discovery in 2026, which included sending humans further into space than ever before and using artificial intelligence to crack some of the hardest maths problems ever known. Looking ahead to 2027, experts are excited about several big topics. Researchers are exploring ways to engineer the Earth's climate to fight global warming, while others are investigating whether life could be created from scratch in a laboratory. Scientists are also continuing the hunt for alien life in space, and engineers believe 2027 could be an important year for new buildings and infrastructure, with augmented reality technology possibly becoming part of everyday life for many people around the world.",
       "questions": {
         "lv1": [
-          "How old does the ASEAN regional group turn in 2027? (東南亞國家聯盟在2027年成立多少周年？)",
-          "Which country became the new ASEAN chair at the start of 2027? (哪個國家在2027年初成為東盟新任主席國？)"
+          "Name one amazing scientific achievement that happened in 2026. (說出一項2026年發生的驚人科學成就。)",
+          "What technology do scientists think might become part of our everyday lives in 2027? (科學家認為哪種技術在2027年可能成為我們日常生活的一部分？)"
         ],
         "lv2": [
-          "Why is the United States concerned about advanced AI chips reaching China through other Asian countries? (美國為何擔心先進人工智能晶片透過亞洲其他國家流入中國？)",
-          "What economic difficulties is China facing in 2027, and how might these challenges affect ordinary people's daily lives? (中國在2027年面臨哪些經濟困難？這些挑戰可能如何影響普通市民的日常生活？)"
+          "How might artificial intelligence help scientists solve difficult problems that humans alone cannot easily solve? (人工智能如何幫助科學家解決人類單獨難以解決的困難問題？)",
+          "What does it mean to 'engineer the climate', and why do scientists think this might be needed to deal with global warming? (「改造氣候」是什麼意思？科學家為何認為這可能是應對全球暖化所需的做法？)"
         ],
         "lv3": [
-          "The US–China technology rivalry is putting pressure on smaller Asian nations to choose sides. Should these countries align with one power, or try to stay neutral? What are the benefits and risks of each approach? (美中科技競爭令較小的亞洲國家承受選邊站的壓力。這些國家應該靠攏某一大國，還是嘗試保持中立？兩種做法各有什麼利弊？)",
-          "ASEAN brings together 10 countries with very different governments and economies. Do you think such a diverse group can be truly effective in handling major regional problems? Support your view with reasoning. (東盟集合了10個政治制度和經濟狀況差異極大的國家。你認為這樣一個多元化的組織能否真正有效地處理重大地區問題？請提出理由支持你的觀點。)"
+          "If scientists could one day create life from scratch in a laboratory, what ethical questions and concerns might this raise for society? (如果科學家有朝一日能夠在實驗室中從零開始創造生命，這可能為社會帶來哪些道德問題和憂慮？)",
+          "Should governments invest more money in space exploration and the search for alien life, or should that funding go towards solving problems on Earth first? Argue both sides. (政府應否投放更多資金於太空探索及尋找外星生命，還是應該先將資金用於解決地球上的問題？請從正反兩方面論述。)"
         ]
       }
     },
     {
-      "id": "2027-01-01-zh-1",
+      "id": "2027-01-02-zh-1",
       "lang": "zh",
       "source": "明報",
-      "sourceUrl": "https://news.mingpao.com/ins/%E7%86%B1%E9%BB%9E/article/20270101/s00024/1798363601763/2027%E5%B9%B4%E9%9B%BB%E8%B2%BB-%E5%B7%B4%E5%A3%AB-%E5%A4%A9%E6%98%9F%E5%B0%8F%E8%BC%AA%E5%8A%A0%E5%83%B9-%E4%B8%80%E6%96%87%E7%9D%87%E5%8A%A0%E5%83%B9%E5%A4%9A%E5%B0%91",
+      "sourceUrl": "https://news.mingpao.com/pns/%E7%A4%BE%E8%A9%95/article/20270101/s00003/1798741605223/%E7%A4%BE%E8%A9%95-ai%E4%BB%A3%E7%90%86%E8%BF%8E%E6%99%AE%E5%8F%8A%E4%B9%8B%E5%B9%B4-%E5%9B%9E%E6%AD%B830%E8%BC%89%E9%A6%99%E6%B8%AF%E8%A6%81%E5%A5%AE%E9%80%B2",
       "flag": "🇭🇰",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "adaptedFrom": "明報",
-      "title": "新年起港燈電費加近八厘　巴士及天星小輪票價同步調升",
-      "summary": "踏入2027年1月1日，香港市民面對多項日常開支上漲。港燈宣布電費上調7.9%，主要由於燃料調整費大幅增加所致；中電加幅則相對較低，為1.8%。與此同時，多條巴士路線及天星小輪渡輪票價亦同步調整，令市民每日出行費用有所增加。當局表示加價已按既定機制審批。有市民反映生活壓力有所加重，希望政府關注基層家庭的負擔能力，並考慮提供更多交通資助。",
+      "title": "2027年：人工智能代理走入生活　香港回歸三十年迎新挑戰",
+      "summary": "2027年是香港回歸祖國三十周年的重要時刻。科技界認為，人工智能（AI）代理將在這一年全面普及，企業不再只是用AI協助員工撰寫電郵，而是將更多核心業務交由能夠自主規劃及執行任務的AI系統處理，例如自動調整金融投資或跨平台比較商品價格並下單。與此同時，香港的北部都會區建設將迎來重要進展，洪水橋大學城的入駐院校名單預計年初公布，新田科技城亦將陸續推出創科用地，為香港下一個三十年的發展奠定基礎。",
       "questions": {
         "lv1": [
-          "港燈在2027年1月1日起調高電費的幅度是多少？",
-          "除電費外，還有哪些日常服務在新年起加價？"
+          "2027年對香港來說有什麼特別的意義？",
+          "文章提到人工智能代理可以自動幫人做哪些事情？"
         ],
         "lv2": [
-          "電費為什麼需要定期調整？「燃料調整費」是指什麼？",
-          "電費和交通費同時上升，對低收入家庭和中產家庭各會帶來什麼不同的影響？"
+          "為什麼科技界認為2027年是「人工智能代理元年」？AI代理和普通AI助手有什麼分別？",
+          "洪水橋大學城和新田科技城的發展，對香港的未來有什麼重要意義？"
         ],
         "lv3": [
-          "香港電力供應由兩間私人公司負責。你認為電費應由政府直接管制，還是交由市場機制決定？請從不同持份者的角度分析利弊。",
-          "面對生活費用持續上漲，政府、公用事業公司和市民三方各應承擔什麼責任？你認為哪一方需要做得更多？"
+          "如果AI代理能夠自主完成愈來愈多工作，人類的工作角色會如何改變？社會應如何準備和應對這些變化？",
+          "科技發展與人文教育之間應如何取得平衡？香港在推動創科發展的同時，應如何確保年輕一代擁有正確的價值觀和批判思維？"
         ]
       }
     },
     {
-      "id": "2027-01-01-zh-2",
+      "id": "2027-01-02-zh-2",
       "lang": "zh",
-      "source": "香港電台（RTHK）",
-      "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1883646-20270101.htm",
+      "source": "紫荊網",
+      "sourceUrl": "https://bau.com.hk/web/article/1588650796596473856/web/content_1588650796596473856.html",
       "flag": "🇭🇰",
-      "date": "2027-01-01",
-      "adaptedFrom": "香港電台（RTHK）",
-      "title": "澳門新年起實施擴大禁煙令　攜電子煙出入境最高罰款增至一萬元",
-      "summary": "澳門修訂版《控煙法》已於2027年1月1日正式生效。新法例將室外禁煙範圍擴展至中小學、幼稚園、託兒所、醫院及衛生中心出入口附近十米範圍內。此外，個人攜帶電子煙出入境的罰款大幅提升至一萬元，罰則較以往明顯加重。當局希望透過更嚴格的法規，保障市民尤其是兒童和病患者免受二手煙及電子煙危害，並鼓勵社會養成更健康的生活習慣。",
+      "date": "2027-01-02",
+      "adaptedFrom": "紫荊網",
+      "title": "元旦5000架無人機點亮紅磡上空　創香港歷來最大規模無人機表演",
+      "summary": "香港在2027年元旦晚上，於紅磡新海濱舉行了兩場大型無人機表演，主題為「紫氣東來·盛世迎新」。每場表演歷時約十五分鐘，5000架無人機同時升空，在夜空中組成各種圖案，場面壯觀。這是香港歷來規模最大的無人機匯演，吸引大批市民及旅客到場觀看。今年適逢香港回歸祖國三十周年，特區政府計劃全年舉行逾千項慶祝活動，涵蓋文化藝術、體育盛事及創新科技等多個範疇，向世界展示香港的活力與魅力。",
       "questions": {
         "lv1": [
-          "澳門新法例規定，學校出入口附近多少米內不可吸煙？",
-          "在澳門攜帶電子煙出入境，最高可被罰款多少元？"
+          "今次無人機表演共使用了多少架無人機？",
+          "無人機表演在香港哪個地點舉行？"
         ],
         "lv2": [
-          "為什麼政府要特別在學校和醫院附近設立禁煙區？這樣做對不同人士有什麼好處？",
-          "電子煙和傳統香煙有什麼分別？為什麼電子煙同樣需要受法律規管？"
+          "為什麼使用5000架無人機進行表演比傳統煙花表演更具挑戰性？需要哪些技術配合？",
+          "香港政府為什麼選擇在2027年舉辦超過一千項慶祝活動？這對香港有什麼好處？"
         ],
         "lv3": [
-          "有人認為禁煙法例限制了個人自由，有人則認為保障公眾健康比個人選擇更重要。你認同哪種立場？請從個人權利和社會責任兩個角度加以分析。",
-          "政府透過加重罰款來改變市民行為，這種方式是否公平和有效？除了罰款，還有什麼方法可以更好地推動市民減少吸煙？"
+          "以無人機表演取代傳統煙花表演，在環保、安全及觀賞體驗等方面各有什麼優點和缺點？你認為哪種表演方式更適合香港？",
+          "大型慶典活動能否真正提升市民對城市的歸屬感和自豪感？抑或政府應將資源用於解決更迫切的社會問題？請從不同角度分析。"
         ]
       }
     }
